@@ -1,0 +1,1089 @@
+GAS LISTING /tmp/cc23l889.s 			page 1
+
+
+   1              		.file	"SleepQueue.cpp"
+   2              		.option pic
+   3              		.option norelax
+   4              		.text
+   5              	.Ltext0:
+   6              		.align	2
+   7              		.globl	_ZN10SleepQueueC2Ev
+   9              	_ZN10SleepQueueC2Ev:
+  10              	.LFB13:
+  11              		.file 1 "src/SleepQueue.cpp"
+   1:src/SleepQueue.cpp **** #include "../h/SleepQueue.hpp"
+   2:src/SleepQueue.cpp **** #include "../h/MemoryAllocator.hpp"
+   3:src/SleepQueue.cpp **** #include "../h/Scheduler.hpp"
+   4:src/SleepQueue.cpp **** 
+   5:src/SleepQueue.cpp **** SleepQueue::SleepQueue() : head(nullptr) {}
+  12              		.loc 1 5 1
+  13              		.cfi_startproc
+  14              	.LVL0:
+  15 0000 130101FF 		addi	sp,sp,-16
+  16              		.cfi_def_cfa_offset 16
+  17 0004 23348100 		sd	s0,8(sp)
+  18              		.cfi_offset 8, -8
+  19 0008 13040101 		addi	s0,sp,16
+  20              		.cfi_def_cfa 8, 0
+  21              	.LBB7:
+  22              		.loc 1 5 40 is_stmt 0
+  23 000c 23300500 		sd	zero,0(a0)
+  24              	.LBE7:
+  25              		.loc 1 5 43
+  26 0010 03348100 		ld	s0,8(sp)
+  27              		.cfi_restore 8
+  28              		.cfi_def_cfa 2, 16
+  29 0014 13010101 		addi	sp,sp,16
+  30              		.cfi_def_cfa_offset 0
+  31 0018 67800000 		jr	ra
+  32              		.cfi_endproc
+  33              	.LFE13:
+  35              		.globl	_ZN10SleepQueueC1Ev
+  36              		.set	_ZN10SleepQueueC1Ev,_ZN10SleepQueueC2Ev
+  37              		.align	2
+  38              		.globl	_ZN10SleepQueue11getInstanceEv
+  40              	_ZN10SleepQueue11getInstanceEv:
+  41              	.LFB15:
+   6:src/SleepQueue.cpp **** 
+   7:src/SleepQueue.cpp **** SleepQueue& SleepQueue::getInstance()
+   8:src/SleepQueue.cpp **** {
+  42              		.loc 1 8 1 is_stmt 1
+  43              		.cfi_startproc
+   9:src/SleepQueue.cpp ****     static SleepQueue instance;
+  44              		.loc 1 9 5
+  45              		.loc 1 9 23 is_stmt 0
+  46 001c 97070000 		lbu	a5,.LANCHOR0
+  46      83C70700 
+  47 0024 63880700 		beqz	a5,.L9
+  10:src/SleepQueue.cpp ****     return instance;
+  48              		.loc 1 10 5 is_stmt 1
+  11:src/SleepQueue.cpp **** }
+GAS LISTING /tmp/cc23l889.s 			page 2
+
+
+  49              		.loc 1 11 1 is_stmt 0
+  50 0028 17050000 		lla	a0,.LANCHOR0+8
+  50      13050500 
+  51 0030 67800000 		ret
+  52              	.L9:
+   8:src/SleepQueue.cpp ****     static SleepQueue instance;
+  53              		.loc 1 8 1 discriminator 1
+  54 0034 130101FF 		addi	sp,sp,-16
+  55              		.cfi_def_cfa_offset 16
+  56 0038 23341100 		sd	ra,8(sp)
+  57 003c 23308100 		sd	s0,0(sp)
+  58              		.cfi_offset 1, -8
+  59              		.cfi_offset 8, -16
+  60 0040 13040101 		addi	s0,sp,16
+  61              		.cfi_def_cfa 8, 0
+   9:src/SleepQueue.cpp ****     return instance;
+  62              		.loc 1 9 23 discriminator 1
+  63 0044 17050000 		lla	a0,.LANCHOR0+8
+  63      13050500 
+  64 004c 97000000 		call	_ZN10SleepQueueC1Ev
+  64      E7800000 
+  65              	.LVL1:
+  66 0054 93071000 		li	a5,1
+  67 0058 17070000 		sb	a5,.LANCHOR0,a4
+  67      2300F700 
+  10:src/SleepQueue.cpp **** }
+  68              		.loc 1 10 5 is_stmt 1 discriminator 1
+  69              		.loc 1 11 1 is_stmt 0 discriminator 1
+  70 0060 17050000 		lla	a0,.LANCHOR0+8
+  70      13050500 
+  71 0068 83308100 		ld	ra,8(sp)
+  72              		.cfi_restore 1
+  73 006c 03340100 		ld	s0,0(sp)
+  74              		.cfi_restore 8
+  75              		.cfi_def_cfa 2, 16
+  76 0070 13010101 		addi	sp,sp,16
+  77              		.cfi_def_cfa_offset 0
+  78 0074 67800000 		jr	ra
+  79              		.cfi_endproc
+  80              	.LFE15:
+  82              		.align	2
+  83              		.globl	_ZN10SleepQueue12allocateNodeEP3TCBm
+  85              	_ZN10SleepQueue12allocateNodeEP3TCBm:
+  86              	.LFB16:
+  12:src/SleepQueue.cpp **** 
+  13:src/SleepQueue.cpp **** SleepQueue::SleepNode* SleepQueue::allocateNode(TCB* thread, time_t sleepTime)
+  14:src/SleepQueue.cpp **** {
+  87              		.loc 1 14 1 is_stmt 1
+  88              		.cfi_startproc
+  89              	.LVL2:
+  90 0078 130101FE 		addi	sp,sp,-32
+  91              		.cfi_def_cfa_offset 32
+  92 007c 233C1100 		sd	ra,24(sp)
+  93 0080 23388100 		sd	s0,16(sp)
+  94 0084 23349100 		sd	s1,8(sp)
+  95 0088 23302101 		sd	s2,0(sp)
+  96              		.cfi_offset 1, -8
+GAS LISTING /tmp/cc23l889.s 			page 3
+
+
+  97              		.cfi_offset 8, -16
+  98              		.cfi_offset 9, -24
+  99              		.cfi_offset 18, -32
+ 100 008c 13040102 		addi	s0,sp,32
+ 101              		.cfi_def_cfa 8, 0
+ 102 0090 13890500 		mv	s2,a1
+ 103 0094 93040600 		mv	s1,a2
+  15:src/SleepQueue.cpp ****     size_t blocks = (sizeof(SleepNode) + MEM_BLOCK_SIZE - 1) / MEM_BLOCK_SIZE;
+ 104              		.loc 1 15 5
+ 105              	.LVL3:
+  16:src/SleepQueue.cpp **** 
+  17:src/SleepQueue.cpp ****     SleepNode* node = (SleepNode*)MemoryAllocator::getInstance().mem_alloc(blocks);
+ 106              		.loc 1 17 5
+ 107              		.loc 1 17 64 is_stmt 0
+ 108 0098 97000000 		call	_ZN15MemoryAllocator11getInstanceEv@plt
+ 108      E7800000 
+ 109              	.LVL4:
+ 110              		.loc 1 17 75
+ 111 00a0 93051000 		li	a1,1
+ 112 00a4 97000000 		call	_ZN15MemoryAllocator9mem_allocEm@plt
+ 112      E7800000 
+ 113              	.LVL5:
+  18:src/SleepQueue.cpp ****     if (node == nullptr) return nullptr;
+ 114              		.loc 1 18 5 is_stmt 1
+ 115 00ac 63080500 		beqz	a0,.L10
+  19:src/SleepQueue.cpp **** 
+  20:src/SleepQueue.cpp ****     node->thread = thread;
+ 116              		.loc 1 20 5
+ 117              		.loc 1 20 18 is_stmt 0
+ 118 00b0 23302501 		sd	s2,0(a0)
+  21:src/SleepQueue.cpp ****     node->next = nullptr;
+ 119              		.loc 1 21 5 is_stmt 1
+ 120              		.loc 1 21 16 is_stmt 0
+ 121 00b4 23380500 		sd	zero,16(a0)
+  22:src/SleepQueue.cpp ****     node->relRemaining = sleepTime;
+ 122              		.loc 1 22 5 is_stmt 1
+ 123              		.loc 1 22 24 is_stmt 0
+ 124 00b8 23349500 		sd	s1,8(a0)
+  23:src/SleepQueue.cpp **** 
+  24:src/SleepQueue.cpp ****     return node;
+ 125              		.loc 1 24 5 is_stmt 1
+ 126              	.L10:
+  25:src/SleepQueue.cpp **** }
+ 127              		.loc 1 25 1 is_stmt 0
+ 128 00bc 83308101 		ld	ra,24(sp)
+ 129              		.cfi_restore 1
+ 130 00c0 03340101 		ld	s0,16(sp)
+ 131              		.cfi_restore 8
+ 132              		.cfi_def_cfa 2, 32
+ 133 00c4 83348100 		ld	s1,8(sp)
+ 134              		.cfi_restore 9
+ 135              	.LVL6:
+ 136 00c8 03390100 		ld	s2,0(sp)
+ 137              		.cfi_restore 18
+ 138              	.LVL7:
+ 139 00cc 13010102 		addi	sp,sp,32
+ 140              		.cfi_def_cfa_offset 0
+GAS LISTING /tmp/cc23l889.s 			page 4
+
+
+ 141 00d0 67800000 		jr	ra
+ 142              		.cfi_endproc
+ 143              	.LFE16:
+ 145              		.align	2
+ 146              		.globl	_ZN10SleepQueue3putEP3TCBm
+ 148              	_ZN10SleepQueue3putEP3TCBm:
+ 149              	.LFB17:
+  26:src/SleepQueue.cpp **** 
+  27:src/SleepQueue.cpp **** int SleepQueue::put(TCB* thread, time_t sleepTime)
+  28:src/SleepQueue.cpp **** {
+ 150              		.loc 1 28 1 is_stmt 1
+ 151              		.cfi_startproc
+ 152              	.LVL8:
+  29:src/SleepQueue.cpp ****     if (thread == nullptr || sleepTime <= 0) return -1;
+ 153              		.loc 1 29 5
+ 154 00d4 6384050C 		beqz	a1,.L20
+  28:src/SleepQueue.cpp ****     if (thread == nullptr || sleepTime <= 0) return -1;
+ 155              		.loc 1 28 1 is_stmt 0 discriminator 2
+ 156 00d8 130101FC 		addi	sp,sp,-64
+ 157              		.cfi_def_cfa_offset 64
+ 158 00dc 233C1102 		sd	ra,56(sp)
+ 159 00e0 23388102 		sd	s0,48(sp)
+ 160 00e4 23349102 		sd	s1,40(sp)
+ 161 00e8 23302103 		sd	s2,32(sp)
+ 162 00ec 233C3101 		sd	s3,24(sp)
+ 163 00f0 23384101 		sd	s4,16(sp)
+ 164 00f4 23345101 		sd	s5,8(sp)
+ 165              		.cfi_offset 1, -8
+ 166              		.cfi_offset 8, -16
+ 167              		.cfi_offset 9, -24
+ 168              		.cfi_offset 18, -32
+ 169              		.cfi_offset 19, -40
+ 170              		.cfi_offset 20, -48
+ 171              		.cfi_offset 21, -56
+ 172 00f8 13040104 		addi	s0,sp,64
+ 173              		.cfi_def_cfa 8, 0
+ 174 00fc 930A0500 		mv	s5,a0
+ 175 0100 138A0500 		mv	s4,a1
+ 176 0104 13090600 		mv	s2,a2
+ 177              		.loc 1 29 27 discriminator 2
+ 178 0108 630E0608 		beqz	a2,.L21
+  30:src/SleepQueue.cpp **** 
+  31:src/SleepQueue.cpp ****     SleepNode* current = head, *prev = nullptr;
+ 179              		.loc 1 31 5 is_stmt 1
+ 180              		.loc 1 31 16 is_stmt 0
+ 181 010c 83340500 		ld	s1,0(a0)
+ 182              	.LVL9:
+  32:src/SleepQueue.cpp ****     time_t remaining = sleepTime;
+ 183              		.loc 1 32 5 is_stmt 1
+  31:src/SleepQueue.cpp ****     time_t remaining = sleepTime;
+ 184              		.loc 1 31 33 is_stmt 0
+ 185 0110 93090000 		li	s3,0
+ 186              	.LVL10:
+ 187              	.L16:
+  33:src/SleepQueue.cpp ****     while (current != nullptr && remaining > current->relRemaining)
+ 188              		.loc 1 33 5 is_stmt 1
+ 189              		.loc 1 33 31
+GAS LISTING /tmp/cc23l889.s 			page 5
+
+
+ 190 0114 638E0400 		beqz	s1,.L15
+ 191              		.loc 1 33 55 is_stmt 0 discriminator 1
+ 192 0118 83B78400 		ld	a5,8(s1)
+ 193              		.loc 1 33 31 discriminator 1
+ 194 011c 63FA2701 		bgeu	a5,s2,.L15
+  34:src/SleepQueue.cpp ****     {
+  35:src/SleepQueue.cpp ****         remaining -= current->relRemaining;
+ 195              		.loc 1 35 9 is_stmt 1
+ 196              		.loc 1 35 19 is_stmt 0
+ 197 0120 3309F940 		sub	s2,s2,a5
+ 198              	.LVL11:
+  36:src/SleepQueue.cpp ****         prev = current;
+ 199              		.loc 1 36 9 is_stmt 1
+  37:src/SleepQueue.cpp ****         current = current->next;
+ 200              		.loc 1 37 9
+  36:src/SleepQueue.cpp ****         prev = current;
+ 201              		.loc 1 36 14 is_stmt 0
+ 202 0124 93890400 		mv	s3,s1
+ 203              		.loc 1 37 17
+ 204 0128 83B40401 		ld	s1,16(s1)
+ 205              	.LVL12:
+  33:src/SleepQueue.cpp ****     {
+ 206              		.loc 1 33 5
+ 207 012c 6FF09FFE 		j	.L16
+ 208              	.L15:
+  38:src/SleepQueue.cpp ****     }
+  39:src/SleepQueue.cpp **** 
+  40:src/SleepQueue.cpp ****     SleepNode* node = allocateNode(thread, remaining);
+ 209              		.loc 1 40 5 is_stmt 1
+ 210              		.loc 1 40 35 is_stmt 0
+ 211 0130 13060900 		mv	a2,s2
+ 212              	.LVL13:
+ 213 0134 93050A00 		mv	a1,s4
+ 214              	.LVL14:
+ 215 0138 13850A00 		mv	a0,s5
+ 216              	.LVL15:
+ 217 013c 97000000 		call	_ZN10SleepQueue12allocateNodeEP3TCBm
+ 217      E7800000 
+ 218              	.LVL16:
+  41:src/SleepQueue.cpp **** 
+  42:src/SleepQueue.cpp ****     if (node == nullptr) return -1;
+ 219              		.loc 1 42 5 is_stmt 1
+ 220 0144 63040506 		beqz	a0,.L22
+  43:src/SleepQueue.cpp **** 
+  44:src/SleepQueue.cpp ****     node->next = current;
+ 221              		.loc 1 44 5
+ 222              		.loc 1 44 16 is_stmt 0
+ 223 0148 23389500 		sd	s1,16(a0)
+  45:src/SleepQueue.cpp **** 
+  46:src/SleepQueue.cpp ****     if (prev == nullptr) head = node;
+ 224              		.loc 1 46 5 is_stmt 1
+ 225 014c 63840904 		beqz	s3,.L27
+  47:src/SleepQueue.cpp ****     else prev->next = node;
+ 226              		.loc 1 47 10
+ 227              		.loc 1 47 21 is_stmt 0
+ 228 0150 23B8A900 		sd	a0,16(s3)
+ 229              	.L18:
+GAS LISTING /tmp/cc23l889.s 			page 6
+
+
+  48:src/SleepQueue.cpp **** 
+  49:src/SleepQueue.cpp ****     if (current != nullptr) current->relRemaining -= remaining;
+ 230              		.loc 1 49 5 is_stmt 1
+ 231 0154 63880400 		beqz	s1,.L19
+ 232              		.loc 1 49 29 discriminator 1
+ 233              		.loc 1 49 51 is_stmt 0 discriminator 1
+ 234 0158 03B68400 		ld	a2,8(s1)
+ 235 015c 33092641 		sub	s2,a2,s2
+ 236              	.LVL17:
+ 237 0160 23B42401 		sd	s2,8(s1)
+ 238              	.L19:
+  50:src/SleepQueue.cpp **** 
+  51:src/SleepQueue.cpp ****     thread->setBlocked(true);
+ 239              		.loc 1 51 5 is_stmt 1
+ 240              	.LVL18:
+ 241              	.LBB8:
+ 242              	.LBB9:
+ 243              		.file 2 "src/../h/../h/TCB.hpp"
+   1:src/../h/../h/TCB.hpp **** #ifndef TCB_HPP
+   2:src/../h/../h/TCB.hpp **** #define TCB_HPP
+   3:src/../h/../h/TCB.hpp **** 
+   4:src/../h/../h/TCB.hpp **** #include "../lib/hw.h"
+   5:src/../h/../h/TCB.hpp **** 
+   6:src/../h/../h/TCB.hpp **** class TCB {
+   7:src/../h/../h/TCB.hpp **** public:
+   8:src/../h/../h/TCB.hpp **** 
+   9:src/../h/../h/TCB.hpp ****     using Body = void (*)(void*);
+  10:src/../h/../h/TCB.hpp **** 
+  11:src/../h/../h/TCB.hpp ****     TCB();
+  12:src/../h/../h/TCB.hpp ****     TCB(Body body, void* arg, unsigned long* stack, bool kernelThread = false);
+  13:src/../h/../h/TCB.hpp **** 
+  14:src/../h/../h/TCB.hpp ****     struct Context {
+  15:src/../h/../h/TCB.hpp ****         unsigned long ra;
+  16:src/../h/../h/TCB.hpp ****         unsigned long sp;
+  17:src/../h/../h/TCB.hpp **** 
+  18:src/../h/../h/TCB.hpp ****         unsigned long s0;
+  19:src/../h/../h/TCB.hpp ****         unsigned long s1;
+  20:src/../h/../h/TCB.hpp ****         unsigned long s2;
+  21:src/../h/../h/TCB.hpp ****         unsigned long s3;
+  22:src/../h/../h/TCB.hpp ****         unsigned long s4;
+  23:src/../h/../h/TCB.hpp ****         unsigned long s5;
+  24:src/../h/../h/TCB.hpp ****         unsigned long s6;
+  25:src/../h/../h/TCB.hpp ****         unsigned long s7;
+  26:src/../h/../h/TCB.hpp ****         unsigned long s8;
+  27:src/../h/../h/TCB.hpp ****         unsigned long s9;
+  28:src/../h/../h/TCB.hpp ****         unsigned long s10;
+  29:src/../h/../h/TCB.hpp ****         unsigned long s11;
+  30:src/../h/../h/TCB.hpp ****     };
+  31:src/../h/../h/TCB.hpp **** 
+  32:src/../h/../h/TCB.hpp ****     Context* getContext()
+  33:src/../h/../h/TCB.hpp ****     {
+  34:src/../h/../h/TCB.hpp ****         return &context;
+  35:src/../h/../h/TCB.hpp ****     }
+  36:src/../h/../h/TCB.hpp **** 
+  37:src/../h/../h/TCB.hpp ****     static TCB* getRunning()
+  38:src/../h/../h/TCB.hpp ****     {
+  39:src/../h/../h/TCB.hpp ****         return running;
+GAS LISTING /tmp/cc23l889.s 			page 7
+
+
+  40:src/../h/../h/TCB.hpp ****     }
+  41:src/../h/../h/TCB.hpp **** 
+  42:src/../h/../h/TCB.hpp ****     static void setRunning(TCB* newRunning)
+  43:src/../h/../h/TCB.hpp ****     {
+  44:src/../h/../h/TCB.hpp ****         running = newRunning;
+  45:src/../h/../h/TCB.hpp ****     }
+  46:src/../h/../h/TCB.hpp **** 
+  47:src/../h/../h/TCB.hpp ****     void setFinished(bool fin)
+  48:src/../h/../h/TCB.hpp ****     {
+  49:src/../h/../h/TCB.hpp ****         finished = fin;
+  50:src/../h/../h/TCB.hpp ****     }
+  51:src/../h/../h/TCB.hpp **** 
+  52:src/../h/../h/TCB.hpp ****     bool isFinished()
+  53:src/../h/../h/TCB.hpp ****     {
+  54:src/../h/../h/TCB.hpp ****         return finished;
+  55:src/../h/../h/TCB.hpp ****     }
+  56:src/../h/../h/TCB.hpp **** 
+  57:src/../h/../h/TCB.hpp ****     bool isBlocked()
+  58:src/../h/../h/TCB.hpp ****     {
+  59:src/../h/../h/TCB.hpp ****         return blocked;
+  60:src/../h/../h/TCB.hpp ****     }
+  61:src/../h/../h/TCB.hpp **** 
+  62:src/../h/../h/TCB.hpp ****     void setBlocked(bool block)
+  63:src/../h/../h/TCB.hpp ****     {
+  64:src/../h/../h/TCB.hpp ****         blocked = block;
+ 244              		.loc 2 64 9
+ 245              		.loc 2 64 17 is_stmt 0
+ 246 0164 93071000 		li	a5,1
+ 247 0168 2309FA06 		sb	a5,114(s4)
+ 248              	.LVL19:
+ 249              	.LBE9:
+ 250              	.LBE8:
+  52:src/SleepQueue.cpp **** 
+  53:src/SleepQueue.cpp ****     return 0;
+ 251              		.loc 1 53 5 is_stmt 1
+ 252              		.loc 1 53 12 is_stmt 0
+ 253 016c 13050000 		li	a0,0
+ 254              	.LVL20:
+ 255              	.L14:
+  54:src/SleepQueue.cpp **** }
+ 256              		.loc 1 54 1
+ 257 0170 83308103 		ld	ra,56(sp)
+ 258              		.cfi_remember_state
+ 259              		.cfi_restore 1
+ 260 0174 03340103 		ld	s0,48(sp)
+ 261              		.cfi_restore 8
+ 262              		.cfi_def_cfa 2, 64
+ 263 0178 83348102 		ld	s1,40(sp)
+ 264              		.cfi_restore 9
+ 265 017c 03390102 		ld	s2,32(sp)
+ 266              		.cfi_restore 18
+ 267 0180 83398101 		ld	s3,24(sp)
+ 268              		.cfi_restore 19
+ 269 0184 033A0101 		ld	s4,16(sp)
+ 270              		.cfi_restore 20
+ 271              	.LVL21:
+ 272 0188 833A8100 		ld	s5,8(sp)
+GAS LISTING /tmp/cc23l889.s 			page 8
+
+
+ 273              		.cfi_restore 21
+ 274              	.LVL22:
+ 275 018c 13010104 		addi	sp,sp,64
+ 276              		.cfi_def_cfa_offset 0
+ 277 0190 67800000 		jr	ra
+ 278              	.LVL23:
+ 279              	.L27:
+ 280              		.cfi_restore_state
+  46:src/SleepQueue.cpp ****     else prev->next = node;
+ 281              		.loc 1 46 26 is_stmt 1 discriminator 1
+  46:src/SleepQueue.cpp ****     else prev->next = node;
+ 282              		.loc 1 46 31 is_stmt 0 discriminator 1
+ 283 0194 23B0AA00 		sd	a0,0(s5)
+ 284 0198 6FF0DFFB 		j	.L18
+ 285              	.LVL24:
+ 286              	.L20:
+ 287              		.cfi_def_cfa_register 2
+ 288              		.cfi_restore 1
+ 289              		.cfi_restore 8
+ 290              		.cfi_restore 9
+ 291              		.cfi_restore 18
+ 292              		.cfi_restore 19
+ 293              		.cfi_restore 20
+ 294              		.cfi_restore 21
+  29:src/SleepQueue.cpp **** 
+ 295              		.loc 1 29 54
+ 296 019c 1305F0FF 		li	a0,-1
+ 297              	.LVL25:
+ 298              		.loc 1 54 1
+ 299 01a0 67800000 		ret
+ 300              	.LVL26:
+ 301              	.L21:
+ 302              		.cfi_def_cfa_register 8
+ 303              		.cfi_offset 1, -8
+ 304              		.cfi_offset 8, -16
+ 305              		.cfi_offset 9, -24
+ 306              		.cfi_offset 18, -32
+ 307              		.cfi_offset 19, -40
+ 308              		.cfi_offset 20, -48
+ 309              		.cfi_offset 21, -56
+  29:src/SleepQueue.cpp **** 
+ 310              		.loc 1 29 54
+ 311 01a4 1305F0FF 		li	a0,-1
+ 312              	.LVL27:
+ 313 01a8 6FF09FFC 		j	.L14
+ 314              	.LVL28:
+ 315              	.L22:
+  42:src/SleepQueue.cpp **** 
+ 316              		.loc 1 42 34
+ 317 01ac 1305F0FF 		li	a0,-1
+ 318              	.LVL29:
+ 319 01b0 6FF01FFC 		j	.L14
+ 320              		.cfi_endproc
+ 321              	.LFE17:
+ 323              		.align	2
+ 324              		.globl	_ZN10SleepQueue4tickEv
+ 326              	_ZN10SleepQueue4tickEv:
+GAS LISTING /tmp/cc23l889.s 			page 9
+
+
+ 327              	.LFB18:
+  55:src/SleepQueue.cpp **** 
+  56:src/SleepQueue.cpp **** void SleepQueue::tick()
+  57:src/SleepQueue.cpp **** {
+ 328              		.loc 1 57 1 is_stmt 1
+ 329              		.cfi_startproc
+ 330              	.LVL30:
+  58:src/SleepQueue.cpp ****     if (head == nullptr) return;
+ 331              		.loc 1 58 5
+ 332              		.loc 1 58 9 is_stmt 0
+ 333 01b4 83370500 		ld	a5,0(a0)
+ 334              		.loc 1 58 5
+ 335 01b8 638E0708 		beqz	a5,.L33
+  57:src/SleepQueue.cpp ****     if (head == nullptr) return;
+ 336              		.loc 1 57 1
+ 337 01bc 130101FD 		addi	sp,sp,-48
+ 338              		.cfi_def_cfa_offset 48
+ 339 01c0 23341102 		sd	ra,40(sp)
+ 340 01c4 23308102 		sd	s0,32(sp)
+ 341 01c8 233C9100 		sd	s1,24(sp)
+ 342 01cc 23382101 		sd	s2,16(sp)
+ 343 01d0 23343101 		sd	s3,8(sp)
+ 344              		.cfi_offset 1, -8
+ 345              		.cfi_offset 8, -16
+ 346              		.cfi_offset 9, -24
+ 347              		.cfi_offset 18, -32
+ 348              		.cfi_offset 19, -40
+ 349 01d4 13040103 		addi	s0,sp,48
+ 350              		.cfi_def_cfa 8, 0
+ 351 01d8 93090500 		mv	s3,a0
+  59:src/SleepQueue.cpp **** 
+  60:src/SleepQueue.cpp ****     if (head->relRemaining > 0) head->relRemaining --;
+ 352              		.loc 1 60 5 is_stmt 1
+ 353              		.loc 1 60 15 is_stmt 0
+ 354 01dc 03B78700 		ld	a4,8(a5)
+ 355              		.loc 1 60 5
+ 356 01e0 63060700 		beqz	a4,.L31
+ 357              		.loc 1 60 33 is_stmt 1 discriminator 1
+ 358              		.loc 1 60 52 is_stmt 0 discriminator 1
+ 359 01e4 1307F7FF 		addi	a4,a4,-1
+ 360 01e8 23B4E700 		sd	a4,8(a5)
+ 361              	.LVL31:
+ 362              	.L31:
+  61:src/SleepQueue.cpp **** 
+  62:src/SleepQueue.cpp ****     while (head != nullptr && head->relRemaining == 0)
+ 363              		.loc 1 62 5 is_stmt 1
+ 364              		.loc 1 62 28
+ 365              		.loc 1 62 12 is_stmt 0
+ 366 01ec 83B40900 		ld	s1,0(s3)
+ 367              		.loc 1 62 28
+ 368 01f0 63840404 		beqz	s1,.L28
+ 369              		.loc 1 62 37 discriminator 1
+ 370 01f4 83B78400 		ld	a5,8(s1)
+ 371              		.loc 1 62 28 discriminator 1
+ 372 01f8 63900704 		bnez	a5,.L28
+ 373              	.LBB10:
+  63:src/SleepQueue.cpp ****     {
+GAS LISTING /tmp/cc23l889.s 			page 10
+
+
+  64:src/SleepQueue.cpp ****         SleepNode* current = head;
+ 374              		.loc 1 64 9 is_stmt 1
+ 375              	.LVL32:
+  65:src/SleepQueue.cpp ****         head = head->next;
+ 376              		.loc 1 65 9
+ 377              		.loc 1 65 22 is_stmt 0
+ 378 01fc 83B70401 		ld	a5,16(s1)
+ 379              		.loc 1 65 14
+ 380 0200 23B0F900 		sd	a5,0(s3)
+  66:src/SleepQueue.cpp **** 
+  67:src/SleepQueue.cpp ****         TCB* unblockedThread = current->thread;
+ 381              		.loc 1 67 9 is_stmt 1
+ 382              		.loc 1 67 14 is_stmt 0
+ 383 0204 03B90400 		ld	s2,0(s1)
+ 384              	.LVL33:
+  68:src/SleepQueue.cpp ****         unblockedThread->setBlocked(false);
+ 385              		.loc 1 68 9 is_stmt 1
+ 386              	.LBB11:
+ 387              	.LBB12:
+ 388              		.loc 2 64 9
+ 389              		.loc 2 64 17 is_stmt 0
+ 390 0208 23090906 		sb	zero,114(s2)
+ 391              	.LVL34:
+ 392              	.LBE12:
+ 393              	.LBE11:
+  69:src/SleepQueue.cpp ****         Scheduler::getInstance().put(unblockedThread);
+ 394              		.loc 1 69 9 is_stmt 1
+ 395              		.loc 1 69 32 is_stmt 0
+ 396 020c 97000000 		call	_ZN9Scheduler11getInstanceEv@plt
+ 396      E7800000 
+ 397              	.LVL35:
+ 398              		.loc 1 69 37
+ 399 0214 93050900 		mv	a1,s2
+ 400 0218 97000000 		call	_ZN9Scheduler3putEP3TCB@plt
+ 400      E7800000 
+ 401              	.LVL36:
+  70:src/SleepQueue.cpp **** 
+  71:src/SleepQueue.cpp ****         MemoryAllocator::getInstance().mem_free(current);
+ 402              		.loc 1 71 9 is_stmt 1
+ 403              		.loc 1 71 38 is_stmt 0
+ 404 0220 97000000 		call	_ZN15MemoryAllocator11getInstanceEv@plt
+ 404      E7800000 
+ 405              	.LVL37:
+ 406              		.loc 1 71 48
+ 407 0228 93850400 		mv	a1,s1
+ 408 022c 97000000 		call	_ZN15MemoryAllocator8mem_freeEPv@plt
+ 408      E7800000 
+ 409              	.LVL38:
+ 410              	.LBE10:
+  62:src/SleepQueue.cpp ****     {
+ 411              		.loc 1 62 5
+ 412 0234 6FF09FFB 		j	.L31
+ 413              	.LVL39:
+ 414              	.L28:
+  72:src/SleepQueue.cpp ****     }
+  73:src/SleepQueue.cpp **** }
+ 415              		.loc 1 73 1
+GAS LISTING /tmp/cc23l889.s 			page 11
+
+
+ 416 0238 83308102 		ld	ra,40(sp)
+ 417              		.cfi_restore 1
+ 418 023c 03340102 		ld	s0,32(sp)
+ 419              		.cfi_restore 8
+ 420              		.cfi_def_cfa 2, 48
+ 421 0240 83348101 		ld	s1,24(sp)
+ 422              		.cfi_restore 9
+ 423 0244 03390101 		ld	s2,16(sp)
+ 424              		.cfi_restore 18
+ 425 0248 83398100 		ld	s3,8(sp)
+ 426              		.cfi_restore 19
+ 427              	.LVL40:
+ 428 024c 13010103 		addi	sp,sp,48
+ 429              		.cfi_def_cfa_offset 0
+ 430 0250 67800000 		jr	ra
+ 431              	.LVL41:
+ 432              	.L33:
+ 433 0254 67800000 		ret
+ 434              		.cfi_endproc
+ 435              	.LFE18:
+ 437              		.bss
+ 438              		.align	3
+ 439              		.set	.LANCHOR0,. + 0
+ 442              	_ZGVZN10SleepQueue11getInstanceEvE8instance:
+ 443 0000 00000000 		.zero	8
+ 443      00000000 
+ 446              	_ZZN10SleepQueue11getInstanceEvE8instance:
+ 447 0008 00000000 		.zero	8
+ 447      00000000 
+ 448              		.text
+ 449              	.Letext0:
+ 450              		.file 3 "src/../h/../h/../lib/hw.h"
+ 451              		.file 4 "src/../h/SleepQueue.hpp"
+ 452              		.file 5 "src/../h/MemoryAllocator.hpp"
+ 453              		.file 6 "src/../h/Scheduler.hpp"
+GAS LISTING /tmp/cc23l889.s 			page 12
+
+
+DEFINED SYMBOLS
+                            *ABS*:0000000000000000 SleepQueue.cpp
+     /tmp/cc23l889.s:9      .text:0000000000000000 _ZN10SleepQueueC2Ev
+     /tmp/cc23l889.s:13     .text:0000000000000000 .L0 
+     /tmp/cc23l889.s:15     .text:0000000000000000 .L0 
+     /tmp/cc23l889.s:16     .text:0000000000000004 .L0 
+     /tmp/cc23l889.s:18     .text:0000000000000008 .L0 
+     /tmp/cc23l889.s:20     .text:000000000000000c .L0 
+     /tmp/cc23l889.s:23     .text:000000000000000c .L0 
+     /tmp/cc23l889.s:26     .text:0000000000000010 .L0 
+     /tmp/cc23l889.s:27     .text:0000000000000014 .L0 
+     /tmp/cc23l889.s:28     .text:0000000000000014 .L0 
+     /tmp/cc23l889.s:30     .text:0000000000000018 .L0 
+     /tmp/cc23l889.s:32     .text:000000000000001c .L0 
+     /tmp/cc23l889.s:9      .text:0000000000000000 _ZN10SleepQueueC1Ev
+     /tmp/cc23l889.s:40     .text:000000000000001c _ZN10SleepQueue11getInstanceEv
+     /tmp/cc23l889.s:43     .text:000000000000001c .L0 
+     /tmp/cc23l889.s:44     .text:000000000000001c .L0 
+     /tmp/cc23l889.s:45     .text:000000000000001c .L0 
+     /tmp/cc23l889.s:46     .text:000000000000001c .L0 
+     /tmp/cc23l889.s:49     .text:0000000000000028 .L0 
+     /tmp/cc23l889.s:50     .text:0000000000000028 .L0 
+     /tmp/cc23l889.s:54     .text:0000000000000034 .L0 
+     /tmp/cc23l889.s:55     .text:0000000000000038 .L0 
+     /tmp/cc23l889.s:58     .text:0000000000000040 .L0 
+     /tmp/cc23l889.s:59     .text:0000000000000040 .L0 
+     /tmp/cc23l889.s:61     .text:0000000000000044 .L0 
+     /tmp/cc23l889.s:63     .text:0000000000000044 .L0 
+     /tmp/cc23l889.s:69     .text:0000000000000060 .L0 
+     /tmp/cc23l889.s:70     .text:0000000000000060 .L0 
+     /tmp/cc23l889.s:72     .text:000000000000006c .L0 
+     /tmp/cc23l889.s:74     .text:0000000000000070 .L0 
+     /tmp/cc23l889.s:75     .text:0000000000000070 .L0 
+     /tmp/cc23l889.s:77     .text:0000000000000074 .L0 
+     /tmp/cc23l889.s:79     .text:0000000000000078 .L0 
+     /tmp/cc23l889.s:85     .text:0000000000000078 _ZN10SleepQueue12allocateNodeEP3TCBm
+     /tmp/cc23l889.s:88     .text:0000000000000078 .L0 
+     /tmp/cc23l889.s:90     .text:0000000000000078 .L0 
+     /tmp/cc23l889.s:91     .text:000000000000007c .L0 
+     /tmp/cc23l889.s:96     .text:000000000000008c .L0 
+     /tmp/cc23l889.s:97     .text:000000000000008c .L0 
+     /tmp/cc23l889.s:98     .text:000000000000008c .L0 
+     /tmp/cc23l889.s:99     .text:000000000000008c .L0 
+     /tmp/cc23l889.s:101    .text:0000000000000090 .L0 
+     /tmp/cc23l889.s:106    .text:0000000000000098 .L0 
+     /tmp/cc23l889.s:107    .text:0000000000000098 .L0 
+     /tmp/cc23l889.s:108    .text:0000000000000098 .L0 
+     /tmp/cc23l889.s:111    .text:00000000000000a0 .L0 
+     /tmp/cc23l889.s:115    .text:00000000000000ac .L0 
+     /tmp/cc23l889.s:117    .text:00000000000000b0 .L0 
+     /tmp/cc23l889.s:118    .text:00000000000000b0 .L0 
+     /tmp/cc23l889.s:120    .text:00000000000000b4 .L0 
+     /tmp/cc23l889.s:121    .text:00000000000000b4 .L0 
+     /tmp/cc23l889.s:123    .text:00000000000000b8 .L0 
+     /tmp/cc23l889.s:124    .text:00000000000000b8 .L0 
+     /tmp/cc23l889.s:127    .text:00000000000000bc .L0 
+     /tmp/cc23l889.s:128    .text:00000000000000bc .L0 
+GAS LISTING /tmp/cc23l889.s 			page 13
+
+
+     /tmp/cc23l889.s:129    .text:00000000000000c0 .L0 
+     /tmp/cc23l889.s:131    .text:00000000000000c4 .L0 
+     /tmp/cc23l889.s:132    .text:00000000000000c4 .L0 
+     /tmp/cc23l889.s:134    .text:00000000000000c8 .L0 
+     /tmp/cc23l889.s:137    .text:00000000000000cc .L0 
+     /tmp/cc23l889.s:140    .text:00000000000000d0 .L0 
+     /tmp/cc23l889.s:142    .text:00000000000000d4 .L0 
+     /tmp/cc23l889.s:148    .text:00000000000000d4 _ZN10SleepQueue3putEP3TCBm
+     /tmp/cc23l889.s:151    .text:00000000000000d4 .L0 
+     /tmp/cc23l889.s:153    .text:00000000000000d4 .L0 
+     /tmp/cc23l889.s:154    .text:00000000000000d4 .L0 
+     /tmp/cc23l889.s:156    .text:00000000000000d8 .L0 
+     /tmp/cc23l889.s:157    .text:00000000000000dc .L0 
+     /tmp/cc23l889.s:165    .text:00000000000000f8 .L0 
+     /tmp/cc23l889.s:166    .text:00000000000000f8 .L0 
+     /tmp/cc23l889.s:167    .text:00000000000000f8 .L0 
+     /tmp/cc23l889.s:168    .text:00000000000000f8 .L0 
+     /tmp/cc23l889.s:169    .text:00000000000000f8 .L0 
+     /tmp/cc23l889.s:170    .text:00000000000000f8 .L0 
+     /tmp/cc23l889.s:171    .text:00000000000000f8 .L0 
+     /tmp/cc23l889.s:173    .text:00000000000000fc .L0 
+     /tmp/cc23l889.s:178    .text:0000000000000108 .L0 
+     /tmp/cc23l889.s:180    .text:000000000000010c .L0 
+     /tmp/cc23l889.s:181    .text:000000000000010c .L0 
+     /tmp/cc23l889.s:184    .text:0000000000000110 .L0 
+     /tmp/cc23l889.s:185    .text:0000000000000110 .L0 
+     /tmp/cc23l889.s:189    .text:0000000000000114 .L0 
+     /tmp/cc23l889.s:190    .text:0000000000000114 .L0 
+     /tmp/cc23l889.s:192    .text:0000000000000118 .L0 
+     /tmp/cc23l889.s:194    .text:000000000000011c .L0 
+     /tmp/cc23l889.s:196    .text:0000000000000120 .L0 
+     /tmp/cc23l889.s:197    .text:0000000000000120 .L0 
+     /tmp/cc23l889.s:200    .text:0000000000000124 .L0 
+     /tmp/cc23l889.s:201    .text:0000000000000124 .L0 
+     /tmp/cc23l889.s:202    .text:0000000000000124 .L0 
+     /tmp/cc23l889.s:204    .text:0000000000000128 .L0 
+     /tmp/cc23l889.s:207    .text:000000000000012c .L0 
+     /tmp/cc23l889.s:210    .text:0000000000000130 .L0 
+     /tmp/cc23l889.s:211    .text:0000000000000130 .L0 
+     /tmp/cc23l889.s:220    .text:0000000000000144 .L0 
+     /tmp/cc23l889.s:222    .text:0000000000000148 .L0 
+     /tmp/cc23l889.s:223    .text:0000000000000148 .L0 
+     /tmp/cc23l889.s:225    .text:000000000000014c .L0 
+     /tmp/cc23l889.s:227    .text:0000000000000150 .L0 
+     /tmp/cc23l889.s:228    .text:0000000000000150 .L0 
+     /tmp/cc23l889.s:231    .text:0000000000000154 .L0 
+     /tmp/cc23l889.s:233    .text:0000000000000158 .L0 
+     /tmp/cc23l889.s:234    .text:0000000000000158 .L0 
+     /tmp/cc23l889.s:244    .text:0000000000000164 .L0 
+     /tmp/cc23l889.s:245    .text:0000000000000164 .L0 
+     /tmp/cc23l889.s:246    .text:0000000000000164 .L0 
+     /tmp/cc23l889.s:252    .text:000000000000016c .L0 
+     /tmp/cc23l889.s:253    .text:000000000000016c .L0 
+     /tmp/cc23l889.s:257    .text:0000000000000170 .L0 
+     /tmp/cc23l889.s:258    .text:0000000000000174 .L0 
+     /tmp/cc23l889.s:259    .text:0000000000000174 .L0 
+     /tmp/cc23l889.s:261    .text:0000000000000178 .L0 
+GAS LISTING /tmp/cc23l889.s 			page 14
+
+
+     /tmp/cc23l889.s:262    .text:0000000000000178 .L0 
+     /tmp/cc23l889.s:264    .text:000000000000017c .L0 
+     /tmp/cc23l889.s:266    .text:0000000000000180 .L0 
+     /tmp/cc23l889.s:268    .text:0000000000000184 .L0 
+     /tmp/cc23l889.s:270    .text:0000000000000188 .L0 
+     /tmp/cc23l889.s:273    .text:000000000000018c .L0 
+     /tmp/cc23l889.s:276    .text:0000000000000190 .L0 
+     /tmp/cc23l889.s:280    .text:0000000000000194 .L0 
+     /tmp/cc23l889.s:282    .text:0000000000000194 .L0 
+     /tmp/cc23l889.s:283    .text:0000000000000194 .L0 
+     /tmp/cc23l889.s:287    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:288    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:289    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:290    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:291    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:292    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:293    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:294    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:296    .text:000000000000019c .L0 
+     /tmp/cc23l889.s:299    .text:00000000000001a0 .L0 
+     /tmp/cc23l889.s:302    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:303    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:304    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:305    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:306    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:307    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:308    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:309    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:311    .text:00000000000001a4 .L0 
+     /tmp/cc23l889.s:317    .text:00000000000001ac .L0 
+     /tmp/cc23l889.s:320    .text:00000000000001b4 .L0 
+     /tmp/cc23l889.s:326    .text:00000000000001b4 _ZN10SleepQueue4tickEv
+     /tmp/cc23l889.s:329    .text:00000000000001b4 .L0 
+     /tmp/cc23l889.s:331    .text:00000000000001b4 .L0 
+     /tmp/cc23l889.s:332    .text:00000000000001b4 .L0 
+     /tmp/cc23l889.s:333    .text:00000000000001b4 .L0 
+     /tmp/cc23l889.s:335    .text:00000000000001b8 .L0 
+     /tmp/cc23l889.s:337    .text:00000000000001bc .L0 
+     /tmp/cc23l889.s:338    .text:00000000000001c0 .L0 
+     /tmp/cc23l889.s:344    .text:00000000000001d4 .L0 
+     /tmp/cc23l889.s:345    .text:00000000000001d4 .L0 
+     /tmp/cc23l889.s:346    .text:00000000000001d4 .L0 
+     /tmp/cc23l889.s:347    .text:00000000000001d4 .L0 
+     /tmp/cc23l889.s:348    .text:00000000000001d4 .L0 
+     /tmp/cc23l889.s:350    .text:00000000000001d8 .L0 
+     /tmp/cc23l889.s:353    .text:00000000000001dc .L0 
+     /tmp/cc23l889.s:354    .text:00000000000001dc .L0 
+     /tmp/cc23l889.s:356    .text:00000000000001e0 .L0 
+     /tmp/cc23l889.s:358    .text:00000000000001e4 .L0 
+     /tmp/cc23l889.s:359    .text:00000000000001e4 .L0 
+     /tmp/cc23l889.s:364    .text:00000000000001ec .L0 
+     /tmp/cc23l889.s:365    .text:00000000000001ec .L0 
+     /tmp/cc23l889.s:366    .text:00000000000001ec .L0 
+     /tmp/cc23l889.s:368    .text:00000000000001f0 .L0 
+     /tmp/cc23l889.s:370    .text:00000000000001f4 .L0 
+     /tmp/cc23l889.s:372    .text:00000000000001f8 .L0 
+     /tmp/cc23l889.s:376    .text:00000000000001fc .L0 
+GAS LISTING /tmp/cc23l889.s 			page 15
+
+
+     /tmp/cc23l889.s:377    .text:00000000000001fc .L0 
+     /tmp/cc23l889.s:378    .text:00000000000001fc .L0 
+     /tmp/cc23l889.s:380    .text:0000000000000200 .L0 
+     /tmp/cc23l889.s:382    .text:0000000000000204 .L0 
+     /tmp/cc23l889.s:383    .text:0000000000000204 .L0 
+     /tmp/cc23l889.s:388    .text:0000000000000208 .L0 
+     /tmp/cc23l889.s:389    .text:0000000000000208 .L0 
+     /tmp/cc23l889.s:390    .text:0000000000000208 .L0 
+     /tmp/cc23l889.s:395    .text:000000000000020c .L0 
+     /tmp/cc23l889.s:396    .text:000000000000020c .L0 
+     /tmp/cc23l889.s:399    .text:0000000000000214 .L0 
+     /tmp/cc23l889.s:403    .text:0000000000000220 .L0 
+     /tmp/cc23l889.s:404    .text:0000000000000220 .L0 
+     /tmp/cc23l889.s:407    .text:0000000000000228 .L0 
+     /tmp/cc23l889.s:412    .text:0000000000000234 .L0 
+     /tmp/cc23l889.s:416    .text:0000000000000238 .L0 
+     /tmp/cc23l889.s:417    .text:000000000000023c .L0 
+     /tmp/cc23l889.s:419    .text:0000000000000240 .L0 
+     /tmp/cc23l889.s:420    .text:0000000000000240 .L0 
+     /tmp/cc23l889.s:422    .text:0000000000000244 .L0 
+     /tmp/cc23l889.s:424    .text:0000000000000248 .L0 
+     /tmp/cc23l889.s:426    .text:000000000000024c .L0 
+     /tmp/cc23l889.s:429    .text:0000000000000250 .L0 
+     /tmp/cc23l889.s:434    .text:0000000000000258 .L0 
+     /tmp/cc23l889.s:439    .bss:0000000000000000 .LANCHOR0
+     /tmp/cc23l889.s:442    .bss:0000000000000000 _ZGVZN10SleepQueue11getInstanceEvE8instance
+     /tmp/cc23l889.s:446    .bss:0000000000000008 _ZZN10SleepQueue11getInstanceEvE8instance
+     /tmp/cc23l889.s:454    .text:0000000000000258 .L0 
+     /tmp/cc23l889.s:46     .text:000000000000001c .L0 
+     /tmp/cc23l889.s:50     .text:0000000000000028 .L0 
+     /tmp/cc23l889.s:63     .text:0000000000000044 .L0 
+     /tmp/cc23l889.s:67     .text:0000000000000058 .L0 
+     /tmp/cc23l889.s:70     .text:0000000000000060 .L0 
+     /tmp/cc23l889.s:52     .text:0000000000000034 .L9
+     /tmp/cc23l889.s:126    .text:00000000000000bc .L10
+     /tmp/cc23l889.s:286    .text:000000000000019c .L20
+     /tmp/cc23l889.s:301    .text:00000000000001a4 .L21
+     /tmp/cc23l889.s:208    .text:0000000000000130 .L15
+     /tmp/cc23l889.s:187    .text:0000000000000114 .L16
+     /tmp/cc23l889.s:315    .text:00000000000001ac .L22
+     /tmp/cc23l889.s:279    .text:0000000000000194 .L27
+     /tmp/cc23l889.s:238    .text:0000000000000164 .L19
+     /tmp/cc23l889.s:229    .text:0000000000000154 .L18
+     /tmp/cc23l889.s:255    .text:0000000000000170 .L14
+     /tmp/cc23l889.s:432    .text:0000000000000254 .L33
+     /tmp/cc23l889.s:362    .text:00000000000001ec .L31
+     /tmp/cc23l889.s:414    .text:0000000000000238 .L28
+     /tmp/cc23l889.s:1771   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/cc23l889.s:3215   .debug_str:00000000000005fe .LASF114
+     /tmp/cc23l889.s:3057   .debug_str:000000000000014f .LASF115
+     /tmp/cc23l889.s:3055   .debug_str:000000000000012c .LASF116
+     /tmp/cc23l889.s:5      .text:0000000000000000 .Ltext0
+     /tmp/cc23l889.s:449    .text:0000000000000258 .Letext0
+     /tmp/cc23l889.s:3009   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/cc23l889.s:3145   .debug_str:00000000000003d7 .LASF0
+     /tmp/cc23l889.s:3159   .debug_str:000000000000044c .LASF1
+     /tmp/cc23l889.s:3123   .debug_str:000000000000034b .LASF2
+GAS LISTING /tmp/cc23l889.s 			page 16
+
+
+     /tmp/cc23l889.s:3091   .debug_str:000000000000025f .LASF4
+     /tmp/cc23l889.s:3193   .debug_str:000000000000053e .LASF3
+     /tmp/cc23l889.s:3033   .debug_str:000000000000009b .LASF5
+     /tmp/cc23l889.s:3063   .debug_str:000000000000016c .LASF6
+     /tmp/cc23l889.s:3161   .debug_str:000000000000045f .LASF7
+     /tmp/cc23l889.s:3143   .debug_str:00000000000003c4 .LASF8
+     /tmp/cc23l889.s:3231   .debug_str:0000000000000751 .LASF9
+     /tmp/cc23l889.s:3081   .debug_str:00000000000001fb .LASF10
+     /tmp/cc23l889.s:3171   .debug_str:00000000000004a2 .LASF11
+     /tmp/cc23l889.s:3219   .debug_str:00000000000006ce .LASF12
+     /tmp/cc23l889.s:3039   .debug_str:00000000000000c4 .LASF13
+     /tmp/cc23l889.s:3013   .debug_str:0000000000000008 .LASF14
+     /tmp/cc23l889.s:3049   .debug_str:000000000000010a .LASF15
+     /tmp/cc23l889.s:3189   .debug_str:0000000000000518 .LASF16
+     /tmp/cc23l889.s:3149   .debug_str:00000000000003ed .LASF17
+     /tmp/cc23l889.s:3019   .debug_str:000000000000002c .LASF117
+     /tmp/cc23l889.s:3107   .debug_str:00000000000002c9 .LASF18
+     /tmp/cc23l889.s:3157   .debug_str:0000000000000435 .LASF19
+     /tmp/cc23l889.s:3181   .debug_str:00000000000004e4 .LASF118
+     /tmp/cc23l889.s:3041   .debug_str:00000000000000d4 .LASF21
+     /tmp/cc23l889.s:3101   .debug_str:000000000000028e .LASF23
+     /tmp/cc23l889.s:3257   .debug_str:000000000000082d .LASF52
+     /tmp/cc23l889.s:3227   .debug_str:000000000000071f .LASF54
+     /tmp/cc23l889.s:3203   .debug_str:000000000000058f .LASF48
+     /tmp/cc23l889.s:3151   .debug_str:0000000000000403 .LASF50
+     /tmp/cc23l889.s:3125   .debug_str:0000000000000359 .LASF20
+     /tmp/cc23l889.s:3089   .debug_str:0000000000000248 .LASF28
+     /tmp/cc23l889.s:3163   .debug_str:0000000000000472 .LASF22
+     /tmp/cc23l889.s:3113   .debug_str:00000000000002fe .LASF24
+     /tmp/cc23l889.s:3017   .debug_str:0000000000000022 .LASF25
+     /tmp/cc23l889.s:3167   .debug_str:0000000000000484 .LASF26
+     /tmp/cc23l889.s:3095   .debug_str:0000000000000275 .LASF27
+     /tmp/cc23l889.s:3225   .debug_str:0000000000000709 .LASF29
+     /tmp/cc23l889.s:3211   .debug_str:00000000000005db .LASF30
+     /tmp/cc23l889.s:3255   .debug_str:0000000000000815 .LASF31
+     /tmp/cc23l889.s:3241   .debug_str:00000000000007a7 .LASF32
+     /tmp/cc23l889.s:3067   .debug_str:000000000000017a .LASF33
+     /tmp/cc23l889.s:3115   .debug_str:0000000000000314 .LASF34
+     /tmp/cc23l889.s:3029   .debug_str:000000000000005e .LASF35
+     /tmp/cc23l889.s:3093   .debug_str:0000000000000266 .LASF36
+     /tmp/cc23l889.s:3251   .debug_str:00000000000007f5 .LASF37
+     /tmp/cc23l889.s:3191   .debug_str:000000000000052e .LASF38
+     /tmp/cc23l889.s:3083   .debug_str:0000000000000209 .LASF39
+     /tmp/cc23l889.s:3187   .debug_str:000000000000050d .LASF40
+     /tmp/cc23l889.s:3213   .debug_str:00000000000005e8 .LASF42
+     /tmp/cc23l889.s:3119   .debug_str:0000000000000334 .LASF41
+     /tmp/cc23l889.s:3085   .debug_str:0000000000000224 .LASF43
+     /tmp/cc23l889.s:3147   .debug_str:00000000000003e4 .LASF44
+     /tmp/cc23l889.s:3117   .debug_str:0000000000000321 .LASF45
+     /tmp/cc23l889.s:3243   .debug_str:00000000000007b4 .LASF46
+     /tmp/cc23l889.s:3207   .debug_str:00000000000005bb .LASF47
+     /tmp/cc23l889.s:3199   .debug_str:000000000000056b .LASF49
+     /tmp/cc23l889.s:3185   .debug_str:0000000000000500 .LASF51
+     /tmp/cc23l889.s:3195   .debug_str:0000000000000550 .LASF119
+     /tmp/cc23l889.s:3111   .debug_str:00000000000002ef .LASF53
+     /tmp/cc23l889.s:3109   .debug_str:00000000000002d5 .LASF55
+     /tmp/cc23l889.s:3103   .debug_str:00000000000002a4 .LASF56
+GAS LISTING /tmp/cc23l889.s 			page 17
+
+
+     /tmp/cc23l889.s:3077   .debug_str:00000000000001cd .LASF57
+     /tmp/cc23l889.s:3097   .debug_str:0000000000000280 .LASF58
+     /tmp/cc23l889.s:3011   .debug_str:0000000000000000 .LASF59
+     /tmp/cc23l889.s:3015   .debug_str:0000000000000018 .LASF60
+     /tmp/cc23l889.s:3099   .debug_str:0000000000000289 .LASF61
+     /tmp/cc23l889.s:3051   .debug_str:0000000000000116 .LASF62
+     /tmp/cc23l889.s:3153   .debug_str:000000000000041b .LASF63
+     /tmp/cc23l889.s:3075   .debug_str:00000000000001c5 .LASF64
+     /tmp/cc23l889.s:3037   .debug_str:00000000000000b9 .LASF65
+     /tmp/cc23l889.s:3043   .debug_str:00000000000000df .LASF120
+     /tmp/cc23l889.s:3201   .debug_str:000000000000057b .LASF121
+     /tmp/cc23l889.s:3023   .debug_str:0000000000000046 .LASF66
+     /tmp/cc23l889.s:3087   .debug_str:000000000000023d .LASF67
+     /tmp/cc23l889.s:3025   .debug_str:000000000000004b .LASF82
+     /tmp/cc23l889.s:3165   .debug_str:000000000000047d .LASF68
+     /tmp/cc23l889.s:3233   .debug_str:0000000000000761 .LASF69
+     /tmp/cc23l889.s:3253   .debug_str:0000000000000810 .LASF70
+     /tmp/cc23l889.s:3217   .debug_str:00000000000006c2 .LASF71
+     /tmp/cc23l889.s:3127   .debug_str:0000000000000365 .LASF72
+     /tmp/cc23l889.s:3179   .debug_str:00000000000004c9 .LASF98
+     /tmp/cc23l889.s:3247   .debug_str:00000000000007e6 .LASF73
+     /tmp/cc23l889.s:3183   .debug_str:00000000000004e9 .LASF74
+     /tmp/cc23l889.s:3141   .debug_str:00000000000003b0 .LASF75
+     /tmp/cc23l889.s:3061   .debug_str:0000000000000167 .LASF76
+     /tmp/cc23l889.s:3133   .debug_str:000000000000038e .LASF77
+     /tmp/cc23l889.s:3245   .debug_str:00000000000007c1 .LASF78
+     /tmp/cc23l889.s:3035   .debug_str:00000000000000a2 .LASF79
+     /tmp/cc23l889.s:3135   .debug_str:000000000000039b .LASF80
+     /tmp/cc23l889.s:3223   .debug_str:00000000000006f2 .LASF81
+     /tmp/cc23l889.s:3047   .debug_str:0000000000000100 .LASF83
+     /tmp/cc23l889.s:3137   .debug_str:00000000000003a5 .LASF84
+     /tmp/cc23l889.s:3155   .debug_str:0000000000000425 .LASF85
+     /tmp/cc23l889.s:3031   .debug_str:0000000000000077 .LASF86
+     /tmp/cc23l889.s:3197   .debug_str:0000000000000561 .LASF87
+     /tmp/cc23l889.s:3205   .debug_str:000000000000059a .LASF88
+     /tmp/cc23l889.s:3175   .debug_str:00000000000004bb .LASF89
+     /tmp/cc23l889.s:3079   .debug_str:00000000000001da .LASF90
+     /tmp/cc23l889.s:3027   .debug_str:0000000000000055 .LASF91
+     /tmp/cc23l889.s:3069   .debug_str:0000000000000193 .LASF92
+     /tmp/cc23l889.s:3229   .debug_str:0000000000000735 .LASF93
+     /tmp/cc23l889.s:3239   .debug_str:000000000000078b .LASF94
+     /tmp/cc23l889.s:3169   .debug_str:0000000000000498 .LASF95
+     /tmp/cc23l889.s:3073   .debug_str:00000000000001c0 .LASF96
+     /tmp/cc23l889.s:3105   .debug_str:00000000000002ac .LASF97
+     /tmp/cc23l889.s:3071   .debug_str:00000000000001ac .LASF99
+     /tmp/cc23l889.s:3045   .debug_str:00000000000000e8 .LASF100
+     /tmp/cc23l889.s:3021   .debug_str:0000000000000034 .LASF101
+     /tmp/cc23l889.s:3129   .debug_str:0000000000000384 .LASF102
+     /tmp/cc23l889.s:3221   .debug_str:00000000000006dd .LASF103
+     /tmp/cc23l889.s:3235   .debug_str:000000000000076e .LASF104
+     /tmp/cc23l889.s:327    .text:00000000000001b4 .LFB18
+     /tmp/cc23l889.s:435    .text:0000000000000258 .LFE18
+     /tmp/cc23l889.s:3177   .debug_str:00000000000004c4 .LASF107
+     /tmp/cc23l889.s:2698   .debug_loc:0000000000000000 .LLST12
+     /tmp/cc23l889.s:373    .text:00000000000001fc .LBB10
+     /tmp/cc23l889.s:410    .text:0000000000000234 .LBE10
+     /tmp/cc23l889.s:3237   .debug_str:0000000000000783 .LASF105
+GAS LISTING /tmp/cc23l889.s 			page 18
+
+
+     /tmp/cc23l889.s:2720   .debug_loc:000000000000005f .LLST13
+     /tmp/cc23l889.s:3053   .debug_str:000000000000011c .LASF106
+     /tmp/cc23l889.s:2727   .debug_loc:0000000000000082 .LLST14
+     /tmp/cc23l889.s:386    .text:0000000000000208 .LBB11
+     /tmp/cc23l889.s:393    .text:000000000000020c .LBE11
+     /tmp/cc23l889.s:2734   .debug_loc:00000000000000a5 .LLST15
+     /tmp/cc23l889.s:2742   .debug_loc:00000000000000c9 .LLST16
+     /tmp/cc23l889.s:397    .text:0000000000000214 .LVL35
+     /tmp/cc23l889.s:401    .text:0000000000000220 .LVL36
+     /tmp/cc23l889.s:405    .text:0000000000000228 .LVL37
+     /tmp/cc23l889.s:409    .text:0000000000000234 .LVL38
+     /tmp/cc23l889.s:149    .text:00000000000000d4 .LFB17
+     /tmp/cc23l889.s:321    .text:00000000000001b4 .LFE17
+     /tmp/cc23l889.s:2749   .debug_loc:00000000000000ec .LLST3
+     /tmp/cc23l889.s:2790   .debug_loc:000000000000019a .LLST4
+     /tmp/cc23l889.s:3173   .debug_str:00000000000004b1 .LASF108
+     /tmp/cc23l889.s:2820   .debug_loc:000000000000021f .LLST5
+     /tmp/cc23l889.s:2845   .debug_loc:0000000000000281 .LLST6
+     /tmp/cc23l889.s:3131   .debug_str:0000000000000389 .LASF109
+     /tmp/cc23l889.s:2869   .debug_loc:00000000000002f1 .LLST7
+     /tmp/cc23l889.s:3249   .debug_str:00000000000007eb .LASF110
+     /tmp/cc23l889.s:2897   .debug_loc:0000000000000374 .LLST8
+     /tmp/cc23l889.s:3059   .debug_str:0000000000000162 .LASF111
+     /tmp/cc23l889.s:2916   .debug_loc:00000000000003d0 .LLST9
+     /tmp/cc23l889.s:241    .text:0000000000000164 .LBB8
+     /tmp/cc23l889.s:250    .text:000000000000016c .LBE8
+     /tmp/cc23l889.s:2931   .debug_loc:0000000000000419 .LLST10
+     /tmp/cc23l889.s:2939   .debug_loc:000000000000043d .LLST11
+     /tmp/cc23l889.s:218    .text:0000000000000144 .LVL16
+     /tmp/cc23l889.s:86     .text:0000000000000078 .LFB16
+     /tmp/cc23l889.s:143    .text:00000000000000d4 .LFE16
+     /tmp/cc23l889.s:2946   .debug_loc:0000000000000460 .LLST0
+     /tmp/cc23l889.s:2960   .debug_loc:0000000000000499 .LLST1
+     /tmp/cc23l889.s:2978   .debug_loc:00000000000004e5 .LLST2
+     /tmp/cc23l889.s:3065   .debug_str:0000000000000173 .LASF112
+     /tmp/cc23l889.s:109    .text:00000000000000a0 .LVL4
+     /tmp/cc23l889.s:113    .text:00000000000000ac .LVL5
+     /tmp/cc23l889.s:41     .text:000000000000001c .LFB15
+     /tmp/cc23l889.s:80     .text:0000000000000078 .LFE15
+     /tmp/cc23l889.s:3121   .debug_str:0000000000000342 .LASF113
+     /tmp/cc23l889.s:65     .text:0000000000000054 .LVL1
+     /tmp/cc23l889.s:3209   .debug_str:00000000000005c7 .LASF122
+     /tmp/cc23l889.s:10     .text:0000000000000000 .LFB13
+     /tmp/cc23l889.s:33     .text:000000000000001c .LFE13
+     /tmp/cc23l889.s:3139   .debug_str:00000000000003aa .LASF123
+     /tmp/cc23l889.s:330    .text:00000000000001b4 .LVL30
+     /tmp/cc23l889.s:361    .text:00000000000001ec .LVL31
+     /tmp/cc23l889.s:427    .text:000000000000024c .LVL40
+     /tmp/cc23l889.s:431    .text:0000000000000254 .LVL41
+     /tmp/cc23l889.s:375    .text:00000000000001fc .LVL32
+     /tmp/cc23l889.s:413    .text:0000000000000238 .LVL39
+     /tmp/cc23l889.s:384    .text:0000000000000208 .LVL33
+     /tmp/cc23l889.s:391    .text:000000000000020c .LVL34
+     /tmp/cc23l889.s:152    .text:00000000000000d4 .LVL8
+     /tmp/cc23l889.s:216    .text:000000000000013c .LVL15
+     /tmp/cc23l889.s:274    .text:000000000000018c .LVL22
+     /tmp/cc23l889.s:278    .text:0000000000000194 .LVL23
+GAS LISTING /tmp/cc23l889.s 			page 19
+
+
+     /tmp/cc23l889.s:285    .text:000000000000019c .LVL24
+     /tmp/cc23l889.s:297    .text:00000000000001a0 .LVL25
+     /tmp/cc23l889.s:300    .text:00000000000001a4 .LVL26
+     /tmp/cc23l889.s:312    .text:00000000000001a8 .LVL27
+     /tmp/cc23l889.s:214    .text:0000000000000138 .LVL14
+     /tmp/cc23l889.s:271    .text:0000000000000188 .LVL21
+     /tmp/cc23l889.s:314    .text:00000000000001ac .LVL28
+     /tmp/cc23l889.s:212    .text:0000000000000134 .LVL13
+     /tmp/cc23l889.s:182    .text:0000000000000110 .LVL9
+     /tmp/cc23l889.s:198    .text:0000000000000124 .LVL11
+     /tmp/cc23l889.s:205    .text:000000000000012c .LVL12
+     /tmp/cc23l889.s:254    .text:0000000000000170 .LVL20
+     /tmp/cc23l889.s:186    .text:0000000000000114 .LVL10
+     /tmp/cc23l889.s:236    .text:0000000000000160 .LVL17
+     /tmp/cc23l889.s:318    .text:00000000000001b0 .LVL29
+     /tmp/cc23l889.s:240    .text:0000000000000164 .LVL18
+     /tmp/cc23l889.s:248    .text:000000000000016c .LVL19
+     /tmp/cc23l889.s:89     .text:0000000000000078 .LVL2
+     /tmp/cc23l889.s:138    .text:00000000000000cc .LVL7
+     /tmp/cc23l889.s:135    .text:00000000000000c8 .LVL6
+     /tmp/cc23l889.s:455    .debug_info:0000000000000000 .Ldebug_info0
+
+UNDEFINED SYMBOLS
+_ZN15MemoryAllocator11getInstanceEv
+_ZN15MemoryAllocator9mem_allocEm
+_ZN9Scheduler11getInstanceEv
+_ZN9Scheduler3putEP3TCB
+_ZN15MemoryAllocator8mem_freeEPv

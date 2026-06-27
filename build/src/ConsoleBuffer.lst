@@ -1,0 +1,476 @@
+GAS LISTING /tmp/cc1A5A9l.s 			page 1
+
+
+   1              		.file	"ConsoleBuffer.cpp"
+   2              		.option pic
+   3              		.option norelax
+   4              		.text
+   5              	.Ltext0:
+   6              		.align	2
+   7              		.globl	_ZN13ConsoleBufferC2Ev
+   9              	_ZN13ConsoleBufferC2Ev:
+  10              	.LFB1:
+  11              		.file 1 "src/ConsoleBuffer.cpp"
+   1:src/ConsoleBuffer.cpp **** #include "../h/ConsoleBuffer.hpp"
+   2:src/ConsoleBuffer.cpp **** 
+   3:src/ConsoleBuffer.cpp **** ConsoleBuffer::ConsoleBuffer() : head(0), tail(0), count(0) {}
+  12              		.loc 1 3 1
+  13              		.cfi_startproc
+  14              	.LVL0:
+  15 0000 130101FF 		addi	sp,sp,-16
+  16              		.cfi_def_cfa_offset 16
+  17 0004 23348100 		sd	s0,8(sp)
+  18              		.cfi_offset 8, -8
+  19 0008 13040101 		addi	s0,sp,16
+  20              		.cfi_def_cfa 8, 0
+  21              	.LBB2:
+  22              		.loc 1 3 59 is_stmt 0
+  23 000c 23200510 		sw	zero,256(a0)
+  24 0010 23220510 		sw	zero,260(a0)
+  25 0014 23240510 		sw	zero,264(a0)
+  26              	.LBE2:
+  27              		.loc 1 3 62
+  28 0018 03348100 		ld	s0,8(sp)
+  29              		.cfi_restore 8
+  30              		.cfi_def_cfa 2, 16
+  31 001c 13010101 		addi	sp,sp,16
+  32              		.cfi_def_cfa_offset 0
+  33 0020 67800000 		jr	ra
+  34              		.cfi_endproc
+  35              	.LFE1:
+  37              		.globl	_ZN13ConsoleBufferC1Ev
+  38              		.set	_ZN13ConsoleBufferC1Ev,_ZN13ConsoleBufferC2Ev
+  39              		.align	2
+  40              		.globl	_ZNK13ConsoleBuffer7isEmptyEv
+  42              	_ZNK13ConsoleBuffer7isEmptyEv:
+  43              	.LFB3:
+   4:src/ConsoleBuffer.cpp **** 
+   5:src/ConsoleBuffer.cpp **** bool ConsoleBuffer::isEmpty() const
+   6:src/ConsoleBuffer.cpp **** {
+  44              		.loc 1 6 1 is_stmt 1
+  45              		.cfi_startproc
+  46              	.LVL1:
+  47 0024 130101FF 		addi	sp,sp,-16
+  48              		.cfi_def_cfa_offset 16
+  49 0028 23348100 		sd	s0,8(sp)
+  50              		.cfi_offset 8, -8
+  51 002c 13040101 		addi	s0,sp,16
+  52              		.cfi_def_cfa 8, 0
+   7:src/ConsoleBuffer.cpp ****     return count == 0;
+  53              		.loc 1 7 5
+GAS LISTING /tmp/cc1A5A9l.s 			page 2
+
+
+  54              		.loc 1 7 12 is_stmt 0
+  55 0030 03258510 		lw	a0,264(a0)
+  56              	.LVL2:
+   8:src/ConsoleBuffer.cpp **** }
+  57              		.loc 1 8 1
+  58 0034 13351500 		seqz	a0,a0
+  59 0038 03348100 		ld	s0,8(sp)
+  60              		.cfi_restore 8
+  61              		.cfi_def_cfa 2, 16
+  62 003c 13010101 		addi	sp,sp,16
+  63              		.cfi_def_cfa_offset 0
+  64 0040 67800000 		jr	ra
+  65              		.cfi_endproc
+  66              	.LFE3:
+  68              		.align	2
+  69              		.globl	_ZNK13ConsoleBuffer6isFullEv
+  71              	_ZNK13ConsoleBuffer6isFullEv:
+  72              	.LFB4:
+   9:src/ConsoleBuffer.cpp **** 
+  10:src/ConsoleBuffer.cpp **** bool ConsoleBuffer::isFull() const
+  11:src/ConsoleBuffer.cpp **** {
+  73              		.loc 1 11 1 is_stmt 1
+  74              		.cfi_startproc
+  75              	.LVL3:
+  76 0044 130101FF 		addi	sp,sp,-16
+  77              		.cfi_def_cfa_offset 16
+  78 0048 23348100 		sd	s0,8(sp)
+  79              		.cfi_offset 8, -8
+  80 004c 13040101 		addi	s0,sp,16
+  81              		.cfi_def_cfa 8, 0
+  12:src/ConsoleBuffer.cpp ****     return count == BUFFER_SIZE;
+  82              		.loc 1 12 5
+  83              		.loc 1 12 12 is_stmt 0
+  84 0050 03258510 		lw	a0,264(a0)
+  85              	.LVL4:
+  86              		.loc 1 12 21
+  87 0054 130505F0 		addi	a0,a0,-256
+  13:src/ConsoleBuffer.cpp **** }
+  88              		.loc 1 13 1
+  89 0058 13351500 		seqz	a0,a0
+  90 005c 03348100 		ld	s0,8(sp)
+  91              		.cfi_restore 8
+  92              		.cfi_def_cfa 2, 16
+  93 0060 13010101 		addi	sp,sp,16
+  94              		.cfi_def_cfa_offset 0
+  95 0064 67800000 		jr	ra
+  96              		.cfi_endproc
+  97              	.LFE4:
+  99              		.align	2
+ 100              		.globl	_ZN13ConsoleBuffer3putEc
+ 102              	_ZN13ConsoleBuffer3putEc:
+ 103              	.LFB5:
+  14:src/ConsoleBuffer.cpp **** 
+  15:src/ConsoleBuffer.cpp **** int ConsoleBuffer::put(char c)
+  16:src/ConsoleBuffer.cpp **** {
+ 104              		.loc 1 16 1 is_stmt 1
+ 105              		.cfi_startproc
+GAS LISTING /tmp/cc1A5A9l.s 			page 3
+
+
+ 106              	.LVL5:
+ 107 0068 130101FE 		addi	sp,sp,-32
+ 108              		.cfi_def_cfa_offset 32
+ 109 006c 233C1100 		sd	ra,24(sp)
+ 110 0070 23388100 		sd	s0,16(sp)
+ 111 0074 23349100 		sd	s1,8(sp)
+ 112 0078 23302101 		sd	s2,0(sp)
+ 113              		.cfi_offset 1, -8
+ 114              		.cfi_offset 8, -16
+ 115              		.cfi_offset 9, -24
+ 116              		.cfi_offset 18, -32
+ 117 007c 13040102 		addi	s0,sp,32
+ 118              		.cfi_def_cfa 8, 0
+ 119 0080 93040500 		mv	s1,a0
+ 120 0084 13890500 		mv	s2,a1
+  17:src/ConsoleBuffer.cpp ****     if (isFull()) return -1;
+ 121              		.loc 1 17 5
+ 122              		.loc 1 17 15 is_stmt 0
+ 123 0088 97000000 		call	_ZNK13ConsoleBuffer6isFullEv
+ 123      E7800000 
+ 124              	.LVL6:
+ 125              		.loc 1 17 5
+ 126 0090 63140504 		bnez	a0,.L9
+  18:src/ConsoleBuffer.cpp **** 
+  19:src/ConsoleBuffer.cpp ****     buffer[tail] = c;
+ 127              		.loc 1 19 5 is_stmt 1
+ 128              		.loc 1 19 12 is_stmt 0
+ 129 0094 83A74410 		lw	a5,260(s1)
+ 130              		.loc 1 19 18
+ 131 0098 13970702 		slli	a4,a5,32
+ 132 009c 13570702 		srli	a4,a4,32
+ 133 00a0 3387E400 		add	a4,s1,a4
+ 134 00a4 23002701 		sb	s2,0(a4)
+  20:src/ConsoleBuffer.cpp ****     tail = (tail + 1) % BUFFER_SIZE;
+ 135              		.loc 1 20 5 is_stmt 1
+ 136              		.loc 1 20 18 is_stmt 0
+ 137 00a8 9B871700 		addiw	a5,a5,1
+ 138              		.loc 1 20 23
+ 139 00ac 93F7F70F 		andi	a5,a5,0xff
+ 140              		.loc 1 20 10
+ 141 00b0 23A2F410 		sw	a5,260(s1)
+  21:src/ConsoleBuffer.cpp ****     count++;
+ 142              		.loc 1 21 5 is_stmt 1
+ 143 00b4 83A78410 		lw	a5,264(s1)
+ 144              		.loc 1 21 10 is_stmt 0
+ 145 00b8 9B871700 		addiw	a5,a5,1
+ 146 00bc 23A4F410 		sw	a5,264(s1)
+  22:src/ConsoleBuffer.cpp ****     return 0;
+ 147              		.loc 1 22 5 is_stmt 1
+ 148              	.L8:
+  23:src/ConsoleBuffer.cpp **** }
+ 149              		.loc 1 23 1 is_stmt 0
+ 150 00c0 83308101 		ld	ra,24(sp)
+ 151              		.cfi_remember_state
+ 152              		.cfi_restore 1
+ 153 00c4 03340101 		ld	s0,16(sp)
+ 154              		.cfi_restore 8
+GAS LISTING /tmp/cc1A5A9l.s 			page 4
+
+
+ 155              		.cfi_def_cfa 2, 32
+ 156 00c8 83348100 		ld	s1,8(sp)
+ 157              		.cfi_restore 9
+ 158              	.LVL7:
+ 159 00cc 03390100 		ld	s2,0(sp)
+ 160              		.cfi_restore 18
+ 161 00d0 13010102 		addi	sp,sp,32
+ 162              		.cfi_def_cfa_offset 0
+ 163 00d4 67800000 		jr	ra
+ 164              	.LVL8:
+ 165              	.L9:
+ 166              		.cfi_restore_state
+  17:src/ConsoleBuffer.cpp **** 
+ 167              		.loc 1 17 27
+ 168 00d8 1305F0FF 		li	a0,-1
+ 169 00dc 6FF05FFE 		j	.L8
+ 170              		.cfi_endproc
+ 171              	.LFE5:
+ 173              		.align	2
+ 174              		.globl	_ZN13ConsoleBuffer3getERc
+ 176              	_ZN13ConsoleBuffer3getERc:
+ 177              	.LFB6:
+  24:src/ConsoleBuffer.cpp **** 
+  25:src/ConsoleBuffer.cpp **** int ConsoleBuffer::get(char& c)
+  26:src/ConsoleBuffer.cpp **** {
+ 178              		.loc 1 26 1 is_stmt 1
+ 179              		.cfi_startproc
+ 180              	.LVL9:
+ 181 00e0 130101FE 		addi	sp,sp,-32
+ 182              		.cfi_def_cfa_offset 32
+ 183 00e4 233C1100 		sd	ra,24(sp)
+ 184 00e8 23388100 		sd	s0,16(sp)
+ 185 00ec 23349100 		sd	s1,8(sp)
+ 186 00f0 23302101 		sd	s2,0(sp)
+ 187              		.cfi_offset 1, -8
+ 188              		.cfi_offset 8, -16
+ 189              		.cfi_offset 9, -24
+ 190              		.cfi_offset 18, -32
+ 191 00f4 13040102 		addi	s0,sp,32
+ 192              		.cfi_def_cfa 8, 0
+ 193 00f8 93040500 		mv	s1,a0
+ 194 00fc 13890500 		mv	s2,a1
+  27:src/ConsoleBuffer.cpp ****     if (isEmpty()) return -1;
+ 195              		.loc 1 27 5
+ 196              		.loc 1 27 16 is_stmt 0
+ 197 0100 97000000 		call	_ZNK13ConsoleBuffer7isEmptyEv
+ 197      E7800000 
+ 198              	.LVL10:
+ 199              		.loc 1 27 5
+ 200 0108 63140504 		bnez	a0,.L13
+  28:src/ConsoleBuffer.cpp **** 
+  29:src/ConsoleBuffer.cpp ****     c = buffer[head];
+ 201              		.loc 1 29 5 is_stmt 1
+ 202              		.loc 1 29 20 is_stmt 0
+ 203 010c 83E70410 		lwu	a5,256(s1)
+ 204 0110 B387F400 		add	a5,s1,a5
+ 205 0114 83C70700 		lbu	a5,0(a5)
+GAS LISTING /tmp/cc1A5A9l.s 			page 5
+
+
+ 206              		.loc 1 29 7
+ 207 0118 2300F900 		sb	a5,0(s2)
+  30:src/ConsoleBuffer.cpp ****     head = (head + 1) % BUFFER_SIZE;
+ 208              		.loc 1 30 5 is_stmt 1
+ 209              		.loc 1 30 13 is_stmt 0
+ 210 011c 83A70410 		lw	a5,256(s1)
+ 211              		.loc 1 30 18
+ 212 0120 9B871700 		addiw	a5,a5,1
+ 213              		.loc 1 30 23
+ 214 0124 93F7F70F 		andi	a5,a5,0xff
+ 215              		.loc 1 30 10
+ 216 0128 23A0F410 		sw	a5,256(s1)
+  31:src/ConsoleBuffer.cpp ****     count--;
+ 217              		.loc 1 31 5 is_stmt 1
+ 218 012c 83A78410 		lw	a5,264(s1)
+ 219              		.loc 1 31 10 is_stmt 0
+ 220 0130 9B87F7FF 		addiw	a5,a5,-1
+ 221 0134 23A4F410 		sw	a5,264(s1)
+  32:src/ConsoleBuffer.cpp ****     return 0;
+ 222              		.loc 1 32 5 is_stmt 1
+ 223              	.L12:
+  33:src/ConsoleBuffer.cpp **** }
+ 224              		.loc 1 33 1 is_stmt 0
+ 225 0138 83308101 		ld	ra,24(sp)
+ 226              		.cfi_remember_state
+ 227              		.cfi_restore 1
+ 228 013c 03340101 		ld	s0,16(sp)
+ 229              		.cfi_restore 8
+ 230              		.cfi_def_cfa 2, 32
+ 231 0140 83348100 		ld	s1,8(sp)
+ 232              		.cfi_restore 9
+ 233              	.LVL11:
+ 234 0144 03390100 		ld	s2,0(sp)
+ 235              		.cfi_restore 18
+ 236              	.LVL12:
+ 237 0148 13010102 		addi	sp,sp,32
+ 238              		.cfi_def_cfa_offset 0
+ 239 014c 67800000 		jr	ra
+ 240              	.LVL13:
+ 241              	.L13:
+ 242              		.cfi_restore_state
+  27:src/ConsoleBuffer.cpp **** 
+ 243              		.loc 1 27 28
+ 244 0150 1305F0FF 		li	a0,-1
+ 245 0154 6FF05FFE 		j	.L12
+ 246              		.cfi_endproc
+ 247              	.LFE6:
+ 249              	.Letext0:
+ 250              		.file 2 "src/../h/ConsoleBuffer.hpp"
+GAS LISTING /tmp/cc1A5A9l.s 			page 6
+
+
+DEFINED SYMBOLS
+                            *ABS*:0000000000000000 ConsoleBuffer.cpp
+     /tmp/cc1A5A9l.s:9      .text:0000000000000000 _ZN13ConsoleBufferC2Ev
+     /tmp/cc1A5A9l.s:13     .text:0000000000000000 .L0 
+     /tmp/cc1A5A9l.s:15     .text:0000000000000000 .L0 
+     /tmp/cc1A5A9l.s:16     .text:0000000000000004 .L0 
+     /tmp/cc1A5A9l.s:18     .text:0000000000000008 .L0 
+     /tmp/cc1A5A9l.s:20     .text:000000000000000c .L0 
+     /tmp/cc1A5A9l.s:23     .text:000000000000000c .L0 
+     /tmp/cc1A5A9l.s:28     .text:0000000000000018 .L0 
+     /tmp/cc1A5A9l.s:29     .text:000000000000001c .L0 
+     /tmp/cc1A5A9l.s:30     .text:000000000000001c .L0 
+     /tmp/cc1A5A9l.s:32     .text:0000000000000020 .L0 
+     /tmp/cc1A5A9l.s:34     .text:0000000000000024 .L0 
+     /tmp/cc1A5A9l.s:9      .text:0000000000000000 _ZN13ConsoleBufferC1Ev
+     /tmp/cc1A5A9l.s:42     .text:0000000000000024 _ZNK13ConsoleBuffer7isEmptyEv
+     /tmp/cc1A5A9l.s:45     .text:0000000000000024 .L0 
+     /tmp/cc1A5A9l.s:47     .text:0000000000000024 .L0 
+     /tmp/cc1A5A9l.s:48     .text:0000000000000028 .L0 
+     /tmp/cc1A5A9l.s:50     .text:000000000000002c .L0 
+     /tmp/cc1A5A9l.s:52     .text:0000000000000030 .L0 
+     /tmp/cc1A5A9l.s:54     .text:0000000000000030 .L0 
+     /tmp/cc1A5A9l.s:55     .text:0000000000000030 .L0 
+     /tmp/cc1A5A9l.s:58     .text:0000000000000034 .L0 
+     /tmp/cc1A5A9l.s:60     .text:000000000000003c .L0 
+     /tmp/cc1A5A9l.s:61     .text:000000000000003c .L0 
+     /tmp/cc1A5A9l.s:63     .text:0000000000000040 .L0 
+     /tmp/cc1A5A9l.s:65     .text:0000000000000044 .L0 
+     /tmp/cc1A5A9l.s:71     .text:0000000000000044 _ZNK13ConsoleBuffer6isFullEv
+     /tmp/cc1A5A9l.s:74     .text:0000000000000044 .L0 
+     /tmp/cc1A5A9l.s:76     .text:0000000000000044 .L0 
+     /tmp/cc1A5A9l.s:77     .text:0000000000000048 .L0 
+     /tmp/cc1A5A9l.s:79     .text:000000000000004c .L0 
+     /tmp/cc1A5A9l.s:81     .text:0000000000000050 .L0 
+     /tmp/cc1A5A9l.s:83     .text:0000000000000050 .L0 
+     /tmp/cc1A5A9l.s:84     .text:0000000000000050 .L0 
+     /tmp/cc1A5A9l.s:87     .text:0000000000000054 .L0 
+     /tmp/cc1A5A9l.s:89     .text:0000000000000058 .L0 
+     /tmp/cc1A5A9l.s:91     .text:0000000000000060 .L0 
+     /tmp/cc1A5A9l.s:92     .text:0000000000000060 .L0 
+     /tmp/cc1A5A9l.s:94     .text:0000000000000064 .L0 
+     /tmp/cc1A5A9l.s:96     .text:0000000000000068 .L0 
+     /tmp/cc1A5A9l.s:102    .text:0000000000000068 _ZN13ConsoleBuffer3putEc
+     /tmp/cc1A5A9l.s:105    .text:0000000000000068 .L0 
+     /tmp/cc1A5A9l.s:107    .text:0000000000000068 .L0 
+     /tmp/cc1A5A9l.s:108    .text:000000000000006c .L0 
+     /tmp/cc1A5A9l.s:113    .text:000000000000007c .L0 
+     /tmp/cc1A5A9l.s:114    .text:000000000000007c .L0 
+     /tmp/cc1A5A9l.s:115    .text:000000000000007c .L0 
+     /tmp/cc1A5A9l.s:116    .text:000000000000007c .L0 
+     /tmp/cc1A5A9l.s:118    .text:0000000000000080 .L0 
+     /tmp/cc1A5A9l.s:122    .text:0000000000000088 .L0 
+     /tmp/cc1A5A9l.s:123    .text:0000000000000088 .L0 
+     /tmp/cc1A5A9l.s:126    .text:0000000000000090 .L0 
+     /tmp/cc1A5A9l.s:128    .text:0000000000000094 .L0 
+     /tmp/cc1A5A9l.s:129    .text:0000000000000094 .L0 
+     /tmp/cc1A5A9l.s:131    .text:0000000000000098 .L0 
+GAS LISTING /tmp/cc1A5A9l.s 			page 7
+
+
+     /tmp/cc1A5A9l.s:136    .text:00000000000000a8 .L0 
+     /tmp/cc1A5A9l.s:137    .text:00000000000000a8 .L0 
+     /tmp/cc1A5A9l.s:139    .text:00000000000000ac .L0 
+     /tmp/cc1A5A9l.s:141    .text:00000000000000b0 .L0 
+     /tmp/cc1A5A9l.s:143    .text:00000000000000b4 .L0 
+     /tmp/cc1A5A9l.s:145    .text:00000000000000b8 .L0 
+     /tmp/cc1A5A9l.s:149    .text:00000000000000c0 .L0 
+     /tmp/cc1A5A9l.s:150    .text:00000000000000c0 .L0 
+     /tmp/cc1A5A9l.s:151    .text:00000000000000c4 .L0 
+     /tmp/cc1A5A9l.s:152    .text:00000000000000c4 .L0 
+     /tmp/cc1A5A9l.s:154    .text:00000000000000c8 .L0 
+     /tmp/cc1A5A9l.s:155    .text:00000000000000c8 .L0 
+     /tmp/cc1A5A9l.s:157    .text:00000000000000cc .L0 
+     /tmp/cc1A5A9l.s:160    .text:00000000000000d0 .L0 
+     /tmp/cc1A5A9l.s:162    .text:00000000000000d4 .L0 
+     /tmp/cc1A5A9l.s:166    .text:00000000000000d8 .L0 
+     /tmp/cc1A5A9l.s:168    .text:00000000000000d8 .L0 
+     /tmp/cc1A5A9l.s:170    .text:00000000000000e0 .L0 
+     /tmp/cc1A5A9l.s:176    .text:00000000000000e0 _ZN13ConsoleBuffer3getERc
+     /tmp/cc1A5A9l.s:179    .text:00000000000000e0 .L0 
+     /tmp/cc1A5A9l.s:181    .text:00000000000000e0 .L0 
+     /tmp/cc1A5A9l.s:182    .text:00000000000000e4 .L0 
+     /tmp/cc1A5A9l.s:187    .text:00000000000000f4 .L0 
+     /tmp/cc1A5A9l.s:188    .text:00000000000000f4 .L0 
+     /tmp/cc1A5A9l.s:189    .text:00000000000000f4 .L0 
+     /tmp/cc1A5A9l.s:190    .text:00000000000000f4 .L0 
+     /tmp/cc1A5A9l.s:192    .text:00000000000000f8 .L0 
+     /tmp/cc1A5A9l.s:196    .text:0000000000000100 .L0 
+     /tmp/cc1A5A9l.s:197    .text:0000000000000100 .L0 
+     /tmp/cc1A5A9l.s:200    .text:0000000000000108 .L0 
+     /tmp/cc1A5A9l.s:202    .text:000000000000010c .L0 
+     /tmp/cc1A5A9l.s:203    .text:000000000000010c .L0 
+     /tmp/cc1A5A9l.s:207    .text:0000000000000118 .L0 
+     /tmp/cc1A5A9l.s:209    .text:000000000000011c .L0 
+     /tmp/cc1A5A9l.s:210    .text:000000000000011c .L0 
+     /tmp/cc1A5A9l.s:212    .text:0000000000000120 .L0 
+     /tmp/cc1A5A9l.s:214    .text:0000000000000124 .L0 
+     /tmp/cc1A5A9l.s:216    .text:0000000000000128 .L0 
+     /tmp/cc1A5A9l.s:218    .text:000000000000012c .L0 
+     /tmp/cc1A5A9l.s:220    .text:0000000000000130 .L0 
+     /tmp/cc1A5A9l.s:224    .text:0000000000000138 .L0 
+     /tmp/cc1A5A9l.s:225    .text:0000000000000138 .L0 
+     /tmp/cc1A5A9l.s:226    .text:000000000000013c .L0 
+     /tmp/cc1A5A9l.s:227    .text:000000000000013c .L0 
+     /tmp/cc1A5A9l.s:229    .text:0000000000000140 .L0 
+     /tmp/cc1A5A9l.s:230    .text:0000000000000140 .L0 
+     /tmp/cc1A5A9l.s:232    .text:0000000000000144 .L0 
+     /tmp/cc1A5A9l.s:235    .text:0000000000000148 .L0 
+     /tmp/cc1A5A9l.s:238    .text:000000000000014c .L0 
+     /tmp/cc1A5A9l.s:242    .text:0000000000000150 .L0 
+     /tmp/cc1A5A9l.s:244    .text:0000000000000150 .L0 
+     /tmp/cc1A5A9l.s:246    .text:0000000000000158 .L0 
+     /tmp/cc1A5A9l.s:251    .text:0000000000000158 .L0 
+     /tmp/cc1A5A9l.s:165    .text:00000000000000d8 .L9
+     /tmp/cc1A5A9l.s:148    .text:00000000000000c0 .L8
+     /tmp/cc1A5A9l.s:241    .text:0000000000000150 .L13
+     /tmp/cc1A5A9l.s:223    .text:0000000000000138 .L12
+GAS LISTING /tmp/cc1A5A9l.s 			page 8
+
+
+     /tmp/cc1A5A9l.s:546    .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/cc1A5A9l.s:1087   .debug_str:00000000000000e3 .LASF15
+     /tmp/cc1A5A9l.s:1067   .debug_str:0000000000000036 .LASF16
+     /tmp/cc1A5A9l.s:1071   .debug_str:000000000000005e .LASF17
+     /tmp/cc1A5A9l.s:5      .text:0000000000000000 .Ltext0
+     /tmp/cc1A5A9l.s:249    .text:0000000000000158 .Letext0
+     /tmp/cc1A5A9l.s:1057   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/cc1A5A9l.s:1085   .debug_str:00000000000000d5 .LASF18
+     /tmp/cc1A5A9l.s:1083   .debug_str:00000000000000c9 .LASF19
+     /tmp/cc1A5A9l.s:1101   .debug_str:00000000000001f0 .LASF20
+     /tmp/cc1A5A9l.s:1093   .debug_str:00000000000001c3 .LASF0
+     /tmp/cc1A5A9l.s:1073   .debug_str:0000000000000081 .LASF1
+     /tmp/cc1A5A9l.s:1097   .debug_str:00000000000001e3 .LASF2
+     /tmp/cc1A5A9l.s:1077   .debug_str:00000000000000a0 .LASF4
+     /tmp/cc1A5A9l.s:1059   .debug_str:0000000000000000 .LASF3
+     /tmp/cc1A5A9l.s:1063   .debug_str:0000000000000014 .LASF5
+     /tmp/cc1A5A9l.s:1095   .debug_str:00000000000001dc .LASF6
+     /tmp/cc1A5A9l.s:1065   .debug_str:0000000000000031 .LASF7
+     /tmp/cc1A5A9l.s:1091   .debug_str:00000000000001be .LASF8
+     /tmp/cc1A5A9l.s:1079   .debug_str:00000000000000be .LASF9
+     /tmp/cc1A5A9l.s:1061   .debug_str:0000000000000007 .LASF10
+     /tmp/cc1A5A9l.s:1099   .debug_str:00000000000001eb .LASF11
+     /tmp/cc1A5A9l.s:1075   .debug_str:000000000000009b .LASF12
+     /tmp/cc1A5A9l.s:1069   .debug_str:000000000000004c .LASF13
+     /tmp/cc1A5A9l.s:177    .text:00000000000000e0 .LFB6
+     /tmp/cc1A5A9l.s:247    .text:0000000000000158 .LFE6
+     /tmp/cc1A5A9l.s:1081   .debug_str:00000000000000c4 .LASF14
+     /tmp/cc1A5A9l.s:936    .debug_loc:0000000000000000 .LLST4
+     /tmp/cc1A5A9l.s:958    .debug_loc:000000000000005f .LLST5
+     /tmp/cc1A5A9l.s:198    .text:0000000000000108 .LVL10
+     /tmp/cc1A5A9l.s:103    .text:0000000000000068 .LFB5
+     /tmp/cc1A5A9l.s:171    .text:00000000000000e0 .LFE5
+     /tmp/cc1A5A9l.s:980    .debug_loc:00000000000000be .LLST2
+     /tmp/cc1A5A9l.s:1002   .debug_loc:000000000000011d .LLST3
+     /tmp/cc1A5A9l.s:124    .text:0000000000000090 .LVL6
+     /tmp/cc1A5A9l.s:72     .text:0000000000000044 .LFB4
+     /tmp/cc1A5A9l.s:97     .text:0000000000000068 .LFE4
+     /tmp/cc1A5A9l.s:1016   .debug_loc:0000000000000156 .LLST1
+     /tmp/cc1A5A9l.s:43     .text:0000000000000024 .LFB3
+     /tmp/cc1A5A9l.s:66     .text:0000000000000044 .LFE3
+     /tmp/cc1A5A9l.s:1030   .debug_loc:000000000000018f .LLST0
+     /tmp/cc1A5A9l.s:1089   .debug_str:00000000000001a7 .LASF21
+     /tmp/cc1A5A9l.s:10     .text:0000000000000000 .LFB1
+     /tmp/cc1A5A9l.s:35     .text:0000000000000024 .LFE1
+     /tmp/cc1A5A9l.s:180    .text:00000000000000e0 .LVL9
+     /tmp/cc1A5A9l.s:233    .text:0000000000000144 .LVL11
+     /tmp/cc1A5A9l.s:240    .text:0000000000000150 .LVL13
+     /tmp/cc1A5A9l.s:236    .text:0000000000000148 .LVL12
+     /tmp/cc1A5A9l.s:106    .text:0000000000000068 .LVL5
+     /tmp/cc1A5A9l.s:158    .text:00000000000000cc .LVL7
+     /tmp/cc1A5A9l.s:164    .text:00000000000000d8 .LVL8
+     /tmp/cc1A5A9l.s:75     .text:0000000000000044 .LVL3
+     /tmp/cc1A5A9l.s:85     .text:0000000000000054 .LVL4
+     /tmp/cc1A5A9l.s:46     .text:0000000000000024 .LVL1
+     /tmp/cc1A5A9l.s:56     .text:0000000000000034 .LVL2
+     /tmp/cc1A5A9l.s:252    .debug_info:0000000000000000 .Ldebug_info0
+
+GAS LISTING /tmp/cc1A5A9l.s 			page 9
+
+
+NO UNDEFINED SYMBOLS

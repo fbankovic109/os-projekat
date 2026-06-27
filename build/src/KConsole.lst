@@ -1,0 +1,1255 @@
+GAS LISTING /tmp/ccZZgKQd.s 			page 1
+
+
+   1              		.file	"KConsole.cpp"
+   2              		.option pic
+   3              		.option norelax
+   4              		.text
+   5              	.Ltext0:
+   6              		.align	2
+   7              		.globl	_ZN8KConsoleC2Ev
+   9              	_ZN8KConsoleC2Ev:
+  10              	.LFB13:
+  11              		.file 1 "src/KConsole.cpp"
+   1:src/KConsole.cpp **** #include "../h/KConsole.hpp"
+   2:src/KConsole.cpp **** 
+   3:src/KConsole.cpp **** KConsole::KConsole() :
+  12              		.loc 1 3 1
+  13              		.cfi_startproc
+  14              	.LVL0:
+  15 0000 130101FE 		addi	sp,sp,-32
+  16              		.cfi_def_cfa_offset 32
+  17 0004 233C1100 		sd	ra,24(sp)
+  18 0008 23388100 		sd	s0,16(sp)
+  19 000c 23349100 		sd	s1,8(sp)
+  20              		.cfi_offset 1, -8
+  21              		.cfi_offset 8, -16
+  22              		.cfi_offset 9, -24
+  23 0010 13040102 		addi	s0,sp,32
+  24              		.cfi_def_cfa 8, 0
+  25 0014 93040500 		mv	s1,a0
+  26              	.LBB2:
+   4:src/KConsole.cpp ****     outputItems(0),
+   5:src/KConsole.cpp ****     outputSpace(ConsoleBuffer::BUFFER_SIZE),
+   6:src/KConsole.cpp ****     inputItems(0)
+  27              		.loc 1 6 17 is_stmt 0
+  28 0018 97000000 		call	_ZN13ConsoleBufferC1Ev@plt
+  28      E7800000 
+  29              	.LVL1:
+  30 0020 1385C410 		addi	a0,s1,268
+  31 0024 97000000 		call	_ZN13ConsoleBufferC1Ev@plt
+  31      E7800000 
+  32              	.LVL2:
+  33 002c 93050000 		li	a1,0
+  34 0030 13858421 		addi	a0,s1,536
+  35 0034 97000000 		call	_ZN10KSemaphoreC1Ej@plt
+  35      E7800000 
+  36              	.LVL3:
+  37 003c 93050010 		li	a1,256
+  38 0040 13850423 		addi	a0,s1,560
+  39 0044 97000000 		call	_ZN10KSemaphoreC1Ej@plt
+  39      E7800000 
+  40              	.LVL4:
+  41 004c 93050000 		li	a1,0
+  42 0050 13858424 		addi	a0,s1,584
+  43 0054 97000000 		call	_ZN10KSemaphoreC1Ej@plt
+  43      E7800000 
+  44              	.LVL5:
+  45              	.LBE2:
+   7:src/KConsole.cpp ****     {}
+  46              		.loc 1 7 6
+GAS LISTING /tmp/ccZZgKQd.s 			page 2
+
+
+  47 005c 83308101 		ld	ra,24(sp)
+  48              		.cfi_restore 1
+  49 0060 03340101 		ld	s0,16(sp)
+  50              		.cfi_restore 8
+  51              		.cfi_def_cfa 2, 32
+  52 0064 83348100 		ld	s1,8(sp)
+  53              		.cfi_restore 9
+  54              	.LVL6:
+  55 0068 13010102 		addi	sp,sp,32
+  56              		.cfi_def_cfa_offset 0
+  57 006c 67800000 		jr	ra
+  58              		.cfi_endproc
+  59              	.LFE13:
+  61              		.globl	_ZN8KConsoleC1Ev
+  62              		.set	_ZN8KConsoleC1Ev,_ZN8KConsoleC2Ev
+  63              		.align	2
+  64              		.globl	_ZN8KConsole11getInstanceEv
+  66              	_ZN8KConsole11getInstanceEv:
+  67              	.LFB15:
+   8:src/KConsole.cpp **** 
+   9:src/KConsole.cpp **** KConsole& KConsole::getInstance()
+  10:src/KConsole.cpp **** {
+  68              		.loc 1 10 1 is_stmt 1
+  69              		.cfi_startproc
+  11:src/KConsole.cpp ****     static KConsole instance;
+  70              		.loc 1 11 5
+  71              		.loc 1 11 21 is_stmt 0
+  72 0070 97070000 		lbu	a5,.LANCHOR0
+  72      83C70700 
+  73 0078 63880700 		beqz	a5,.L9
+  12:src/KConsole.cpp ****     return instance;
+  74              		.loc 1 12 5 is_stmt 1
+  13:src/KConsole.cpp **** }
+  75              		.loc 1 13 1 is_stmt 0
+  76 007c 17050000 		lla	a0,.LANCHOR0+8
+  76      13050500 
+  77 0084 67800000 		ret
+  78              	.L9:
+  10:src/KConsole.cpp ****     static KConsole instance;
+  79              		.loc 1 10 1 discriminator 1
+  80 0088 130101FF 		addi	sp,sp,-16
+  81              		.cfi_def_cfa_offset 16
+  82 008c 23341100 		sd	ra,8(sp)
+  83 0090 23308100 		sd	s0,0(sp)
+  84              		.cfi_offset 1, -8
+  85              		.cfi_offset 8, -16
+  86 0094 13040101 		addi	s0,sp,16
+  87              		.cfi_def_cfa 8, 0
+  11:src/KConsole.cpp ****     return instance;
+  88              		.loc 1 11 21 discriminator 1
+  89 0098 17050000 		lla	a0,.LANCHOR0+8
+  89      13050500 
+  90 00a0 97000000 		call	_ZN8KConsoleC1Ev
+  90      E7800000 
+  91              	.LVL7:
+  92 00a8 93071000 		li	a5,1
+  93 00ac 17070000 		sb	a5,.LANCHOR0,a4
+GAS LISTING /tmp/ccZZgKQd.s 			page 3
+
+
+  93      2300F700 
+  12:src/KConsole.cpp **** }
+  94              		.loc 1 12 5 is_stmt 1 discriminator 1
+  95              		.loc 1 13 1 is_stmt 0 discriminator 1
+  96 00b4 17050000 		lla	a0,.LANCHOR0+8
+  96      13050500 
+  97 00bc 83308100 		ld	ra,8(sp)
+  98              		.cfi_restore 1
+  99 00c0 03340100 		ld	s0,0(sp)
+ 100              		.cfi_restore 8
+ 101              		.cfi_def_cfa 2, 16
+ 102 00c4 13010101 		addi	sp,sp,16
+ 103              		.cfi_def_cfa_offset 0
+ 104 00c8 67800000 		jr	ra
+ 105              		.cfi_endproc
+ 106              	.LFE15:
+ 108              		.align	2
+ 109              		.globl	_ZN8KConsole14outputConsumerEPv
+ 111              	_ZN8KConsole14outputConsumerEPv:
+ 112              	.LFB18:
+  14:src/KConsole.cpp **** 
+  15:src/KConsole.cpp **** int KConsole::initializeKThread()
+  16:src/KConsole.cpp **** {
+  17:src/KConsole.cpp ****     size_t blocks = (DEFAULT_STACK_SIZE + MEM_BLOCK_SIZE - 1) / MEM_BLOCK_SIZE;
+  18:src/KConsole.cpp ****     void* stackBase = MemoryAllocator::getInstance().mem_alloc(blocks);
+  19:src/KConsole.cpp ****     if (!stackBase) return -1;
+  20:src/KConsole.cpp **** 
+  21:src/KConsole.cpp ****     unsigned long* stackTop = (unsigned long*)((char*)stackBase + DEFAULT_STACK_SIZE);
+  22:src/KConsole.cpp **** 
+  23:src/KConsole.cpp ****     TCB* outputThread = new TCB(outputConsumer, nullptr,
+  24:src/KConsole.cpp ****         stackTop, true);
+  25:src/KConsole.cpp **** 
+  26:src/KConsole.cpp ****     if (!outputThread)
+  27:src/KConsole.cpp ****     {
+  28:src/KConsole.cpp ****         MemoryAllocator::getInstance().mem_free(stackBase);
+  29:src/KConsole.cpp ****         return -1;
+  30:src/KConsole.cpp ****     }
+  31:src/KConsole.cpp ****     Scheduler::getInstance().put(outputThread);
+  32:src/KConsole.cpp ****     return 0;
+  33:src/KConsole.cpp **** 
+  34:src/KConsole.cpp **** }
+  35:src/KConsole.cpp **** 
+  36:src/KConsole.cpp **** void KConsole::put(char c)
+  37:src/KConsole.cpp **** {
+  38:src/KConsole.cpp ****     outputSpace.wait();
+  39:src/KConsole.cpp ****     outputBuffer.put(c);
+  40:src/KConsole.cpp ****     outputItems.signal();
+  41:src/KConsole.cpp **** }
+  42:src/KConsole.cpp **** 
+  43:src/KConsole.cpp **** void KConsole::outputConsumer(void*)
+  44:src/KConsole.cpp **** {
+ 113              		.loc 1 44 1 is_stmt 1
+ 114              		.cfi_startproc
+ 115 00cc 130101FD 		addi	sp,sp,-48
+ 116              		.cfi_def_cfa_offset 48
+ 117 00d0 23341102 		sd	ra,40(sp)
+ 118 00d4 23308102 		sd	s0,32(sp)
+GAS LISTING /tmp/ccZZgKQd.s 			page 4
+
+
+ 119 00d8 233C9100 		sd	s1,24(sp)
+ 120              		.cfi_offset 1, -8
+ 121              		.cfi_offset 8, -16
+ 122              		.cfi_offset 9, -24
+ 123 00dc 13040103 		addi	s0,sp,48
+ 124              		.cfi_def_cfa 8, 0
+  45:src/KConsole.cpp ****     KConsole& console = KConsole::getInstance();
+ 125              		.loc 1 45 5
+ 126              		.loc 1 45 47 is_stmt 0
+ 127 00e0 97000000 		call	_ZN8KConsole11getInstanceEv
+ 127      E7800000 
+ 128              	.LVL8:
+ 129 00e8 93040500 		mv	s1,a0
+ 130              	.LVL9:
+ 131 00ec 6F008001 		j	.L12
+ 132              	.L14:
+ 133              	.LBB3:
+  46:src/KConsole.cpp **** 
+  47:src/KConsole.cpp ****     while (true)
+  48:src/KConsole.cpp ****     {
+  49:src/KConsole.cpp ****         console.outputItems.wait();
+  50:src/KConsole.cpp **** 
+  51:src/KConsole.cpp ****         char c;
+  52:src/KConsole.cpp ****         console.outputBuffer.get(c);
+  53:src/KConsole.cpp ****         console.outputSpace.signal();
+  54:src/KConsole.cpp **** 
+  55:src/KConsole.cpp ****         while ((*(volatile unsigned char*)CONSOLE_STATUS & (1 << 5)) == 0)
+  56:src/KConsole.cpp ****         {}
+  57:src/KConsole.cpp **** 
+  58:src/KConsole.cpp ****         *(volatile unsigned char*)CONSOLE_TX_DATA = c;
+ 134              		.loc 1 58 9 is_stmt 1
+ 135 00f0 97070000 		la	a5,CONSOLE_TX_DATA
+ 135      83B70700 
+ 136 00f8 83B70700 		ld	a5,0(a5)
+ 137              		.loc 1 58 51 is_stmt 0
+ 138 00fc 0347F4FD 		lbu	a4,-33(s0)
+ 139 0100 2380E700 		sb	a4,0(a5)
+ 140              	.LBE3:
+  47:src/KConsole.cpp ****     {
+ 141              		.loc 1 47 5 is_stmt 1
+ 142              	.L12:
+  47:src/KConsole.cpp ****     {
+ 143              		.loc 1 47 5
+ 144              	.LBB4:
+  49:src/KConsole.cpp **** 
+ 145              		.loc 1 49 9
+  49:src/KConsole.cpp **** 
+ 146              		.loc 1 49 33 is_stmt 0
+ 147 0104 13858421 		addi	a0,s1,536
+ 148 0108 97000000 		call	_ZN10KSemaphore4waitEv@plt
+ 148      E7800000 
+ 149              	.LVL10:
+  51:src/KConsole.cpp ****         console.outputBuffer.get(c);
+ 150              		.loc 1 51 9 is_stmt 1
+  52:src/KConsole.cpp ****         console.outputSpace.signal();
+ 151              		.loc 1 52 9
+  52:src/KConsole.cpp ****         console.outputSpace.signal();
+GAS LISTING /tmp/ccZZgKQd.s 			page 5
+
+
+ 152              		.loc 1 52 33 is_stmt 0
+ 153 0110 9305F4FD 		addi	a1,s0,-33
+ 154 0114 13850400 		mv	a0,s1
+ 155 0118 97000000 		call	_ZN13ConsoleBuffer3getERc@plt
+ 155      E7800000 
+ 156              	.LVL11:
+  53:src/KConsole.cpp **** 
+ 157              		.loc 1 53 9 is_stmt 1
+  53:src/KConsole.cpp **** 
+ 158              		.loc 1 53 35 is_stmt 0
+ 159 0120 13850423 		addi	a0,s1,560
+ 160 0124 97000000 		call	_ZN10KSemaphore6signalEv@plt
+ 160      E7800000 
+ 161              	.LVL12:
+ 162              	.L11:
+  55:src/KConsole.cpp ****         {}
+ 163              		.loc 1 55 9 is_stmt 1
+  55:src/KConsole.cpp ****         {}
+ 164              		.loc 1 55 70
+  55:src/KConsole.cpp ****         {}
+ 165              		.loc 1 55 17 is_stmt 0
+ 166 012c 97070000 		la	a5,CONSOLE_STATUS
+ 166      83B70700 
+ 167 0134 83B70700 		ld	a5,0(a5)
+ 168 0138 83C70700 		lbu	a5,0(a5)
+ 169 013c 93F7F70F 		andi	a5,a5,0xff
+  55:src/KConsole.cpp ****         {}
+ 170              		.loc 1 55 70
+ 171 0140 93F70702 		andi	a5,a5,32
+ 172 0144 E38407FE 		beqz	a5,.L11
+ 173 0148 6FF09FFA 		j	.L14
+ 174              	.LBE4:
+ 175              		.cfi_endproc
+ 176              	.LFE18:
+ 178              		.align	2
+ 179              		.globl	_ZN8KConsole17initializeKThreadEv
+ 181              	_ZN8KConsole17initializeKThreadEv:
+ 182              	.LFB16:
+  16:src/KConsole.cpp ****     size_t blocks = (DEFAULT_STACK_SIZE + MEM_BLOCK_SIZE - 1) / MEM_BLOCK_SIZE;
+ 183              		.loc 1 16 1 is_stmt 1
+ 184              		.cfi_startproc
+ 185              		.cfi_personality 0x9b,DW.ref.__gxx_personality_v0
+ 186              		.cfi_lsda 0x1b,.LLSDA16
+ 187              	.LVL13:
+ 188 014c 130101FD 		addi	sp,sp,-48
+ 189              		.cfi_def_cfa_offset 48
+ 190 0150 23341102 		sd	ra,40(sp)
+ 191 0154 23308102 		sd	s0,32(sp)
+ 192 0158 233C9100 		sd	s1,24(sp)
+ 193 015c 23382101 		sd	s2,16(sp)
+ 194 0160 23343101 		sd	s3,8(sp)
+ 195              		.cfi_offset 1, -8
+ 196              		.cfi_offset 8, -16
+ 197              		.cfi_offset 9, -24
+ 198              		.cfi_offset 18, -32
+ 199              		.cfi_offset 19, -40
+ 200 0164 13040103 		addi	s0,sp,48
+GAS LISTING /tmp/ccZZgKQd.s 			page 6
+
+
+ 201              		.cfi_def_cfa 8, 0
+  17:src/KConsole.cpp ****     void* stackBase = MemoryAllocator::getInstance().mem_alloc(blocks);
+ 202              		.loc 1 17 5
+ 203              	.LVL14:
+  18:src/KConsole.cpp ****     if (!stackBase) return -1;
+ 204              		.loc 1 18 5
+ 205              	.LEHB0:
+  18:src/KConsole.cpp ****     if (!stackBase) return -1;
+ 206              		.loc 1 18 52 is_stmt 0
+ 207 0168 97000000 		call	_ZN15MemoryAllocator11getInstanceEv@plt
+ 207      E7800000 
+ 208              	.LVL15:
+  18:src/KConsole.cpp ****     if (!stackBase) return -1;
+ 209              		.loc 1 18 63
+ 210 0170 93050004 		li	a1,64
+ 211 0174 97000000 		call	_ZN15MemoryAllocator9mem_allocEm@plt
+ 211      E7800000 
+ 212              	.LVL16:
+  19:src/KConsole.cpp **** 
+ 213              		.loc 1 19 5 is_stmt 1
+ 214 017c 63080508 		beqz	a0,.L19
+ 215 0180 93040500 		mv	s1,a0
+  21:src/KConsole.cpp **** 
+ 216              		.loc 1 21 5
+  21:src/KConsole.cpp **** 
+ 217              		.loc 1 21 20 is_stmt 0
+ 218 0184 B7190000 		li	s3,4096
+ 219 0188 B3093501 		add	s3,a0,s3
+ 220              	.LVL17:
+  23:src/KConsole.cpp ****         stackTop, true);
+ 221              		.loc 1 23 5 is_stmt 1
+  24:src/KConsole.cpp **** 
+ 222              		.loc 1 24 23 is_stmt 0
+ 223 018c 13058009 		li	a0,152
+ 224              	.LVL18:
+ 225 0190 97000000 		call	_ZN3TCBnwEm@plt
+ 225      E7800000 
+ 226              	.LVL19:
+ 227              	.LEHE0:
+ 228 0198 13090500 		mv	s2,a0
+ 229 019c 13071000 		li	a4,1
+ 230 01a0 93860900 		mv	a3,s3
+ 231 01a4 13060000 		li	a2,0
+ 232 01a8 97050000 		lla	a1,_ZN8KConsole14outputConsumerEPv
+ 232      93850500 
+ 233              	.LEHB1:
+ 234 01b0 97000000 		call	_ZN3TCBC1EPFvPvES0_Pmb@plt
+ 234      E7800000 
+ 235              	.LVL20:
+ 236              	.LEHE1:
+  26:src/KConsole.cpp ****     {
+ 237              		.loc 1 26 5 is_stmt 1 discriminator 2
+ 238 01b8 630C0902 		beqz	s2,.L23
+  31:src/KConsole.cpp ****     return 0;
+ 239              		.loc 1 31 5
+ 240              	.LEHB2:
+  31:src/KConsole.cpp ****     return 0;
+GAS LISTING /tmp/ccZZgKQd.s 			page 7
+
+
+ 241              		.loc 1 31 28 is_stmt 0
+ 242 01bc 97000000 		call	_ZN9Scheduler11getInstanceEv@plt
+ 242      E7800000 
+ 243              	.LVL21:
+  31:src/KConsole.cpp ****     return 0;
+ 244              		.loc 1 31 33
+ 245 01c4 93050900 		mv	a1,s2
+ 246 01c8 97000000 		call	_ZN9Scheduler3putEP3TCB@plt
+ 246      E7800000 
+ 247              	.LVL22:
+  32:src/KConsole.cpp **** 
+ 248              		.loc 1 32 5 is_stmt 1
+  32:src/KConsole.cpp **** 
+ 249              		.loc 1 32 12 is_stmt 0
+ 250 01d0 13050000 		li	a0,0
+ 251              	.LVL23:
+ 252              	.L21:
+  34:src/KConsole.cpp **** 
+ 253              		.loc 1 34 1
+ 254 01d4 83308102 		ld	ra,40(sp)
+ 255              		.cfi_remember_state
+ 256              		.cfi_restore 1
+ 257 01d8 03340102 		ld	s0,32(sp)
+ 258              		.cfi_restore 8
+ 259              		.cfi_def_cfa 2, 48
+ 260 01dc 83348101 		ld	s1,24(sp)
+ 261              		.cfi_restore 9
+ 262 01e0 03390101 		ld	s2,16(sp)
+ 263              		.cfi_restore 18
+ 264 01e4 83398100 		ld	s3,8(sp)
+ 265              		.cfi_restore 19
+ 266 01e8 13010103 		addi	sp,sp,48
+ 267              		.cfi_def_cfa_offset 0
+ 268 01ec 67800000 		jr	ra
+ 269              	.LVL24:
+ 270              	.L23:
+ 271              		.cfi_restore_state
+  28:src/KConsole.cpp ****         return -1;
+ 272              		.loc 1 28 9 is_stmt 1
+  28:src/KConsole.cpp ****         return -1;
+ 273              		.loc 1 28 38 is_stmt 0
+ 274 01f0 97000000 		call	_ZN15MemoryAllocator11getInstanceEv@plt
+ 274      E7800000 
+ 275              	.LVL25:
+  28:src/KConsole.cpp ****         return -1;
+ 276              		.loc 1 28 48
+ 277 01f8 93850400 		mv	a1,s1
+ 278 01fc 97000000 		call	_ZN15MemoryAllocator8mem_freeEPv@plt
+ 278      E7800000 
+ 279              	.LVL26:
+ 280              	.LEHE2:
+  29:src/KConsole.cpp ****     }
+ 281              		.loc 1 29 9 is_stmt 1
+  29:src/KConsole.cpp ****     }
+ 282              		.loc 1 29 17 is_stmt 0
+ 283 0204 1305F0FF 		li	a0,-1
+ 284 0208 6FF0DFFC 		j	.L21
+GAS LISTING /tmp/ccZZgKQd.s 			page 8
+
+
+ 285              	.LVL27:
+ 286              	.L19:
+  19:src/KConsole.cpp **** 
+ 287              		.loc 1 19 29
+ 288 020c 1305F0FF 		li	a0,-1
+ 289              	.LVL28:
+ 290 0210 6FF05FFC 		j	.L21
+ 291              	.LVL29:
+ 292              	.L20:
+ 293 0214 93040500 		mv	s1,a0
+ 294              	.LVL30:
+  24:src/KConsole.cpp **** 
+ 295              		.loc 1 24 23
+ 296 0218 13050900 		mv	a0,s2
+ 297 021c 97000000 		call	_ZN3TCBdlEPv@plt
+ 297      E7800000 
+ 298              	.LVL31:
+ 299 0224 13850400 		mv	a0,s1
+ 300              	.LEHB3:
+ 301 0228 97000000 		call	_Unwind_Resume@plt
+ 301      E7800000 
+ 302              	.LVL32:
+ 303              	.LEHE3:
+ 304              		.cfi_endproc
+ 305              	.LFE16:
+ 306              		.globl	__gxx_personality_v0
+ 307              		.section	.gcc_except_table,"a",@progbits
+ 308              	.LLSDA16:
+ 309 0000 FF       		.byte	0xff
+ 310 0001 FF       		.byte	0xff
+ 311 0002 03       		.byte	0x3
+ 312 0003 34       		.byte	0x34
+ 313 0004 00000000 		.4byte	.LEHB0-.LFB16
+ 314 0008 00000000 		.4byte	.LEHE0-.LEHB0
+ 315 000c 00000000 		.4byte	0
+ 316 0010 00       		.byte	0
+ 317 0011 00000000 		.4byte	.LEHB1-.LFB16
+ 318 0015 00000000 		.4byte	.LEHE1-.LEHB1
+ 319 0019 00000000 		.4byte	.L20-.LFB16
+ 320 001d 00       		.byte	0
+ 321 001e 00000000 		.4byte	.LEHB2-.LFB16
+ 322 0022 00000000 		.4byte	.LEHE2-.LEHB2
+ 323 0026 00000000 		.4byte	0
+ 324 002a 00       		.byte	0
+ 325 002b 00000000 		.4byte	.LEHB3-.LFB16
+ 326 002f 00000000 		.4byte	.LEHE3-.LEHB3
+ 327 0033 00000000 		.4byte	0
+ 328 0037 00       		.byte	0
+ 329              		.text
+ 331              		.align	2
+ 332              		.globl	_ZN8KConsole3putEc
+ 334              	_ZN8KConsole3putEc:
+ 335              	.LFB17:
+  37:src/KConsole.cpp ****     outputSpace.wait();
+ 336              		.loc 1 37 1 is_stmt 1
+ 337              		.cfi_startproc
+ 338              	.LVL33:
+GAS LISTING /tmp/ccZZgKQd.s 			page 9
+
+
+ 339 0230 130101FE 		addi	sp,sp,-32
+ 340              		.cfi_def_cfa_offset 32
+ 341 0234 233C1100 		sd	ra,24(sp)
+ 342 0238 23388100 		sd	s0,16(sp)
+ 343 023c 23349100 		sd	s1,8(sp)
+ 344 0240 23302101 		sd	s2,0(sp)
+ 345              		.cfi_offset 1, -8
+ 346              		.cfi_offset 8, -16
+ 347              		.cfi_offset 9, -24
+ 348              		.cfi_offset 18, -32
+ 349 0244 13040102 		addi	s0,sp,32
+ 350              		.cfi_def_cfa 8, 0
+ 351 0248 93040500 		mv	s1,a0
+ 352 024c 13890500 		mv	s2,a1
+  38:src/KConsole.cpp ****     outputBuffer.put(c);
+ 353              		.loc 1 38 5
+  38:src/KConsole.cpp ****     outputBuffer.put(c);
+ 354              		.loc 1 38 21 is_stmt 0
+ 355 0250 13050523 		addi	a0,a0,560
+ 356              	.LVL34:
+ 357 0254 97000000 		call	_ZN10KSemaphore4waitEv@plt
+ 357      E7800000 
+ 358              	.LVL35:
+  39:src/KConsole.cpp ****     outputItems.signal();
+ 359              		.loc 1 39 5 is_stmt 1
+  39:src/KConsole.cpp ****     outputItems.signal();
+ 360              		.loc 1 39 21 is_stmt 0
+ 361 025c 93050900 		mv	a1,s2
+ 362 0260 13850400 		mv	a0,s1
+ 363 0264 97000000 		call	_ZN13ConsoleBuffer3putEc@plt
+ 363      E7800000 
+ 364              	.LVL36:
+  40:src/KConsole.cpp **** }
+ 365              		.loc 1 40 5 is_stmt 1
+  40:src/KConsole.cpp **** }
+ 366              		.loc 1 40 23 is_stmt 0
+ 367 026c 13858421 		addi	a0,s1,536
+ 368 0270 97000000 		call	_ZN10KSemaphore6signalEv@plt
+ 368      E7800000 
+ 369              	.LVL37:
+  41:src/KConsole.cpp **** 
+ 370              		.loc 1 41 1
+ 371 0278 83308101 		ld	ra,24(sp)
+ 372              		.cfi_restore 1
+ 373 027c 03340101 		ld	s0,16(sp)
+ 374              		.cfi_restore 8
+ 375              		.cfi_def_cfa 2, 32
+ 376 0280 83348100 		ld	s1,8(sp)
+ 377              		.cfi_restore 9
+ 378              	.LVL38:
+ 379 0284 03390100 		ld	s2,0(sp)
+ 380              		.cfi_restore 18
+ 381 0288 13010102 		addi	sp,sp,32
+ 382              		.cfi_def_cfa_offset 0
+ 383 028c 67800000 		jr	ra
+ 384              		.cfi_endproc
+ 385              	.LFE17:
+GAS LISTING /tmp/ccZZgKQd.s 			page 10
+
+
+ 387              		.align	2
+ 388              		.globl	_ZN8KConsole3getEv
+ 390              	_ZN8KConsole3getEv:
+ 391              	.LFB19:
+  59:src/KConsole.cpp ****     }
+  60:src/KConsole.cpp **** }
+  61:src/KConsole.cpp **** 
+  62:src/KConsole.cpp **** char KConsole::get()
+  63:src/KConsole.cpp **** {
+ 392              		.loc 1 63 1 is_stmt 1
+ 393              		.cfi_startproc
+ 394              	.LVL39:
+ 395 0290 130101FD 		addi	sp,sp,-48
+ 396              		.cfi_def_cfa_offset 48
+ 397 0294 23341102 		sd	ra,40(sp)
+ 398 0298 23308102 		sd	s0,32(sp)
+ 399 029c 233C9100 		sd	s1,24(sp)
+ 400              		.cfi_offset 1, -8
+ 401              		.cfi_offset 8, -16
+ 402              		.cfi_offset 9, -24
+ 403 02a0 13040103 		addi	s0,sp,48
+ 404              		.cfi_def_cfa 8, 0
+ 405 02a4 93040500 		mv	s1,a0
+  64:src/KConsole.cpp ****     inputItems.wait();
+ 406              		.loc 1 64 5
+ 407              		.loc 1 64 20 is_stmt 0
+ 408 02a8 13058524 		addi	a0,a0,584
+ 409              	.LVL40:
+ 410 02ac 97000000 		call	_ZN10KSemaphore4waitEv@plt
+ 410      E7800000 
+ 411              	.LVL41:
+  65:src/KConsole.cpp ****     char c;
+ 412              		.loc 1 65 5 is_stmt 1
+  66:src/KConsole.cpp ****     inputBuffer.get(c);
+ 413              		.loc 1 66 5
+ 414              		.loc 1 66 20 is_stmt 0
+ 415 02b4 9305F4FD 		addi	a1,s0,-33
+ 416 02b8 1385C410 		addi	a0,s1,268
+ 417 02bc 97000000 		call	_ZN13ConsoleBuffer3getERc@plt
+ 417      E7800000 
+ 418              	.LVL42:
+  67:src/KConsole.cpp ****     return c;
+ 419              		.loc 1 67 5 is_stmt 1
+  68:src/KConsole.cpp **** }
+ 420              		.loc 1 68 1 is_stmt 0
+ 421 02c4 0345F4FD 		lbu	a0,-33(s0)
+ 422 02c8 83308102 		ld	ra,40(sp)
+ 423              		.cfi_restore 1
+ 424 02cc 03340102 		ld	s0,32(sp)
+ 425              		.cfi_restore 8
+ 426              		.cfi_def_cfa 2, 48
+ 427 02d0 83348101 		ld	s1,24(sp)
+ 428              		.cfi_restore 9
+ 429              	.LVL43:
+ 430 02d4 13010103 		addi	sp,sp,48
+ 431              		.cfi_def_cfa_offset 0
+ 432 02d8 67800000 		jr	ra
+GAS LISTING /tmp/ccZZgKQd.s 			page 11
+
+
+ 433              		.cfi_endproc
+ 434              	.LFE19:
+ 436              		.align	2
+ 437              		.globl	_ZN8KConsole15handleInterruptEv
+ 439              	_ZN8KConsole15handleInterruptEv:
+ 440              	.LFB20:
+  69:src/KConsole.cpp **** 
+  70:src/KConsole.cpp **** void KConsole::handleInterrupt()
+  71:src/KConsole.cpp **** {
+ 441              		.loc 1 71 1 is_stmt 1
+ 442              		.cfi_startproc
+ 443              	.LVL44:
+ 444 02dc 130101FD 		addi	sp,sp,-48
+ 445              		.cfi_def_cfa_offset 48
+ 446 02e0 23341102 		sd	ra,40(sp)
+ 447 02e4 23308102 		sd	s0,32(sp)
+ 448 02e8 233C9100 		sd	s1,24(sp)
+ 449 02ec 23382101 		sd	s2,16(sp)
+ 450 02f0 23343101 		sd	s3,8(sp)
+ 451              		.cfi_offset 1, -8
+ 452              		.cfi_offset 8, -16
+ 453              		.cfi_offset 9, -24
+ 454              		.cfi_offset 18, -32
+ 455              		.cfi_offset 19, -40
+ 456 02f4 13040103 		addi	s0,sp,48
+ 457              		.cfi_def_cfa 8, 0
+ 458 02f8 93090500 		mv	s3,a0
+ 459              	.LVL45:
+ 460              	.L30:
+  72:src/KConsole.cpp ****     while ((*(volatile unsigned char*)CONSOLE_STATUS & 1) != 0)
+ 461              		.loc 1 72 5
+ 462              		.loc 1 72 59
+ 463              		.loc 1 72 13 is_stmt 0
+ 464 02fc 97070000 		la	a5,CONSOLE_STATUS
+ 464      83B70700 
+ 465 0304 83B70700 		ld	a5,0(a5)
+ 466 0308 83C70700 		lbu	a5,0(a5)
+ 467              		.loc 1 72 59
+ 468 030c 93F71700 		andi	a5,a5,1
+ 469 0310 63860704 		beqz	a5,.L28
+ 470              	.LBB5:
+  73:src/KConsole.cpp ****     {
+  74:src/KConsole.cpp ****         char c = *(volatile unsigned char*)CONSOLE_RX_DATA;
+ 471              		.loc 1 74 9 is_stmt 1
+ 472              		.loc 1 74 18 is_stmt 0
+ 473 0314 97070000 		la	a5,CONSOLE_RX_DATA
+ 473      83B70700 
+ 474 031c 83B70700 		ld	a5,0(a5)
+ 475              		.loc 1 74 44
+ 476 0320 83C50700 		lbu	a1,0(a5)
+ 477 0324 93F4F50F 		andi	s1,a1,0xff
+ 478              	.LVL46:
+  75:src/KConsole.cpp **** 
+  76:src/KConsole.cpp ****         if (!inputBuffer.isFull())
+ 479              		.loc 1 76 9 is_stmt 1
+ 480              		.loc 1 76 32 is_stmt 0
+ 481 0328 1389C910 		addi	s2,s3,268
+GAS LISTING /tmp/ccZZgKQd.s 			page 12
+
+
+ 482 032c 13050900 		mv	a0,s2
+ 483 0330 97000000 		call	_ZNK13ConsoleBuffer6isFullEv@plt
+ 483      E7800000 
+ 484              	.LVL47:
+ 485              		.loc 1 76 9
+ 486 0338 E31205FC 		bnez	a0,.L30
+  77:src/KConsole.cpp ****         {
+  78:src/KConsole.cpp ****             inputBuffer.put(c);
+ 487              		.loc 1 78 13 is_stmt 1
+ 488              		.loc 1 78 28 is_stmt 0
+ 489 033c 93850400 		mv	a1,s1
+ 490 0340 13050900 		mv	a0,s2
+ 491 0344 97000000 		call	_ZN13ConsoleBuffer3putEc@plt
+ 491      E7800000 
+ 492              	.LVL48:
+  79:src/KConsole.cpp ****             inputItems.signal();
+ 493              		.loc 1 79 13 is_stmt 1
+ 494              		.loc 1 79 30 is_stmt 0
+ 495 034c 13858924 		addi	a0,s3,584
+ 496 0350 97000000 		call	_ZN10KSemaphore6signalEv@plt
+ 496      E7800000 
+ 497              	.LVL49:
+ 498 0358 6FF05FFA 		j	.L30
+ 499              	.LVL50:
+ 500              	.L28:
+ 501              	.LBE5:
+  80:src/KConsole.cpp ****         }
+  81:src/KConsole.cpp ****     }
+  82:src/KConsole.cpp **** }...
+ 502              		.loc 1 82 1
+ 503 035c 83308102 		ld	ra,40(sp)
+ 504              		.cfi_restore 1
+ 505 0360 03340102 		ld	s0,32(sp)
+ 506              		.cfi_restore 8
+ 507              		.cfi_def_cfa 2, 48
+ 508 0364 83348101 		ld	s1,24(sp)
+ 509              		.cfi_restore 9
+ 510 0368 03390101 		ld	s2,16(sp)
+ 511              		.cfi_restore 18
+ 512 036c 83398100 		ld	s3,8(sp)
+ 513              		.cfi_restore 19
+ 514              	.LVL51:
+ 515 0370 13010103 		addi	sp,sp,48
+ 516              		.cfi_def_cfa_offset 0
+ 517 0374 67800000 		jr	ra
+ 518              		.cfi_endproc
+ 519              	.LFE20:
+ 521              		.bss
+ 522              		.align	3
+ 523              		.set	.LANCHOR0,. + 0
+ 526              	_ZGVZN8KConsole11getInstanceEvE8instance:
+ 527 0000 00000000 		.zero	8
+ 527      00000000 
+ 530              	_ZZN8KConsole11getInstanceEvE8instance:
+ 531 0008 00000000 		.zero	608
+ 531      00000000 
+ 531      00000000 
+GAS LISTING /tmp/ccZZgKQd.s 			page 13
+
+
+ 531      00000000 
+ 531      00000000 
+ 532              		.text
+ 533              	.Letext0:
+ 534              		.file 2 "src/../h/../h/ConsoleBuffer.hpp"
+ 535              		.file 3 "src/../h/../h/../h/../lib/hw.h"
+ 536              		.file 4 "src/../h/../h/../h/TCB.hpp"
+ 537              		.file 5 "src/../h/../h/../h/../h/MemoryAllocator.hpp"
+ 538              		.file 6 "src/../h/../h/../h/Scheduler.hpp"
+ 539              		.file 7 "src/../h/../h/KSemaphore.hpp"
+ 540              		.file 8 "src/../h/KConsole.hpp"
+ 4017              		.align	3
+ 4020              	DW.ref.__gxx_personality_v0:
+ 4021 0000 00000000 		.dword	__gxx_personality_v0
+ 4021      00000000 
+ 4022              		.ident	"GCC: (Ubuntu 9.4.0-1ubuntu1~20.04) 9.4.0"
+ 4023              		.section	.note.GNU-stack,"",@progbits
+GAS LISTING /tmp/ccZZgKQd.s 			page 14
+
+
+DEFINED SYMBOLS
+                            *ABS*:0000000000000000 KConsole.cpp
+     /tmp/ccZZgKQd.s:9      .text:0000000000000000 _ZN8KConsoleC2Ev
+     /tmp/ccZZgKQd.s:13     .text:0000000000000000 .L0 
+     /tmp/ccZZgKQd.s:15     .text:0000000000000000 .L0 
+     /tmp/ccZZgKQd.s:16     .text:0000000000000004 .L0 
+     /tmp/ccZZgKQd.s:20     .text:0000000000000010 .L0 
+     /tmp/ccZZgKQd.s:21     .text:0000000000000010 .L0 
+     /tmp/ccZZgKQd.s:22     .text:0000000000000010 .L0 
+     /tmp/ccZZgKQd.s:24     .text:0000000000000014 .L0 
+     /tmp/ccZZgKQd.s:28     .text:0000000000000018 .L0 
+     /tmp/ccZZgKQd.s:47     .text:000000000000005c .L0 
+     /tmp/ccZZgKQd.s:48     .text:0000000000000060 .L0 
+     /tmp/ccZZgKQd.s:50     .text:0000000000000064 .L0 
+     /tmp/ccZZgKQd.s:51     .text:0000000000000064 .L0 
+     /tmp/ccZZgKQd.s:53     .text:0000000000000068 .L0 
+     /tmp/ccZZgKQd.s:56     .text:000000000000006c .L0 
+     /tmp/ccZZgKQd.s:58     .text:0000000000000070 .L0 
+     /tmp/ccZZgKQd.s:9      .text:0000000000000000 _ZN8KConsoleC1Ev
+     /tmp/ccZZgKQd.s:66     .text:0000000000000070 _ZN8KConsole11getInstanceEv
+     /tmp/ccZZgKQd.s:69     .text:0000000000000070 .L0 
+     /tmp/ccZZgKQd.s:70     .text:0000000000000070 .L0 
+     /tmp/ccZZgKQd.s:71     .text:0000000000000070 .L0 
+     /tmp/ccZZgKQd.s:72     .text:0000000000000070 .L0 
+     /tmp/ccZZgKQd.s:75     .text:000000000000007c .L0 
+     /tmp/ccZZgKQd.s:76     .text:000000000000007c .L0 
+     /tmp/ccZZgKQd.s:80     .text:0000000000000088 .L0 
+     /tmp/ccZZgKQd.s:81     .text:000000000000008c .L0 
+     /tmp/ccZZgKQd.s:84     .text:0000000000000094 .L0 
+     /tmp/ccZZgKQd.s:85     .text:0000000000000094 .L0 
+     /tmp/ccZZgKQd.s:87     .text:0000000000000098 .L0 
+     /tmp/ccZZgKQd.s:89     .text:0000000000000098 .L0 
+     /tmp/ccZZgKQd.s:95     .text:00000000000000b4 .L0 
+     /tmp/ccZZgKQd.s:96     .text:00000000000000b4 .L0 
+     /tmp/ccZZgKQd.s:98     .text:00000000000000c0 .L0 
+     /tmp/ccZZgKQd.s:100    .text:00000000000000c4 .L0 
+     /tmp/ccZZgKQd.s:101    .text:00000000000000c4 .L0 
+     /tmp/ccZZgKQd.s:103    .text:00000000000000c8 .L0 
+     /tmp/ccZZgKQd.s:105    .text:00000000000000cc .L0 
+     /tmp/ccZZgKQd.s:111    .text:00000000000000cc _ZN8KConsole14outputConsumerEPv
+     /tmp/ccZZgKQd.s:114    .text:00000000000000cc .L0 
+     /tmp/ccZZgKQd.s:115    .text:00000000000000cc .L0 
+     /tmp/ccZZgKQd.s:116    .text:00000000000000d0 .L0 
+     /tmp/ccZZgKQd.s:120    .text:00000000000000dc .L0 
+     /tmp/ccZZgKQd.s:121    .text:00000000000000dc .L0 
+     /tmp/ccZZgKQd.s:122    .text:00000000000000dc .L0 
+     /tmp/ccZZgKQd.s:124    .text:00000000000000e0 .L0 
+     /tmp/ccZZgKQd.s:126    .text:00000000000000e0 .L0 
+     /tmp/ccZZgKQd.s:127    .text:00000000000000e0 .L0 
+     /tmp/ccZZgKQd.s:135    .text:00000000000000f0 .L0 
+     /tmp/ccZZgKQd.s:138    .text:00000000000000fc .L0 
+     /tmp/ccZZgKQd.s:143    .text:0000000000000104 .L0 
+     /tmp/ccZZgKQd.s:145    .text:0000000000000104 .L0 
+     /tmp/ccZZgKQd.s:146    .text:0000000000000104 .L0 
+     /tmp/ccZZgKQd.s:147    .text:0000000000000104 .L0 
+     /tmp/ccZZgKQd.s:151    .text:0000000000000110 .L0 
+     /tmp/ccZZgKQd.s:152    .text:0000000000000110 .L0 
+GAS LISTING /tmp/ccZZgKQd.s 			page 15
+
+
+     /tmp/ccZZgKQd.s:153    .text:0000000000000110 .L0 
+     /tmp/ccZZgKQd.s:158    .text:0000000000000120 .L0 
+     /tmp/ccZZgKQd.s:159    .text:0000000000000120 .L0 
+     /tmp/ccZZgKQd.s:164    .text:000000000000012c .L0 
+     /tmp/ccZZgKQd.s:165    .text:000000000000012c .L0 
+     /tmp/ccZZgKQd.s:166    .text:000000000000012c .L0 
+     /tmp/ccZZgKQd.s:171    .text:0000000000000140 .L0 
+     /tmp/ccZZgKQd.s:175    .text:000000000000014c .L0 
+     /tmp/ccZZgKQd.s:181    .text:000000000000014c _ZN8KConsole17initializeKThreadEv
+     /tmp/ccZZgKQd.s:184    .text:000000000000014c .L0 
+     /tmp/ccZZgKQd.s:4020   .data.rel.local.DW.ref.__gxx_personality_v0:0000000000000000 DW.ref.__gxx_personality_v0
+     /tmp/ccZZgKQd.s:188    .text:000000000000014c .L0 
+     /tmp/ccZZgKQd.s:189    .text:0000000000000150 .L0 
+     /tmp/ccZZgKQd.s:195    .text:0000000000000164 .L0 
+     /tmp/ccZZgKQd.s:196    .text:0000000000000164 .L0 
+     /tmp/ccZZgKQd.s:197    .text:0000000000000164 .L0 
+     /tmp/ccZZgKQd.s:198    .text:0000000000000164 .L0 
+     /tmp/ccZZgKQd.s:199    .text:0000000000000164 .L0 
+     /tmp/ccZZgKQd.s:201    .text:0000000000000168 .L0 
+     /tmp/ccZZgKQd.s:204    .text:0000000000000168 .L0 
+     /tmp/ccZZgKQd.s:206    .text:0000000000000168 .L0 
+     /tmp/ccZZgKQd.s:207    .text:0000000000000168 .L0 
+     /tmp/ccZZgKQd.s:210    .text:0000000000000170 .L0 
+     /tmp/ccZZgKQd.s:214    .text:000000000000017c .L0 
+     /tmp/ccZZgKQd.s:217    .text:0000000000000184 .L0 
+     /tmp/ccZZgKQd.s:218    .text:0000000000000184 .L0 
+     /tmp/ccZZgKQd.s:222    .text:000000000000018c .L0 
+     /tmp/ccZZgKQd.s:223    .text:000000000000018c .L0 
+     /tmp/ccZZgKQd.s:238    .text:00000000000001b8 .L0 
+     /tmp/ccZZgKQd.s:241    .text:00000000000001bc .L0 
+     /tmp/ccZZgKQd.s:242    .text:00000000000001bc .L0 
+     /tmp/ccZZgKQd.s:245    .text:00000000000001c4 .L0 
+     /tmp/ccZZgKQd.s:249    .text:00000000000001d0 .L0 
+     /tmp/ccZZgKQd.s:250    .text:00000000000001d0 .L0 
+     /tmp/ccZZgKQd.s:254    .text:00000000000001d4 .L0 
+     /tmp/ccZZgKQd.s:255    .text:00000000000001d8 .L0 
+     /tmp/ccZZgKQd.s:256    .text:00000000000001d8 .L0 
+     /tmp/ccZZgKQd.s:258    .text:00000000000001dc .L0 
+     /tmp/ccZZgKQd.s:259    .text:00000000000001dc .L0 
+     /tmp/ccZZgKQd.s:261    .text:00000000000001e0 .L0 
+     /tmp/ccZZgKQd.s:263    .text:00000000000001e4 .L0 
+     /tmp/ccZZgKQd.s:265    .text:00000000000001e8 .L0 
+     /tmp/ccZZgKQd.s:267    .text:00000000000001ec .L0 
+     /tmp/ccZZgKQd.s:271    .text:00000000000001f0 .L0 
+     /tmp/ccZZgKQd.s:273    .text:00000000000001f0 .L0 
+     /tmp/ccZZgKQd.s:274    .text:00000000000001f0 .L0 
+     /tmp/ccZZgKQd.s:277    .text:00000000000001f8 .L0 
+     /tmp/ccZZgKQd.s:282    .text:0000000000000204 .L0 
+     /tmp/ccZZgKQd.s:283    .text:0000000000000204 .L0 
+     /tmp/ccZZgKQd.s:288    .text:000000000000020c .L0 
+     /tmp/ccZZgKQd.s:296    .text:0000000000000218 .L0 
+     /tmp/ccZZgKQd.s:304    .text:0000000000000230 .L0 
+     /tmp/ccZZgKQd.s:334    .text:0000000000000230 _ZN8KConsole3putEc
+     /tmp/ccZZgKQd.s:337    .text:0000000000000230 .L0 
+     /tmp/ccZZgKQd.s:339    .text:0000000000000230 .L0 
+     /tmp/ccZZgKQd.s:340    .text:0000000000000234 .L0 
+     /tmp/ccZZgKQd.s:345    .text:0000000000000244 .L0 
+GAS LISTING /tmp/ccZZgKQd.s 			page 16
+
+
+     /tmp/ccZZgKQd.s:346    .text:0000000000000244 .L0 
+     /tmp/ccZZgKQd.s:347    .text:0000000000000244 .L0 
+     /tmp/ccZZgKQd.s:348    .text:0000000000000244 .L0 
+     /tmp/ccZZgKQd.s:350    .text:0000000000000248 .L0 
+     /tmp/ccZZgKQd.s:354    .text:0000000000000250 .L0 
+     /tmp/ccZZgKQd.s:355    .text:0000000000000250 .L0 
+     /tmp/ccZZgKQd.s:360    .text:000000000000025c .L0 
+     /tmp/ccZZgKQd.s:361    .text:000000000000025c .L0 
+     /tmp/ccZZgKQd.s:366    .text:000000000000026c .L0 
+     /tmp/ccZZgKQd.s:367    .text:000000000000026c .L0 
+     /tmp/ccZZgKQd.s:371    .text:0000000000000278 .L0 
+     /tmp/ccZZgKQd.s:372    .text:000000000000027c .L0 
+     /tmp/ccZZgKQd.s:374    .text:0000000000000280 .L0 
+     /tmp/ccZZgKQd.s:375    .text:0000000000000280 .L0 
+     /tmp/ccZZgKQd.s:377    .text:0000000000000284 .L0 
+     /tmp/ccZZgKQd.s:380    .text:0000000000000288 .L0 
+     /tmp/ccZZgKQd.s:382    .text:000000000000028c .L0 
+     /tmp/ccZZgKQd.s:384    .text:0000000000000290 .L0 
+     /tmp/ccZZgKQd.s:390    .text:0000000000000290 _ZN8KConsole3getEv
+     /tmp/ccZZgKQd.s:393    .text:0000000000000290 .L0 
+     /tmp/ccZZgKQd.s:395    .text:0000000000000290 .L0 
+     /tmp/ccZZgKQd.s:396    .text:0000000000000294 .L0 
+     /tmp/ccZZgKQd.s:400    .text:00000000000002a0 .L0 
+     /tmp/ccZZgKQd.s:401    .text:00000000000002a0 .L0 
+     /tmp/ccZZgKQd.s:402    .text:00000000000002a0 .L0 
+     /tmp/ccZZgKQd.s:404    .text:00000000000002a4 .L0 
+     /tmp/ccZZgKQd.s:407    .text:00000000000002a8 .L0 
+     /tmp/ccZZgKQd.s:408    .text:00000000000002a8 .L0 
+     /tmp/ccZZgKQd.s:413    .text:00000000000002b4 .L0 
+     /tmp/ccZZgKQd.s:414    .text:00000000000002b4 .L0 
+     /tmp/ccZZgKQd.s:415    .text:00000000000002b4 .L0 
+     /tmp/ccZZgKQd.s:420    .text:00000000000002c4 .L0 
+     /tmp/ccZZgKQd.s:421    .text:00000000000002c4 .L0 
+     /tmp/ccZZgKQd.s:423    .text:00000000000002cc .L0 
+     /tmp/ccZZgKQd.s:425    .text:00000000000002d0 .L0 
+     /tmp/ccZZgKQd.s:426    .text:00000000000002d0 .L0 
+     /tmp/ccZZgKQd.s:428    .text:00000000000002d4 .L0 
+     /tmp/ccZZgKQd.s:431    .text:00000000000002d8 .L0 
+     /tmp/ccZZgKQd.s:433    .text:00000000000002dc .L0 
+     /tmp/ccZZgKQd.s:439    .text:00000000000002dc _ZN8KConsole15handleInterruptEv
+     /tmp/ccZZgKQd.s:442    .text:00000000000002dc .L0 
+     /tmp/ccZZgKQd.s:444    .text:00000000000002dc .L0 
+     /tmp/ccZZgKQd.s:445    .text:00000000000002e0 .L0 
+     /tmp/ccZZgKQd.s:451    .text:00000000000002f4 .L0 
+     /tmp/ccZZgKQd.s:452    .text:00000000000002f4 .L0 
+     /tmp/ccZZgKQd.s:453    .text:00000000000002f4 .L0 
+     /tmp/ccZZgKQd.s:454    .text:00000000000002f4 .L0 
+     /tmp/ccZZgKQd.s:455    .text:00000000000002f4 .L0 
+     /tmp/ccZZgKQd.s:457    .text:00000000000002f8 .L0 
+     /tmp/ccZZgKQd.s:462    .text:00000000000002fc .L0 
+     /tmp/ccZZgKQd.s:463    .text:00000000000002fc .L0 
+     /tmp/ccZZgKQd.s:464    .text:00000000000002fc .L0 
+     /tmp/ccZZgKQd.s:468    .text:000000000000030c .L0 
+     /tmp/ccZZgKQd.s:472    .text:0000000000000314 .L0 
+     /tmp/ccZZgKQd.s:473    .text:0000000000000314 .L0 
+     /tmp/ccZZgKQd.s:476    .text:0000000000000320 .L0 
+     /tmp/ccZZgKQd.s:480    .text:0000000000000328 .L0 
+GAS LISTING /tmp/ccZZgKQd.s 			page 17
+
+
+     /tmp/ccZZgKQd.s:481    .text:0000000000000328 .L0 
+     /tmp/ccZZgKQd.s:486    .text:0000000000000338 .L0 
+     /tmp/ccZZgKQd.s:488    .text:000000000000033c .L0 
+     /tmp/ccZZgKQd.s:489    .text:000000000000033c .L0 
+     /tmp/ccZZgKQd.s:494    .text:000000000000034c .L0 
+     /tmp/ccZZgKQd.s:495    .text:000000000000034c .L0 
+     /tmp/ccZZgKQd.s:503    .text:000000000000035c .L0 
+     /tmp/ccZZgKQd.s:504    .text:0000000000000360 .L0 
+     /tmp/ccZZgKQd.s:506    .text:0000000000000364 .L0 
+     /tmp/ccZZgKQd.s:507    .text:0000000000000364 .L0 
+     /tmp/ccZZgKQd.s:509    .text:0000000000000368 .L0 
+     /tmp/ccZZgKQd.s:511    .text:000000000000036c .L0 
+     /tmp/ccZZgKQd.s:513    .text:0000000000000370 .L0 
+     /tmp/ccZZgKQd.s:516    .text:0000000000000374 .L0 
+     /tmp/ccZZgKQd.s:518    .text:0000000000000378 .L0 
+     /tmp/ccZZgKQd.s:523    .bss:0000000000000000 .LANCHOR0
+     /tmp/ccZZgKQd.s:526    .bss:0000000000000000 _ZGVZN8KConsole11getInstanceEvE8instance
+     /tmp/ccZZgKQd.s:530    .bss:0000000000000008 _ZZN8KConsole11getInstanceEvE8instance
+     /tmp/ccZZgKQd.s:541    .text:0000000000000378 .L0 
+     /tmp/ccZZgKQd.s:72     .text:0000000000000070 .L0 
+     /tmp/ccZZgKQd.s:76     .text:000000000000007c .L0 
+     /tmp/ccZZgKQd.s:89     .text:0000000000000098 .L0 
+     /tmp/ccZZgKQd.s:93     .text:00000000000000ac .L0 
+     /tmp/ccZZgKQd.s:96     .text:00000000000000b4 .L0 
+     /tmp/ccZZgKQd.s:135    .text:00000000000000f0 .L0 
+     /tmp/ccZZgKQd.s:166    .text:000000000000012c .L0 
+     /tmp/ccZZgKQd.s:232    .text:00000000000001a8 .L0 
+     /tmp/ccZZgKQd.s:464    .text:00000000000002fc .L0 
+     /tmp/ccZZgKQd.s:473    .text:0000000000000314 .L0 
+     /tmp/ccZZgKQd.s:78     .text:0000000000000088 .L9
+     /tmp/ccZZgKQd.s:142    .text:0000000000000104 .L12
+     /tmp/ccZZgKQd.s:162    .text:000000000000012c .L11
+     /tmp/ccZZgKQd.s:132    .text:00000000000000f0 .L14
+     /tmp/ccZZgKQd.s:286    .text:000000000000020c .L19
+     /tmp/ccZZgKQd.s:270    .text:00000000000001f0 .L23
+     /tmp/ccZZgKQd.s:252    .text:00000000000001d4 .L21
+     /tmp/ccZZgKQd.s:500    .text:000000000000035c .L28
+     /tmp/ccZZgKQd.s:460    .text:00000000000002fc .L30
+     /tmp/ccZZgKQd.s:205    .text:0000000000000168 .LEHB0
+     /tmp/ccZZgKQd.s:182    .text:000000000000014c .LFB16
+     /tmp/ccZZgKQd.s:227    .text:0000000000000198 .LEHE0
+     /tmp/ccZZgKQd.s:233    .text:00000000000001b0 .LEHB1
+     /tmp/ccZZgKQd.s:236    .text:00000000000001b8 .LEHE1
+     /tmp/ccZZgKQd.s:292    .text:0000000000000214 .L20
+     /tmp/ccZZgKQd.s:240    .text:00000000000001bc .LEHB2
+     /tmp/ccZZgKQd.s:280    .text:0000000000000204 .LEHE2
+     /tmp/ccZZgKQd.s:300    .text:0000000000000228 .LEHB3
+     /tmp/ccZZgKQd.s:303    .text:0000000000000230 .LEHE3
+     /tmp/ccZZgKQd.s:2433   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/ccZZgKQd.s:3960   .debug_str:0000000000000802 .LASF149
+     /tmp/ccZZgKQd.s:3702   .debug_str:0000000000000041 .LASF150
+     /tmp/ccZZgKQd.s:3746   .debug_str:00000000000001b4 .LASF151
+     /tmp/ccZZgKQd.s:5      .text:0000000000000000 .Ltext0
+     /tmp/ccZZgKQd.s:533    .text:0000000000000378 .Letext0
+     /tmp/ccZZgKQd.s:3690   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/ccZZgKQd.s:3984   .debug_str:00000000000009b1 .LASF29
+     /tmp/ccZZgKQd.s:3700   .debug_str:0000000000000035 .LASF152
+GAS LISTING /tmp/ccZZgKQd.s 			page 18
+
+
+     /tmp/ccZZgKQd.s:3958   .debug_str:00000000000007eb .LASF35
+     /tmp/ccZZgKQd.s:3840   .debug_str:00000000000004b2 .LASF0
+     /tmp/ccZZgKQd.s:3810   .debug_str:00000000000003de .LASF1
+     /tmp/ccZZgKQd.s:3880   .debug_str:00000000000005ea .LASF2
+     /tmp/ccZZgKQd.s:3918   .debug_str:00000000000006b6 .LASF4
+     /tmp/ccZZgKQd.s:3774   .debug_str:00000000000002a0 .LASF3
+     /tmp/ccZZgKQd.s:3864   .debug_str:000000000000054a .LASF5
+     /tmp/ccZZgKQd.s:3920   .debug_str:00000000000006d4 .LASF6
+     /tmp/ccZZgKQd.s:3754   .debug_str:0000000000000207 .LASF7
+     /tmp/ccZZgKQd.s:3824   .debug_str:0000000000000463 .LASF8
+     /tmp/ccZZgKQd.s:3956   .debug_str:00000000000007e5 .LASF9
+     /tmp/ccZZgKQd.s:3854   .debug_str:000000000000050f .LASF10
+     /tmp/ccZZgKQd.s:3884   .debug_str:00000000000005fd .LASF11
+     /tmp/ccZZgKQd.s:3772   .debug_str:000000000000029b .LASF12
+     /tmp/ccZZgKQd.s:3932   .debug_str:0000000000000722 .LASF13
+     /tmp/ccZZgKQd.s:3874   .debug_str:00000000000005b0 .LASF14
+     /tmp/ccZZgKQd.s:3832   .debug_str:0000000000000484 .LASF15
+     /tmp/ccZZgKQd.s:3794   .debug_str:000000000000036e .LASF16
+     /tmp/ccZZgKQd.s:3718   .debug_str:00000000000000de .LASF17
+     /tmp/ccZZgKQd.s:3768   .debug_str:000000000000027b .LASF18
+     /tmp/ccZZgKQd.s:3852   .debug_str:00000000000004fc .LASF19
+     /tmp/ccZZgKQd.s:3976   .debug_str:000000000000095a .LASF20
+     /tmp/ccZZgKQd.s:3780   .debug_str:00000000000002df .LASF21
+     /tmp/ccZZgKQd.s:3898   .debug_str:0000000000000652 .LASF22
+     /tmp/ccZZgKQd.s:3966   .debug_str:00000000000008ee .LASF23
+     /tmp/ccZZgKQd.s:3724   .debug_str:00000000000000f8 .LASF24
+     /tmp/ccZZgKQd.s:3698   .debug_str:0000000000000025 .LASF25
+     /tmp/ccZZgKQd.s:3734   .debug_str:000000000000013e .LASF26
+     /tmp/ccZZgKQd.s:3922   .debug_str:00000000000006db .LASF27
+     /tmp/ccZZgKQd.s:3748   .debug_str:00000000000001d7 .LASF28
+     /tmp/ccZZgKQd.s:3704   .debug_str:0000000000000052 .LASF153
+     /tmp/ccZZgKQd.s:3812   .debug_str:00000000000003f8 .LASF30
+     /tmp/ccZZgKQd.s:3878   .debug_str:00000000000005d3 .LASF31
+     /tmp/ccZZgKQd.s:3910   .debug_str:0000000000000694 .LASF154
+     /tmp/ccZZgKQd.s:3726   .debug_str:0000000000000108 .LASF32
+     /tmp/ccZZgKQd.s:3804   .debug_str:000000000000039d .LASF33
+     /tmp/ccZZgKQd.s:4010   .debug_str:0000000000000a86 .LASF65
+     /tmp/ccZZgKQd.s:3972   .debug_str:0000000000000928 .LASF67
+     /tmp/ccZZgKQd.s:3944   .debug_str:000000000000077e .LASF61
+     /tmp/ccZZgKQd.s:3866   .debug_str:0000000000000567 .LASF63
+     /tmp/ccZZgKQd.s:3834   .debug_str:0000000000000492 .LASF34
+     /tmp/ccZZgKQd.s:3792   .debug_str:0000000000000357 .LASF36
+     /tmp/ccZZgKQd.s:3882   .debug_str:00000000000005f2 .LASF37
+     /tmp/ccZZgKQd.s:3818   .debug_str:000000000000042d .LASF38
+     /tmp/ccZZgKQd.s:3736   .debug_str:000000000000014a .LASF39
+     /tmp/ccZZgKQd.s:3890   .debug_str:000000000000061a .LASF40
+     /tmp/ccZZgKQd.s:3798   .debug_str:0000000000000384 .LASF41
+     /tmp/ccZZgKQd.s:3970   .debug_str:0000000000000912 .LASF42
+     /tmp/ccZZgKQd.s:3896   .debug_str:0000000000000645 .LASF43
+     /tmp/ccZZgKQd.s:4008   .debug_str:0000000000000a6e .LASF44
+     /tmp/ccZZgKQd.s:3988   .debug_str:00000000000009db .LASF45
+     /tmp/ccZZgKQd.s:3758   .debug_str:0000000000000218 .LASF46
+     /tmp/ccZZgKQd.s:3820   .debug_str:0000000000000443 .LASF47
+     /tmp/ccZZgKQd.s:3714   .debug_str:00000000000000a1 .LASF48
+     /tmp/ccZZgKQd.s:3796   .debug_str:0000000000000375 .LASF49
+     /tmp/ccZZgKQd.s:4000   .debug_str:0000000000000a3f .LASF50
+     /tmp/ccZZgKQd.s:3928   .debug_str:0000000000000708 .LASF51
+GAS LISTING /tmp/ccZZgKQd.s 			page 19
+
+
+     /tmp/ccZZgKQd.s:3784   .debug_str:00000000000002fc .LASF52
+     /tmp/ccZZgKQd.s:3938   .debug_str:000000000000074f .LASF53
+     /tmp/ccZZgKQd.s:3862   .debug_str:0000000000000534 .LASF55
+     /tmp/ccZZgKQd.s:3806   .debug_str:00000000000003b3 .LASF54
+     /tmp/ccZZgKQd.s:3786   .debug_str:0000000000000317 .LASF56
+     /tmp/ccZZgKQd.s:3858   .debug_str:0000000000000524 .LASF57
+     /tmp/ccZZgKQd.s:3822   .debug_str:0000000000000450 .LASF58
+     /tmp/ccZZgKQd.s:3990   .debug_str:00000000000009e8 .LASF59
+     /tmp/ccZZgKQd.s:3950   .debug_str:00000000000007ca .LASF60
+     /tmp/ccZZgKQd.s:3940   .debug_str:000000000000075a .LASF62
+     /tmp/ccZZgKQd.s:3914   .debug_str:000000000000069e .LASF64
+     /tmp/ccZZgKQd.s:3934   .debug_str:0000000000000734 .LASF155
+     /tmp/ccZZgKQd.s:3816   .debug_str:000000000000041e .LASF66
+     /tmp/ccZZgKQd.s:3814   .debug_str:0000000000000404 .LASF68
+     /tmp/ccZZgKQd.s:3926   .debug_str:0000000000000700 .LASF69
+     /tmp/ccZZgKQd.s:3770   .debug_str:000000000000028e .LASF70
+     /tmp/ccZZgKQd.s:3800   .debug_str:000000000000038f .LASF71
+     /tmp/ccZZgKQd.s:3692   .debug_str:0000000000000000 .LASF72
+     /tmp/ccZZgKQd.s:3842   .debug_str:00000000000004cb .LASF73
+     /tmp/ccZZgKQd.s:3802   .debug_str:0000000000000398 .LASF74
+     /tmp/ccZZgKQd.s:4002   .debug_str:0000000000000a5a .LASF75
+     /tmp/ccZZgKQd.s:3868   .debug_str:000000000000057f .LASF76
+     /tmp/ccZZgKQd.s:3996   .debug_str:0000000000000a1d .LASF77
+     /tmp/ccZZgKQd.s:3722   .debug_str:00000000000000ed .LASF78
+     /tmp/ccZZgKQd.s:3728   .debug_str:0000000000000113 .LASF156
+     /tmp/ccZZgKQd.s:3942   .debug_str:000000000000076a .LASF157
+     /tmp/ccZZgKQd.s:3732   .debug_str:0000000000000134 .LASF94
+     /tmp/ccZZgKQd.s:4006   .debug_str:0000000000000a69 .LASF79
+     /tmp/ccZZgKQd.s:3912   .debug_str:0000000000000699 .LASF80
+     /tmp/ccZZgKQd.s:3846   .debug_str:00000000000004df .LASF81
+     /tmp/ccZZgKQd.s:3962   .debug_str:00000000000008c6 .LASF82
+     /tmp/ccZZgKQd.s:3716   .debug_str:00000000000000ba .LASF83
+     /tmp/ccZZgKQd.s:3936   .debug_str:0000000000000745 .LASF84
+     /tmp/ccZZgKQd.s:3948   .debug_str:00000000000007a9 .LASF85
+     /tmp/ccZZgKQd.s:3904   .debug_str:0000000000000681 .LASF86
+     /tmp/ccZZgKQd.s:3778   .debug_str:00000000000002be .LASF87
+     /tmp/ccZZgKQd.s:3708   .debug_str:000000000000006c .LASF88
+     /tmp/ccZZgKQd.s:3762   .debug_str:0000000000000249 .LASF89
+     /tmp/ccZZgKQd.s:3974   .debug_str:000000000000093e .LASF90
+     /tmp/ccZZgKQd.s:3844   .debug_str:00000000000004d5 .LASF91
+     /tmp/ccZZgKQd.s:3986   .debug_str:00000000000009bf .LASF92
+     /tmp/ccZZgKQd.s:3892   .debug_str:000000000000062e .LASF93
+     /tmp/ccZZgKQd.s:3766   .debug_str:0000000000000276 .LASF95
+     /tmp/ccZZgKQd.s:3872   .debug_str:00000000000005a9 .LASF96
+     /tmp/ccZZgKQd.s:3808   .debug_str:00000000000003c1 .LASF97
+     /tmp/ccZZgKQd.s:3764   .debug_str:0000000000000262 .LASF98
+     /tmp/ccZZgKQd.s:3730   .debug_str:000000000000011c .LASF99
+     /tmp/ccZZgKQd.s:3706   .debug_str:000000000000005a .LASF100
+     /tmp/ccZZgKQd.s:3968   .debug_str:00000000000008fd .LASF101
+     /tmp/ccZZgKQd.s:3982   .debug_str:000000000000099c .LASF102
+     /tmp/ccZZgKQd.s:3916   .debug_str:00000000000006ab .LASF103
+     /tmp/ccZZgKQd.s:3712   .debug_str:0000000000000097 .LASF104
+     /tmp/ccZZgKQd.s:3992   .debug_str:00000000000009f5 .LASF105
+     /tmp/ccZZgKQd.s:3908   .debug_str:000000000000068f .LASF106
+     /tmp/ccZZgKQd.s:3776   .debug_str:00000000000002a7 .LASF107
+     /tmp/ccZZgKQd.s:3886   .debug_str:0000000000000602 .LASF108
+     /tmp/ccZZgKQd.s:3980   .debug_str:0000000000000983 .LASF109
+GAS LISTING /tmp/ccZZgKQd.s 			page 20
+
+
+     /tmp/ccZZgKQd.s:3954   .debug_str:00000000000007df .LASF110
+     /tmp/ccZZgKQd.s:3740   .debug_str:0000000000000169 .LASF111
+     /tmp/ccZZgKQd.s:3860   .debug_str:000000000000052d .LASF112
+     /tmp/ccZZgKQd.s:3978   .debug_str:000000000000096a .LASF113
+     /tmp/ccZZgKQd.s:4004   .debug_str:0000000000000a60 .LASF114
+     /tmp/ccZZgKQd.s:3742   .debug_str:0000000000000181 .LASF115
+     /tmp/ccZZgKQd.s:3752   .debug_str:00000000000001f3 .LASF116
+     /tmp/ccZZgKQd.s:3738   .debug_str:0000000000000154 .LASF117
+     /tmp/ccZZgKQd.s:3750   .debug_str:00000000000001ed .LASF118
+     /tmp/ccZZgKQd.s:3830   .debug_str:000000000000047d .LASF119
+     /tmp/ccZZgKQd.s:3848   .debug_str:00000000000004ef .LASF120
+     /tmp/ccZZgKQd.s:3760   .debug_str:0000000000000231 .LASF121
+     /tmp/ccZZgKQd.s:3720   .debug_str:00000000000000e5 .LASF122
+     /tmp/ccZZgKQd.s:3998   .debug_str:0000000000000a25 .LASF123
+     /tmp/ccZZgKQd.s:3952   .debug_str:00000000000007d6 .LASF124
+     /tmp/ccZZgKQd.s:3964   .debug_str:00000000000008d2 .LASF125
+     /tmp/ccZZgKQd.s:4012   .debug_str:0000000000000a91 .LASF126
+     /tmp/ccZZgKQd.s:3710   .debug_str:0000000000000075 .LASF127
+     /tmp/ccZZgKQd.s:3788   .debug_str:0000000000000330 .LASF128
+     /tmp/ccZZgKQd.s:3900   .debug_str:0000000000000661 .LASF129
+     /tmp/ccZZgKQd.s:3876   .debug_str:00000000000005c3 .LASF130
+     /tmp/ccZZgKQd.s:3870   .debug_str:0000000000000589 .LASF131
+     /tmp/ccZZgKQd.s:3782   .debug_str:00000000000002ed .LASF132
+     /tmp/ccZZgKQd.s:3946   .debug_str:0000000000000789 .LASF133
+     /tmp/ccZZgKQd.s:3694   .debug_str:0000000000000008 .LASF134
+     /tmp/ccZZgKQd.s:3790   .debug_str:0000000000000343 .LASF135
+     /tmp/ccZZgKQd.s:3994   .debug_str:0000000000000a09 .LASF136
+     /tmp/ccZZgKQd.s:3894   .debug_str:0000000000000638 .LASF137
+     /tmp/ccZZgKQd.s:3826   .debug_str:0000000000000468 .LASF138
+     /tmp/ccZZgKQd.s:3756   .debug_str:000000000000020c .LASF139
+     /tmp/ccZZgKQd.s:3696   .debug_str:0000000000000019 .LASF140
+     /tmp/ccZZgKQd.s:3836   .debug_str:000000000000049e .LASF141
+     /tmp/ccZZgKQd.s:440    .text:00000000000002dc .LFB20
+     /tmp/ccZZgKQd.s:519    .text:0000000000000378 .LFE20
+     /tmp/ccZZgKQd.s:3906   .debug_str:000000000000068a .LASF142
+     /tmp/ccZZgKQd.s:3507   .debug_loc:0000000000000000 .LLST8
+     /tmp/ccZZgKQd.s:470    .text:0000000000000314 .LBB5
+     /tmp/ccZZgKQd.s:501    .text:000000000000035c .LBE5
+     /tmp/ccZZgKQd.s:3525   .debug_loc:000000000000004c .LLST9
+     /tmp/ccZZgKQd.s:484    .text:0000000000000338 .LVL47
+     /tmp/ccZZgKQd.s:492    .text:000000000000034c .LVL48
+     /tmp/ccZZgKQd.s:497    .text:0000000000000358 .LVL49
+     /tmp/ccZZgKQd.s:391    .text:0000000000000290 .LFB19
+     /tmp/ccZZgKQd.s:434    .text:00000000000002dc .LFE19
+     /tmp/ccZZgKQd.s:3532   .debug_loc:000000000000006f .LLST7
+     /tmp/ccZZgKQd.s:411    .text:00000000000002b4 .LVL41
+     /tmp/ccZZgKQd.s:418    .text:00000000000002c4 .LVL42
+     /tmp/ccZZgKQd.s:112    .text:00000000000000cc .LFB18
+     /tmp/ccZZgKQd.s:176    .text:000000000000014c .LFE18
+     /tmp/ccZZgKQd.s:3856   .debug_str:000000000000051c .LASF143
+     /tmp/ccZZgKQd.s:3682   .debug_ranges:0000000000000000 .Ldebug_ranges0
+     /tmp/ccZZgKQd.s:149    .text:0000000000000110 .LVL10
+     /tmp/ccZZgKQd.s:156    .text:0000000000000120 .LVL11
+     /tmp/ccZZgKQd.s:161    .text:000000000000012c .LVL12
+     /tmp/ccZZgKQd.s:128    .text:00000000000000e8 .LVL8
+     /tmp/ccZZgKQd.s:335    .text:0000000000000230 .LFB17
+     /tmp/ccZZgKQd.s:385    .text:0000000000000290 .LFE17
+GAS LISTING /tmp/ccZZgKQd.s 			page 21
+
+
+     /tmp/ccZZgKQd.s:3550   .debug_loc:00000000000000bb .LLST5
+     /tmp/ccZZgKQd.s:3568   .debug_loc:0000000000000107 .LLST6
+     /tmp/ccZZgKQd.s:358    .text:000000000000025c .LVL35
+     /tmp/ccZZgKQd.s:364    .text:000000000000026c .LVL36
+     /tmp/ccZZgKQd.s:369    .text:0000000000000278 .LVL37
+     /tmp/ccZZgKQd.s:305    .text:0000000000000230 .LFE16
+     /tmp/ccZZgKQd.s:3582   .debug_loc:0000000000000140 .LLST1
+     /tmp/ccZZgKQd.s:3850   .debug_str:00000000000004f5 .LASF144
+     /tmp/ccZZgKQd.s:3930   .debug_str:0000000000000718 .LASF145
+     /tmp/ccZZgKQd.s:3596   .debug_loc:0000000000000179 .LLST2
+     /tmp/ccZZgKQd.s:3838   .debug_str:00000000000004a9 .LASF146
+     /tmp/ccZZgKQd.s:3625   .debug_loc:00000000000001fe .LLST3
+     /tmp/ccZZgKQd.s:3902   .debug_str:0000000000000674 .LASF147
+     /tmp/ccZZgKQd.s:3640   .debug_loc:0000000000000247 .LLST4
+     /tmp/ccZZgKQd.s:208    .text:0000000000000170 .LVL15
+     /tmp/ccZZgKQd.s:212    .text:000000000000017c .LVL16
+     /tmp/ccZZgKQd.s:226    .text:0000000000000198 .LVL19
+     /tmp/ccZZgKQd.s:235    .text:00000000000001b8 .LVL20
+     /tmp/ccZZgKQd.s:243    .text:00000000000001c4 .LVL21
+     /tmp/ccZZgKQd.s:247    .text:00000000000001d0 .LVL22
+     /tmp/ccZZgKQd.s:275    .text:00000000000001f8 .LVL25
+     /tmp/ccZZgKQd.s:279    .text:0000000000000204 .LVL26
+     /tmp/ccZZgKQd.s:298    .text:0000000000000224 .LVL31
+     /tmp/ccZZgKQd.s:302    .text:0000000000000230 .LVL32
+     /tmp/ccZZgKQd.s:67     .text:0000000000000070 .LFB15
+     /tmp/ccZZgKQd.s:106    .text:00000000000000cc .LFE15
+     /tmp/ccZZgKQd.s:3828   .debug_str:0000000000000474 .LASF148
+     /tmp/ccZZgKQd.s:91     .text:00000000000000a8 .LVL7
+     /tmp/ccZZgKQd.s:3888   .debug_str:0000000000000609 .LASF158
+     /tmp/ccZZgKQd.s:10     .text:0000000000000000 .LFB13
+     /tmp/ccZZgKQd.s:59     .text:0000000000000070 .LFE13
+     /tmp/ccZZgKQd.s:3651   .debug_loc:000000000000027d .LLST0
+     /tmp/ccZZgKQd.s:29     .text:0000000000000020 .LVL1
+     /tmp/ccZZgKQd.s:32     .text:000000000000002c .LVL2
+     /tmp/ccZZgKQd.s:36     .text:000000000000003c .LVL3
+     /tmp/ccZZgKQd.s:40     .text:000000000000004c .LVL4
+     /tmp/ccZZgKQd.s:44     .text:000000000000005c .LVL5
+     /tmp/ccZZgKQd.s:3924   .debug_str:00000000000006f1 .LASF159
+     /tmp/ccZZgKQd.s:3744   .debug_str:000000000000019c .LASF160
+     /tmp/ccZZgKQd.s:443    .text:00000000000002dc .LVL44
+     /tmp/ccZZgKQd.s:459    .text:00000000000002fc .LVL45
+     /tmp/ccZZgKQd.s:514    .text:0000000000000370 .LVL51
+     /tmp/ccZZgKQd.s:478    .text:0000000000000328 .LVL46
+     /tmp/ccZZgKQd.s:499    .text:000000000000035c .LVL50
+     /tmp/ccZZgKQd.s:394    .text:0000000000000290 .LVL39
+     /tmp/ccZZgKQd.s:409    .text:00000000000002ac .LVL40
+     /tmp/ccZZgKQd.s:429    .text:00000000000002d4 .LVL43
+     /tmp/ccZZgKQd.s:338    .text:0000000000000230 .LVL33
+     /tmp/ccZZgKQd.s:356    .text:0000000000000254 .LVL34
+     /tmp/ccZZgKQd.s:378    .text:0000000000000284 .LVL38
+     /tmp/ccZZgKQd.s:187    .text:000000000000014c .LVL13
+     /tmp/ccZZgKQd.s:224    .text:0000000000000190 .LVL18
+     /tmp/ccZZgKQd.s:251    .text:00000000000001d4 .LVL23
+     /tmp/ccZZgKQd.s:269    .text:00000000000001f0 .LVL24
+     /tmp/ccZZgKQd.s:285    .text:000000000000020c .LVL27
+     /tmp/ccZZgKQd.s:289    .text:0000000000000210 .LVL28
+     /tmp/ccZZgKQd.s:291    .text:0000000000000214 .LVL29
+GAS LISTING /tmp/ccZZgKQd.s 			page 22
+
+
+     /tmp/ccZZgKQd.s:294    .text:0000000000000218 .LVL30
+     /tmp/ccZZgKQd.s:220    .text:000000000000018c .LVL17
+     /tmp/ccZZgKQd.s:14     .text:0000000000000000 .LVL0
+     /tmp/ccZZgKQd.s:54     .text:0000000000000068 .LVL6
+     /tmp/ccZZgKQd.s:542    .debug_info:0000000000000000 .Ldebug_info0
+     /tmp/ccZZgKQd.s:133    .text:00000000000000f0 .LBB3
+     /tmp/ccZZgKQd.s:140    .text:0000000000000104 .LBE3
+     /tmp/ccZZgKQd.s:144    .text:0000000000000104 .LBB4
+     /tmp/ccZZgKQd.s:174    .text:000000000000014c .LBE4
+     /tmp/ccZZgKQd.s:308    .gcc_except_table:0000000000000000 .LLSDA16
+
+UNDEFINED SYMBOLS
+_ZN13ConsoleBufferC1Ev
+_ZN10KSemaphoreC1Ej
+CONSOLE_TX_DATA
+_ZN10KSemaphore4waitEv
+_ZN13ConsoleBuffer3getERc
+_ZN10KSemaphore6signalEv
+CONSOLE_STATUS
+_ZN15MemoryAllocator11getInstanceEv
+_ZN15MemoryAllocator9mem_allocEm
+_ZN3TCBnwEm
+_ZN3TCBC1EPFvPvES0_Pmb
+_ZN9Scheduler11getInstanceEv
+_ZN9Scheduler3putEP3TCB
+_ZN15MemoryAllocator8mem_freeEPv
+_ZN3TCBdlEPv
+_Unwind_Resume
+__gxx_personality_v0
+_ZN13ConsoleBuffer3putEc
+CONSOLE_RX_DATA
+_ZNK13ConsoleBuffer6isFullEv

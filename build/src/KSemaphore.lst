@@ -1,0 +1,1756 @@
+GAS LISTING /tmp/ccJMRkVL.s 			page 1
+
+
+   1              		.file	"KSemaphore.cpp"
+   2              		.option pic
+   3              		.option norelax
+   4              		.text
+   5              	.Ltext0:
+   6              		.align	2
+   7              		.globl	_ZN10KSemaphoreC2Ej
+   9              	_ZN10KSemaphoreC2Ej:
+  10              	.LFB13:
+  11              		.file 1 "src/KSemaphore.cpp"
+   1:src/KSemaphore.cpp **** #include "../h/KSemaphore.hpp"
+   2:src/KSemaphore.cpp **** 
+   3:src/KSemaphore.cpp **** KSemaphore::KSemaphore(unsigned init) :
+  12              		.loc 1 3 1
+  13              		.cfi_startproc
+  14              	.LVL0:
+  15 0000 130101FF 		addi	sp,sp,-16
+  16              		.cfi_def_cfa_offset 16
+  17 0004 23348100 		sd	s0,8(sp)
+  18              		.cfi_offset 8, -8
+  19 0008 13040101 		addi	s0,sp,16
+  20              		.cfi_def_cfa 8, 0
+  21              	.LBB19:
+   4:src/KSemaphore.cpp ****     value((int)init),
+   5:src/KSemaphore.cpp ****     closed(false),
+   6:src/KSemaphore.cpp ****     head(nullptr),
+   7:src/KSemaphore.cpp ****     tail(nullptr)
+  22              		.loc 1 7 17 is_stmt 0
+  23 000c 2320B500 		sw	a1,0(a0)
+  24 0010 23020500 		sb	zero,4(a0)
+  25 0014 23340500 		sd	zero,8(a0)
+  26 0018 23380500 		sd	zero,16(a0)
+  27              	.LBE19:
+   8:src/KSemaphore.cpp **** {}
+  28              		.loc 1 8 2
+  29 001c 03348100 		ld	s0,8(sp)
+  30              		.cfi_restore 8
+  31              		.cfi_def_cfa 2, 16
+  32 0020 13010101 		addi	sp,sp,16
+  33              		.cfi_def_cfa_offset 0
+  34 0024 67800000 		jr	ra
+  35              		.cfi_endproc
+  36              	.LFE13:
+  38              		.globl	_ZN10KSemaphoreC1Ej
+  39              		.set	_ZN10KSemaphoreC1Ej,_ZN10KSemaphoreC2Ej
+  40              		.align	2
+  41              		.globl	_ZN10KSemaphorenwEm
+  43              	_ZN10KSemaphorenwEm:
+  44              	.LFB15:
+   9:src/KSemaphore.cpp **** 
+  10:src/KSemaphore.cpp **** void* KSemaphore::operator new(size_t size) {
+  45              		.loc 1 10 45 is_stmt 1
+  46              		.cfi_startproc
+  47              	.LVL1:
+  48 0028 130101FE 		addi	sp,sp,-32
+  49              		.cfi_def_cfa_offset 32
+  50 002c 233C1100 		sd	ra,24(sp)
+GAS LISTING /tmp/ccJMRkVL.s 			page 2
+
+
+  51 0030 23388100 		sd	s0,16(sp)
+  52 0034 23349100 		sd	s1,8(sp)
+  53              		.cfi_offset 1, -8
+  54              		.cfi_offset 8, -16
+  55              		.cfi_offset 9, -24
+  56 0038 13040102 		addi	s0,sp,32
+  57              		.cfi_def_cfa 8, 0
+  11:src/KSemaphore.cpp ****     size_t blocks =
+  58              		.loc 1 11 5
+  12:src/KSemaphore.cpp ****         (size + MEM_BLOCK_SIZE - 1) / MEM_BLOCK_SIZE;
+  59              		.loc 1 12 32 is_stmt 0
+  60 003c 9304F503 		addi	s1,a0,63
+  11:src/KSemaphore.cpp ****     size_t blocks =
+  61              		.loc 1 11 12
+  62 0040 93D46400 		srli	s1,s1,6
+  63              	.LVL2:
+  13:src/KSemaphore.cpp **** 
+  14:src/KSemaphore.cpp ****     return MemoryAllocator::getInstance().mem_alloc(blocks);
+  64              		.loc 1 14 5 is_stmt 1
+  65              		.loc 1 14 41 is_stmt 0
+  66 0044 97000000 		call	_ZN15MemoryAllocator11getInstanceEv@plt
+  66      E7800000 
+  67              	.LVL3:
+  68              		.loc 1 14 52
+  69 004c 93850400 		mv	a1,s1
+  70 0050 97000000 		call	_ZN15MemoryAllocator9mem_allocEm@plt
+  70      E7800000 
+  71              	.LVL4:
+  15:src/KSemaphore.cpp **** }
+  72              		.loc 1 15 1
+  73 0058 83308101 		ld	ra,24(sp)
+  74              		.cfi_restore 1
+  75 005c 03340101 		ld	s0,16(sp)
+  76              		.cfi_restore 8
+  77              		.cfi_def_cfa 2, 32
+  78 0060 83348100 		ld	s1,8(sp)
+  79              		.cfi_restore 9
+  80              	.LVL5:
+  81 0064 13010102 		addi	sp,sp,32
+  82              		.cfi_def_cfa_offset 0
+  83 0068 67800000 		jr	ra
+  84              		.cfi_endproc
+  85              	.LFE15:
+  87              		.align	2
+  88              		.globl	_ZN10KSemaphoredlEPv
+  90              	_ZN10KSemaphoredlEPv:
+  91              	.LFB16:
+  16:src/KSemaphore.cpp **** 
+  17:src/KSemaphore.cpp **** void KSemaphore::operator delete(void* ptr){
+  92              		.loc 1 17 44 is_stmt 1
+  93              		.cfi_startproc
+  94              	.LVL6:
+  95 006c 130101FE 		addi	sp,sp,-32
+  96              		.cfi_def_cfa_offset 32
+  97 0070 233C1100 		sd	ra,24(sp)
+  98 0074 23388100 		sd	s0,16(sp)
+  99 0078 23349100 		sd	s1,8(sp)
+GAS LISTING /tmp/ccJMRkVL.s 			page 3
+
+
+ 100              		.cfi_offset 1, -8
+ 101              		.cfi_offset 8, -16
+ 102              		.cfi_offset 9, -24
+ 103 007c 13040102 		addi	s0,sp,32
+ 104              		.cfi_def_cfa 8, 0
+ 105 0080 93040500 		mv	s1,a0
+  18:src/KSemaphore.cpp ****     MemoryAllocator::getInstance().mem_free(ptr);
+ 106              		.loc 1 18 5
+ 107              		.loc 1 18 34 is_stmt 0
+ 108 0084 97000000 		call	_ZN15MemoryAllocator11getInstanceEv@plt
+ 108      E7800000 
+ 109              	.LVL7:
+ 110              		.loc 1 18 44
+ 111 008c 93850400 		mv	a1,s1
+ 112 0090 97000000 		call	_ZN15MemoryAllocator8mem_freeEPv@plt
+ 112      E7800000 
+ 113              	.LVL8:
+  19:src/KSemaphore.cpp **** }
+ 114              		.loc 1 19 1
+ 115 0098 83308101 		ld	ra,24(sp)
+ 116              		.cfi_restore 1
+ 117 009c 03340101 		ld	s0,16(sp)
+ 118              		.cfi_restore 8
+ 119              		.cfi_def_cfa 2, 32
+ 120 00a0 83348100 		ld	s1,8(sp)
+ 121              		.cfi_restore 9
+ 122              	.LVL9:
+ 123 00a4 13010102 		addi	sp,sp,32
+ 124              		.cfi_def_cfa_offset 0
+ 125 00a8 67800000 		jr	ra
+ 126              		.cfi_endproc
+ 127              	.LFE16:
+ 129              		.align	2
+ 130              		.globl	_ZN10KSemaphore5blockEj
+ 132              	_ZN10KSemaphore5blockEj:
+ 133              	.LFB17:
+  20:src/KSemaphore.cpp **** 
+  21:src/KSemaphore.cpp **** int KSemaphore::block(unsigned n)
+  22:src/KSemaphore.cpp **** {
+ 134              		.loc 1 22 1 is_stmt 1
+ 135              		.cfi_startproc
+ 136              	.LVL10:
+ 137 00ac 130101FD 		addi	sp,sp,-48
+ 138              		.cfi_def_cfa_offset 48
+ 139 00b0 23341102 		sd	ra,40(sp)
+ 140 00b4 23308102 		sd	s0,32(sp)
+ 141 00b8 233C9100 		sd	s1,24(sp)
+ 142 00bc 23382101 		sd	s2,16(sp)
+ 143 00c0 23343101 		sd	s3,8(sp)
+ 144              		.cfi_offset 1, -8
+ 145              		.cfi_offset 8, -16
+ 146              		.cfi_offset 9, -24
+ 147              		.cfi_offset 18, -32
+ 148              		.cfi_offset 19, -40
+ 149 00c4 13040103 		addi	s0,sp,48
+ 150              		.cfi_def_cfa 8, 0
+  23:src/KSemaphore.cpp ****     TCB* running = TCB::getRunning();
+GAS LISTING /tmp/ccJMRkVL.s 			page 4
+
+
+ 151              		.loc 1 23 5
+ 152              	.LBB20:
+ 153              	.LBB21:
+ 154              		.file 2 "src/../h/../h/TCB.hpp"
+   1:src/../h/../h/TCB.hpp **** #ifndef TCB_HPP
+   2:src/../h/../h/TCB.hpp **** #define TCB_HPP
+   3:src/../h/../h/TCB.hpp **** 
+   4:src/../h/../h/TCB.hpp **** #include "../lib/hw.h"
+   5:src/../h/../h/TCB.hpp **** 
+   6:src/../h/../h/TCB.hpp **** class TCB {
+   7:src/../h/../h/TCB.hpp **** public:
+   8:src/../h/../h/TCB.hpp **** 
+   9:src/../h/../h/TCB.hpp ****     using Body = void (*)(void*);
+  10:src/../h/../h/TCB.hpp **** 
+  11:src/../h/../h/TCB.hpp ****     TCB();
+  12:src/../h/../h/TCB.hpp ****     TCB(Body body, void* arg, unsigned long* stack, bool kernelThread = false);
+  13:src/../h/../h/TCB.hpp **** 
+  14:src/../h/../h/TCB.hpp ****     struct Context {
+  15:src/../h/../h/TCB.hpp ****         unsigned long ra;
+  16:src/../h/../h/TCB.hpp ****         unsigned long sp;
+  17:src/../h/../h/TCB.hpp **** 
+  18:src/../h/../h/TCB.hpp ****         unsigned long s0;
+  19:src/../h/../h/TCB.hpp ****         unsigned long s1;
+  20:src/../h/../h/TCB.hpp ****         unsigned long s2;
+  21:src/../h/../h/TCB.hpp ****         unsigned long s3;
+  22:src/../h/../h/TCB.hpp ****         unsigned long s4;
+  23:src/../h/../h/TCB.hpp ****         unsigned long s5;
+  24:src/../h/../h/TCB.hpp ****         unsigned long s6;
+  25:src/../h/../h/TCB.hpp ****         unsigned long s7;
+  26:src/../h/../h/TCB.hpp ****         unsigned long s8;
+  27:src/../h/../h/TCB.hpp ****         unsigned long s9;
+  28:src/../h/../h/TCB.hpp ****         unsigned long s10;
+  29:src/../h/../h/TCB.hpp ****         unsigned long s11;
+  30:src/../h/../h/TCB.hpp ****     };
+  31:src/../h/../h/TCB.hpp **** 
+  32:src/../h/../h/TCB.hpp ****     Context* getContext()
+  33:src/../h/../h/TCB.hpp ****     {
+  34:src/../h/../h/TCB.hpp ****         return &context;
+  35:src/../h/../h/TCB.hpp ****     }
+  36:src/../h/../h/TCB.hpp **** 
+  37:src/../h/../h/TCB.hpp ****     static TCB* getRunning()
+  38:src/../h/../h/TCB.hpp ****     {
+  39:src/../h/../h/TCB.hpp ****         return running;
+ 155              		.loc 2 39 9
+ 156              		.loc 2 39 16 is_stmt 0
+ 157 00c8 97070000 		la	a5,_ZN3TCB7runningE
+ 157      83B70700 
+ 158 00d0 83B90700 		ld	s3,0(a5)
+ 159              	.LVL11:
+ 160              	.LBE21:
+ 161              	.LBE20:
+  24:src/KSemaphore.cpp ****     if (!running) return -1;
+ 162              		.loc 1 24 5 is_stmt 1
+ 163 00d4 63800908 		beqz	s3,.L11
+ 164 00d8 93040500 		mv	s1,a0
+ 165 00dc 13890500 		mv	s2,a1
+  25:src/KSemaphore.cpp **** 
+GAS LISTING /tmp/ccJMRkVL.s 			page 5
+
+
+  26:src/KSemaphore.cpp ****     size_t blocks = (sizeof(Node) + MEM_BLOCK_SIZE - 1) / MEM_BLOCK_SIZE;
+ 166              		.loc 1 26 5
+ 167              	.LVL12:
+  27:src/KSemaphore.cpp ****     Node* node = (Node*)MemoryAllocator::getInstance().mem_alloc(blocks);
+ 168              		.loc 1 27 5
+ 169              		.loc 1 27 54 is_stmt 0
+ 170 00e0 97000000 		call	_ZN15MemoryAllocator11getInstanceEv@plt
+ 170      E7800000 
+ 171              	.LVL13:
+ 172              		.loc 1 27 65
+ 173 00e8 93051000 		li	a1,1
+ 174 00ec 97000000 		call	_ZN15MemoryAllocator9mem_allocEm@plt
+ 174      E7800000 
+ 175              	.LVL14:
+  28:src/KSemaphore.cpp **** 
+  29:src/KSemaphore.cpp ****     if (!node) return -1;
+ 176              		.loc 1 29 5 is_stmt 1
+ 177 00f4 63040506 		beqz	a0,.L12
+  30:src/KSemaphore.cpp ****     node->thread = running;
+ 178              		.loc 1 30 5
+ 179              		.loc 1 30 18 is_stmt 0
+ 180 00f8 23303501 		sd	s3,0(a0)
+  31:src/KSemaphore.cpp ****     node->requested = n;
+ 181              		.loc 1 31 5 is_stmt 1
+ 182              		.loc 1 31 21 is_stmt 0
+ 183 00fc 23242501 		sw	s2,8(a0)
+  32:src/KSemaphore.cpp ****     node->next = nullptr;
+ 184              		.loc 1 32 5 is_stmt 1
+ 185              		.loc 1 32 16 is_stmt 0
+ 186 0100 23380500 		sd	zero,16(a0)
+  33:src/KSemaphore.cpp **** 
+  34:src/KSemaphore.cpp ****     if (!head) head = tail = node;
+ 187              		.loc 1 34 5 is_stmt 1
+ 188              		.loc 1 34 10 is_stmt 0
+ 189 0104 83B78400 		ld	a5,8(s1)
+ 190              		.loc 1 34 5
+ 191 0108 63800704 		beqz	a5,.L14
+  35:src/KSemaphore.cpp ****     else
+  36:src/KSemaphore.cpp ****     {
+  37:src/KSemaphore.cpp ****         tail->next = node;
+ 192              		.loc 1 37 9 is_stmt 1
+ 193 010c 83B70401 		ld	a5,16(s1)
+ 194              		.loc 1 37 20 is_stmt 0
+ 195 0110 23B8A700 		sd	a0,16(a5)
+  38:src/KSemaphore.cpp ****         tail = node;
+ 196              		.loc 1 38 9 is_stmt 1
+ 197              		.loc 1 38 14 is_stmt 0
+ 198 0114 23B8A400 		sd	a0,16(s1)
+ 199              	.L10:
+  39:src/KSemaphore.cpp ****     }
+  40:src/KSemaphore.cpp **** 
+  41:src/KSemaphore.cpp ****     running->setBlocked(true);
+ 200              		.loc 1 41 5 is_stmt 1
+ 201              	.LVL15:
+ 202              	.LBB22:
+ 203              	.LBB23:
+  40:src/../h/../h/TCB.hpp ****     }
+GAS LISTING /tmp/ccJMRkVL.s 			page 6
+
+
+  41:src/../h/../h/TCB.hpp **** 
+  42:src/../h/../h/TCB.hpp ****     static void setRunning(TCB* newRunning)
+  43:src/../h/../h/TCB.hpp ****     {
+  44:src/../h/../h/TCB.hpp ****         running = newRunning;
+  45:src/../h/../h/TCB.hpp ****     }
+  46:src/../h/../h/TCB.hpp **** 
+  47:src/../h/../h/TCB.hpp ****     void setFinished(bool fin)
+  48:src/../h/../h/TCB.hpp ****     {
+  49:src/../h/../h/TCB.hpp ****         finished = fin;
+  50:src/../h/../h/TCB.hpp ****     }
+  51:src/../h/../h/TCB.hpp **** 
+  52:src/../h/../h/TCB.hpp ****     bool isFinished()
+  53:src/../h/../h/TCB.hpp ****     {
+  54:src/../h/../h/TCB.hpp ****         return finished;
+  55:src/../h/../h/TCB.hpp ****     }
+  56:src/../h/../h/TCB.hpp **** 
+  57:src/../h/../h/TCB.hpp ****     bool isBlocked()
+  58:src/../h/../h/TCB.hpp ****     {
+  59:src/../h/../h/TCB.hpp ****         return blocked;
+  60:src/../h/../h/TCB.hpp ****     }
+  61:src/../h/../h/TCB.hpp **** 
+  62:src/../h/../h/TCB.hpp ****     void setBlocked(bool block)
+  63:src/../h/../h/TCB.hpp ****     {
+  64:src/../h/../h/TCB.hpp ****         blocked = block;
+ 204              		.loc 2 64 9
+ 205              		.loc 2 64 17 is_stmt 0
+ 206 0118 93071000 		li	a5,1
+ 207 011c 2389F906 		sb	a5,114(s3)
+ 208              	.LVL16:
+ 209              	.LBE23:
+ 210              	.LBE22:
+  42:src/KSemaphore.cpp ****     TCB::dispatch();
+ 211              		.loc 1 42 5 is_stmt 1
+ 212              		.loc 1 42 18 is_stmt 0
+ 213 0120 97000000 		call	_ZN3TCB8dispatchEv@plt
+ 213      E7800000 
+ 214              	.LVL17:
+  43:src/KSemaphore.cpp ****     return 0;
+ 215              		.loc 1 43 5 is_stmt 1
+ 216              		.loc 1 43 12 is_stmt 0
+ 217 0128 13050000 		li	a0,0
+ 218              	.LVL18:
+ 219              	.L8:
+  44:src/KSemaphore.cpp **** }
+ 220              		.loc 1 44 1
+ 221 012c 83308102 		ld	ra,40(sp)
+ 222              		.cfi_remember_state
+ 223              		.cfi_restore 1
+ 224 0130 03340102 		ld	s0,32(sp)
+ 225              		.cfi_restore 8
+ 226              		.cfi_def_cfa 2, 48
+ 227 0134 83348101 		ld	s1,24(sp)
+ 228              		.cfi_restore 9
+ 229 0138 03390101 		ld	s2,16(sp)
+ 230              		.cfi_restore 18
+ 231 013c 83398100 		ld	s3,8(sp)
+ 232              		.cfi_restore 19
+GAS LISTING /tmp/ccJMRkVL.s 			page 7
+
+
+ 233              	.LVL19:
+ 234 0140 13010103 		addi	sp,sp,48
+ 235              		.cfi_def_cfa_offset 0
+ 236 0144 67800000 		jr	ra
+ 237              	.LVL20:
+ 238              	.L14:
+ 239              		.cfi_restore_state
+  34:src/KSemaphore.cpp ****     else
+ 240              		.loc 1 34 16 is_stmt 1 discriminator 1
+  34:src/KSemaphore.cpp ****     else
+ 241              		.loc 1 34 28 is_stmt 0 discriminator 1
+ 242 0148 23B8A400 		sd	a0,16(s1)
+  34:src/KSemaphore.cpp ****     else
+ 243              		.loc 1 34 21 discriminator 1
+ 244 014c 23B4A400 		sd	a0,8(s1)
+ 245 0150 6FF09FFC 		j	.L10
+ 246              	.LVL21:
+ 247              	.L11:
+  24:src/KSemaphore.cpp **** 
+ 248              		.loc 1 24 27
+ 249 0154 1305F0FF 		li	a0,-1
+ 250              	.LVL22:
+ 251 0158 6FF05FFD 		j	.L8
+ 252              	.LVL23:
+ 253              	.L12:
+  29:src/KSemaphore.cpp ****     node->thread = running;
+ 254              		.loc 1 29 24
+ 255 015c 1305F0FF 		li	a0,-1
+ 256              	.LVL24:
+ 257 0160 6FF0DFFC 		j	.L8
+ 258              		.cfi_endproc
+ 259              	.LFE17:
+ 261              		.align	2
+ 262              		.globl	_ZN10KSemaphore7unblockEv
+ 264              	_ZN10KSemaphore7unblockEv:
+ 265              	.LFB18:
+  45:src/KSemaphore.cpp **** 
+  46:src/KSemaphore.cpp **** TCB* KSemaphore::unblock()
+  47:src/KSemaphore.cpp **** {
+ 266              		.loc 1 47 1 is_stmt 1
+ 267              		.cfi_startproc
+ 268              	.LVL25:
+ 269 0164 130101FE 		addi	sp,sp,-32
+ 270              		.cfi_def_cfa_offset 32
+ 271 0168 233C1100 		sd	ra,24(sp)
+ 272 016c 23388100 		sd	s0,16(sp)
+ 273 0170 23349100 		sd	s1,8(sp)
+ 274 0174 23302101 		sd	s2,0(sp)
+ 275              		.cfi_offset 1, -8
+ 276              		.cfi_offset 8, -16
+ 277              		.cfi_offset 9, -24
+ 278              		.cfi_offset 18, -32
+ 279 0178 13040102 		addi	s0,sp,32
+ 280              		.cfi_def_cfa 8, 0
+  48:src/KSemaphore.cpp ****     if (!head) return nullptr;
+ 281              		.loc 1 48 5
+ 282              		.loc 1 48 10 is_stmt 0
+GAS LISTING /tmp/ccJMRkVL.s 			page 8
+
+
+ 283 017c 83348500 		ld	s1,8(a0)
+ 284              		.loc 1 48 5
+ 285 0180 63840406 		beqz	s1,.L18
+  49:src/KSemaphore.cpp ****     Node* first = head;
+ 286              		.loc 1 49 5 is_stmt 1
+ 287              	.LVL26:
+  50:src/KSemaphore.cpp **** 
+  51:src/KSemaphore.cpp ****     if (!head->next)
+ 288              		.loc 1 51 5
+ 289              		.loc 1 51 16 is_stmt 0
+ 290 0184 83B70401 		ld	a5,16(s1)
+ 291              		.loc 1 51 5
+ 292 0188 638C0704 		beqz	a5,.L20
+ 293              	.L17:
+  52:src/KSemaphore.cpp ****     {
+  53:src/KSemaphore.cpp ****         tail = nullptr;
+  54:src/KSemaphore.cpp ****     }
+  55:src/KSemaphore.cpp ****     head = head->next;
+ 294              		.loc 1 55 5 is_stmt 1
+ 295              		.loc 1 55 18 is_stmt 0
+ 296 018c 83B70401 		ld	a5,16(s1)
+ 297              		.loc 1 55 10
+ 298 0190 2334F500 		sd	a5,8(a0)
+  56:src/KSemaphore.cpp ****     TCB* released = first->thread;
+ 299              		.loc 1 56 5 is_stmt 1
+ 300              		.loc 1 56 10 is_stmt 0
+ 301 0194 03B90400 		ld	s2,0(s1)
+ 302              	.LVL27:
+  57:src/KSemaphore.cpp ****     released->setBlocked(false);
+ 303              		.loc 1 57 5 is_stmt 1
+ 304              	.LBB24:
+ 305              	.LBB25:
+ 306              		.loc 2 64 9
+ 307              		.loc 2 64 17 is_stmt 0
+ 308 0198 23090906 		sb	zero,114(s2)
+ 309              	.LVL28:
+ 310              	.LBE25:
+ 311              	.LBE24:
+  58:src/KSemaphore.cpp ****     Scheduler::getInstance().put(released);
+ 312              		.loc 1 58 5 is_stmt 1
+ 313              		.loc 1 58 28 is_stmt 0
+ 314 019c 97000000 		call	_ZN9Scheduler11getInstanceEv@plt
+ 314      E7800000 
+ 315              	.LVL29:
+ 316              		.loc 1 58 33
+ 317 01a4 93050900 		mv	a1,s2
+ 318 01a8 97000000 		call	_ZN9Scheduler3putEP3TCB@plt
+ 318      E7800000 
+ 319              	.LVL30:
+  59:src/KSemaphore.cpp **** 
+  60:src/KSemaphore.cpp ****     MemoryAllocator::getInstance().mem_free(first);
+ 320              		.loc 1 60 5 is_stmt 1
+ 321              		.loc 1 60 34 is_stmt 0
+ 322 01b0 97000000 		call	_ZN15MemoryAllocator11getInstanceEv@plt
+ 322      E7800000 
+ 323              	.LVL31:
+ 324              		.loc 1 60 44
+GAS LISTING /tmp/ccJMRkVL.s 			page 9
+
+
+ 325 01b8 93850400 		mv	a1,s1
+ 326 01bc 97000000 		call	_ZN15MemoryAllocator8mem_freeEPv@plt
+ 326      E7800000 
+ 327              	.LVL32:
+  61:src/KSemaphore.cpp **** 
+  62:src/KSemaphore.cpp ****     return released;
+ 328              		.loc 1 62 5 is_stmt 1
+ 329              	.L15:
+  63:src/KSemaphore.cpp **** }
+ 330              		.loc 1 63 1 is_stmt 0
+ 331 01c4 13050900 		mv	a0,s2
+ 332 01c8 83308101 		ld	ra,24(sp)
+ 333              		.cfi_remember_state
+ 334              		.cfi_restore 1
+ 335 01cc 03340101 		ld	s0,16(sp)
+ 336              		.cfi_restore 8
+ 337              		.cfi_def_cfa 2, 32
+ 338 01d0 83348100 		ld	s1,8(sp)
+ 339              		.cfi_restore 9
+ 340 01d4 03390100 		ld	s2,0(sp)
+ 341              		.cfi_restore 18
+ 342 01d8 13010102 		addi	sp,sp,32
+ 343              		.cfi_def_cfa_offset 0
+ 344 01dc 67800000 		jr	ra
+ 345              	.LVL33:
+ 346              	.L20:
+ 347              		.cfi_restore_state
+  53:src/KSemaphore.cpp ****     }
+ 348              		.loc 1 53 9 is_stmt 1
+  53:src/KSemaphore.cpp ****     }
+ 349              		.loc 1 53 14 is_stmt 0
+ 350 01e0 23380500 		sd	zero,16(a0)
+ 351 01e4 6FF09FFA 		j	.L17
+ 352              	.LVL34:
+ 353              	.L18:
+  48:src/KSemaphore.cpp ****     Node* first = head;
+ 354              		.loc 1 48 23
+ 355 01e8 13890400 		mv	s2,s1
+ 356 01ec 6FF09FFD 		j	.L15
+ 357              		.cfi_endproc
+ 358              	.LFE18:
+ 360              		.align	2
+ 361              		.globl	_ZN10KSemaphore5closeEv
+ 363              	_ZN10KSemaphore5closeEv:
+ 364              	.LFB21:
+  64:src/KSemaphore.cpp **** 
+  65:src/KSemaphore.cpp **** int KSemaphore::signal()
+  66:src/KSemaphore.cpp **** {
+  67:src/KSemaphore.cpp ****     return signal_n(1);
+  68:src/KSemaphore.cpp **** }
+  69:src/KSemaphore.cpp **** 
+  70:src/KSemaphore.cpp **** int KSemaphore::wait()
+  71:src/KSemaphore.cpp **** {
+  72:src/KSemaphore.cpp ****     return wait_n(1);
+  73:src/KSemaphore.cpp **** }
+  74:src/KSemaphore.cpp **** 
+  75:src/KSemaphore.cpp **** int KSemaphore::close()
+GAS LISTING /tmp/ccJMRkVL.s 			page 10
+
+
+  76:src/KSemaphore.cpp **** {
+ 365              		.loc 1 76 1 is_stmt 1
+ 366              		.cfi_startproc
+ 367              	.LVL35:
+  77:src/KSemaphore.cpp ****     if (closed) return -1;
+ 368              		.loc 1 77 5
+ 369              		.loc 1 77 9 is_stmt 0
+ 370 01f0 83474500 		lbu	a5,4(a0)
+ 371              		.loc 1 77 5
+ 372 01f4 63980704 		bnez	a5,.L24
+  76:src/KSemaphore.cpp ****     if (closed) return -1;
+ 373              		.loc 1 76 1
+ 374 01f8 130101FE 		addi	sp,sp,-32
+ 375              		.cfi_def_cfa_offset 32
+ 376 01fc 233C1100 		sd	ra,24(sp)
+ 377 0200 23388100 		sd	s0,16(sp)
+ 378 0204 23349100 		sd	s1,8(sp)
+ 379              		.cfi_offset 1, -8
+ 380              		.cfi_offset 8, -16
+ 381              		.cfi_offset 9, -24
+ 382 0208 13040102 		addi	s0,sp,32
+ 383              		.cfi_def_cfa 8, 0
+ 384 020c 93040500 		mv	s1,a0
+  78:src/KSemaphore.cpp **** 
+  79:src/KSemaphore.cpp ****     closed = true;
+ 385              		.loc 1 79 5 is_stmt 1
+ 386              		.loc 1 79 12 is_stmt 0
+ 387 0210 93071000 		li	a5,1
+ 388 0214 2302F500 		sb	a5,4(a0)
+ 389              	.LVL36:
+ 390              	.L23:
+  80:src/KSemaphore.cpp **** 
+  81:src/KSemaphore.cpp ****     while (head)
+ 391              		.loc 1 81 5 is_stmt 1
+ 392              		.loc 1 81 12
+ 393 0218 83B78400 		ld	a5,8(s1)
+ 394 021c 63880702 		beqz	a5,.L25
+ 395              	.LBB26:
+  82:src/KSemaphore.cpp ****     {
+  83:src/KSemaphore.cpp ****         TCB* thread = head->thread;
+ 396              		.loc 1 83 9
+ 397              		.loc 1 83 14 is_stmt 0
+ 398 0220 83B70700 		ld	a5,0(a5)
+ 399              	.LVL37:
+  84:src/KSemaphore.cpp ****         thread->setWaitError(true);
+ 400              		.loc 1 84 9 is_stmt 1
+ 401              	.LBB27:
+ 402              	.LBB28:
+  65:src/../h/../h/TCB.hpp ****     }
+  66:src/../h/../h/TCB.hpp **** 
+  67:src/../h/../h/TCB.hpp ****     void setWaitError(bool value)
+  68:src/../h/../h/TCB.hpp ****     {
+  69:src/../h/../h/TCB.hpp ****         waitError = value;
+ 403              		.loc 2 69 9
+ 404              		.loc 2 69 19 is_stmt 0
+ 405 0224 13071000 		li	a4,1
+ 406 0228 A389E706 		sb	a4,115(a5)
+GAS LISTING /tmp/ccJMRkVL.s 			page 11
+
+
+ 407              	.LVL38:
+ 408              	.LBE28:
+ 409              	.LBE27:
+  85:src/KSemaphore.cpp **** 
+  86:src/KSemaphore.cpp ****         if (unblock() == nullptr)
+ 410              		.loc 1 86 9 is_stmt 1
+ 411              		.loc 1 86 20 is_stmt 0
+ 412 022c 13850400 		mv	a0,s1
+ 413 0230 97000000 		call	_ZN10KSemaphore7unblockEv
+ 413      E7800000 
+ 414              	.LVL39:
+ 415              		.loc 1 86 9
+ 416 0238 E31005FE 		bnez	a0,.L23
+  87:src/KSemaphore.cpp ****         {
+  88:src/KSemaphore.cpp ****             return -1;
+ 417              		.loc 1 88 21
+ 418 023c 1305F0FF 		li	a0,-1
+ 419 0240 6F000001 		j	.L22
+ 420              	.LVL40:
+ 421              	.L24:
+ 422              		.cfi_def_cfa_register 2
+ 423              		.cfi_restore 1
+ 424              		.cfi_restore 8
+ 425              		.cfi_restore 9
+ 426              	.LBE26:
+  77:src/KSemaphore.cpp **** 
+ 427              		.loc 1 77 25
+ 428 0244 1305F0FF 		li	a0,-1
+ 429              	.LVL41:
+  89:src/KSemaphore.cpp ****         }
+  90:src/KSemaphore.cpp ****     }
+  91:src/KSemaphore.cpp **** 
+  92:src/KSemaphore.cpp ****     return 0;
+  93:src/KSemaphore.cpp **** }
+ 430              		.loc 1 93 1
+ 431 0248 67800000 		ret
+ 432              	.LVL42:
+ 433              	.L25:
+ 434              		.cfi_def_cfa_register 8
+ 435              		.cfi_offset 1, -8
+ 436              		.cfi_offset 8, -16
+ 437              		.cfi_offset 9, -24
+  92:src/KSemaphore.cpp **** }
+ 438              		.loc 1 92 12
+ 439 024c 13050000 		li	a0,0
+ 440              	.L22:
+ 441              		.loc 1 93 1
+ 442 0250 83308101 		ld	ra,24(sp)
+ 443              		.cfi_restore 1
+ 444 0254 03340101 		ld	s0,16(sp)
+ 445              		.cfi_restore 8
+ 446              		.cfi_def_cfa 2, 32
+ 447 0258 83348100 		ld	s1,8(sp)
+ 448              		.cfi_restore 9
+ 449              	.LVL43:
+ 450 025c 13010102 		addi	sp,sp,32
+ 451              		.cfi_def_cfa_offset 0
+GAS LISTING /tmp/ccJMRkVL.s 			page 12
+
+
+ 452 0260 67800000 		jr	ra
+ 453              		.cfi_endproc
+ 454              	.LFE21:
+ 456              		.align	2
+ 457              		.globl	_ZN10KSemaphore6wait_nEj
+ 459              	_ZN10KSemaphore6wait_nEj:
+ 460              	.LFB22:
+  94:src/KSemaphore.cpp **** 
+  95:src/KSemaphore.cpp **** int KSemaphore::wait_n(unsigned n)
+  96:src/KSemaphore.cpp **** {
+ 461              		.loc 1 96 1 is_stmt 1
+ 462              		.cfi_startproc
+ 463              	.LVL44:
+  97:src/KSemaphore.cpp ****     if (closed) return -1;
+ 464              		.loc 1 97 5
+ 465              		.loc 1 97 9 is_stmt 0
+ 466 0264 83474500 		lbu	a5,4(a0)
+ 467              		.loc 1 97 5
+ 468 0268 639C0706 		bnez	a5,.L33
+  98:src/KSemaphore.cpp ****     if (n == 0) return -1;
+ 469              		.loc 1 98 5 is_stmt 1
+ 470 026c 638E0506 		beqz	a1,.L34
+  99:src/KSemaphore.cpp **** 
+ 100:src/KSemaphore.cpp ****     if (value >= (int)n)
+ 471              		.loc 1 100 5
+ 472              	.LBB29:
+ 473              		.loc 1 100 9 is_stmt 0
+ 474 0270 83270500 		lw	a5,0(a0)
+ 475              		.loc 1 100 18
+ 476 0274 1B870500 		sext.w	a4,a1
+ 477              		.loc 1 100 5
+ 478 0278 63CAE700 		blt	a5,a4,.L32
+ 101:src/KSemaphore.cpp ****     {
+ 102:src/KSemaphore.cpp ****         value -= (int)n;
+ 479              		.loc 1 102 9 is_stmt 1
+ 480              		.loc 1 102 15 is_stmt 0
+ 481 027c BB87E740 		subw	a5,a5,a4
+ 482 0280 2320F500 		sw	a5,0(a0)
+ 483              	.LBE29:
+ 103:src/KSemaphore.cpp ****     }
+ 104:src/KSemaphore.cpp ****     else {
+ 105:src/KSemaphore.cpp ****         TCB* running = TCB::getRunning();
+ 106:src/KSemaphore.cpp ****         if (!running) return -1;
+ 107:src/KSemaphore.cpp ****         running->setWaitError(false);
+ 108:src/KSemaphore.cpp ****         if (block(n) < 0) return -1;
+ 109:src/KSemaphore.cpp ****         if (running->getWaitError()) return -1;
+ 110:src/KSemaphore.cpp ****     }
+ 111:src/KSemaphore.cpp **** 
+ 112:src/KSemaphore.cpp ****     return 0;
+ 484              		.loc 1 112 12
+ 485 0284 13050000 		li	a0,0
+ 486              	.LVL45:
+ 487              	.LBB38:
+ 488 0288 67800000 		ret
+ 489              	.LVL46:
+ 490              	.L32:
+ 491              	.LBE38:
+GAS LISTING /tmp/ccJMRkVL.s 			page 13
+
+
+  96:src/KSemaphore.cpp ****     if (closed) return -1;
+ 492              		.loc 1 96 1
+ 493 028c 130101FE 		addi	sp,sp,-32
+ 494              		.cfi_def_cfa_offset 32
+ 495 0290 233C1100 		sd	ra,24(sp)
+ 496 0294 23388100 		sd	s0,16(sp)
+ 497 0298 23349100 		sd	s1,8(sp)
+ 498              		.cfi_offset 1, -8
+ 499              		.cfi_offset 8, -16
+ 500              		.cfi_offset 9, -24
+ 501 029c 13040102 		addi	s0,sp,32
+ 502              		.cfi_def_cfa 8, 0
+ 503              	.LBB39:
+ 504              	.LBB30:
+ 105:src/KSemaphore.cpp ****         if (!running) return -1;
+ 505              		.loc 1 105 9 is_stmt 1
+ 506              	.LBB31:
+ 507              	.LBB32:
+  39:src/../h/../h/TCB.hpp ****     }
+ 508              		.loc 2 39 9
+  39:src/../h/../h/TCB.hpp ****     }
+ 509              		.loc 2 39 16 is_stmt 0
+ 510 02a0 97070000 		la	a5,_ZN3TCB7runningE
+ 510      83B70700 
+ 511 02a8 83B40700 		ld	s1,0(a5)
+ 512              	.LVL47:
+ 513              	.LBE32:
+ 514              	.LBE31:
+ 106:src/KSemaphore.cpp ****         running->setWaitError(false);
+ 515              		.loc 1 106 9 is_stmt 1
+ 516 02ac 63820404 		beqz	s1,.L35
+ 107:src/KSemaphore.cpp ****         if (block(n) < 0) return -1;
+ 517              		.loc 1 107 9
+ 518              	.LVL48:
+ 519              	.LBB33:
+ 520              	.LBB34:
+ 521              		.loc 2 69 9
+ 522              		.loc 2 69 19 is_stmt 0
+ 523 02b0 A3890406 		sb	zero,115(s1)
+ 524              	.LVL49:
+ 525              	.LBE34:
+ 526              	.LBE33:
+ 108:src/KSemaphore.cpp ****         if (running->getWaitError()) return -1;
+ 527              		.loc 1 108 9 is_stmt 1
+ 108:src/KSemaphore.cpp ****         if (running->getWaitError()) return -1;
+ 528              		.loc 1 108 18 is_stmt 0
+ 529 02b4 97000000 		call	_ZN10KSemaphore5blockEj
+ 529      E7800000 
+ 530              	.LVL50:
+ 108:src/KSemaphore.cpp ****         if (running->getWaitError()) return -1;
+ 531              		.loc 1 108 9
+ 532 02bc 634E0502 		bltz	a0,.L36
+ 109:src/KSemaphore.cpp ****     }
+ 533              		.loc 1 109 9 is_stmt 1
+ 534              	.LVL51:
+ 535              	.LBB35:
+ 536              	.LBB36:
+GAS LISTING /tmp/ccJMRkVL.s 			page 14
+
+
+  70:src/../h/../h/TCB.hpp ****     }
+  71:src/../h/../h/TCB.hpp **** 
+  72:src/../h/../h/TCB.hpp ****     bool getWaitError() const
+  73:src/../h/../h/TCB.hpp ****     {
+  74:src/../h/../h/TCB.hpp ****         return waitError;
+ 537              		.loc 2 74 9
+ 538              		.loc 2 74 16 is_stmt 0
+ 539 02c0 83C73407 		lbu	a5,115(s1)
+ 540              	.LVL52:
+ 541              	.LBE36:
+ 542              	.LBE35:
+ 109:src/KSemaphore.cpp ****     }
+ 543              		.loc 1 109 9
+ 544 02c4 639E0702 		bnez	a5,.L37
+ 545              	.LBE30:
+ 546              	.LBE39:
+ 547              		.loc 1 112 12
+ 548 02c8 13050000 		li	a0,0
+ 549              	.L31:
+ 113:src/KSemaphore.cpp **** 
+ 114:src/KSemaphore.cpp **** }
+ 550              		.loc 1 114 1
+ 551 02cc 83308101 		ld	ra,24(sp)
+ 552              		.cfi_restore 1
+ 553 02d0 03340101 		ld	s0,16(sp)
+ 554              		.cfi_restore 8
+ 555              		.cfi_def_cfa 2, 32
+ 556 02d4 83348100 		ld	s1,8(sp)
+ 557              		.cfi_restore 9
+ 558              	.LVL53:
+ 559 02d8 13010102 		addi	sp,sp,32
+ 560              		.cfi_def_cfa_offset 0
+ 561 02dc 67800000 		jr	ra
+ 562              	.LVL54:
+ 563              	.L33:
+  97:src/KSemaphore.cpp ****     if (n == 0) return -1;
+ 564              		.loc 1 97 25
+ 565 02e0 1305F0FF 		li	a0,-1
+ 566              	.LVL55:
+ 567 02e4 67800000 		ret
+ 568              	.LVL56:
+ 569              	.L34:
+  98:src/KSemaphore.cpp **** 
+ 570              		.loc 1 98 25
+ 571 02e8 1305F0FF 		li	a0,-1
+ 572              	.LVL57:
+ 573              		.loc 1 114 1
+ 574 02ec 67800000 		ret
+ 575              	.LVL58:
+ 576              	.L35:
+ 577              		.cfi_def_cfa_register 8
+ 578              		.cfi_offset 1, -8
+ 579              		.cfi_offset 8, -16
+ 580              		.cfi_offset 9, -24
+ 581              	.LBB40:
+ 582              	.LBB37:
+ 106:src/KSemaphore.cpp ****         running->setWaitError(false);
+GAS LISTING /tmp/ccJMRkVL.s 			page 15
+
+
+ 583              		.loc 1 106 31
+ 584 02f0 1305F0FF 		li	a0,-1
+ 585              	.LVL59:
+ 586 02f4 6FF09FFD 		j	.L31
+ 587              	.LVL60:
+ 588              	.L36:
+ 108:src/KSemaphore.cpp ****         if (running->getWaitError()) return -1;
+ 589              		.loc 1 108 35
+ 590 02f8 1305F0FF 		li	a0,-1
+ 591 02fc 6FF01FFD 		j	.L31
+ 592              	.L37:
+ 109:src/KSemaphore.cpp ****     }
+ 593              		.loc 1 109 46
+ 594 0300 1305F0FF 		li	a0,-1
+ 595 0304 6FF09FFC 		j	.L31
+ 596              	.LBE37:
+ 597              	.LBE40:
+ 598              		.cfi_endproc
+ 599              	.LFE22:
+ 601              		.align	2
+ 602              		.globl	_ZN10KSemaphore4waitEv
+ 604              	_ZN10KSemaphore4waitEv:
+ 605              	.LFB20:
+  71:src/KSemaphore.cpp ****     return wait_n(1);
+ 606              		.loc 1 71 1 is_stmt 1
+ 607              		.cfi_startproc
+ 608              	.LVL61:
+ 609 0308 130101FF 		addi	sp,sp,-16
+ 610              		.cfi_def_cfa_offset 16
+ 611 030c 23341100 		sd	ra,8(sp)
+ 612 0310 23308100 		sd	s0,0(sp)
+ 613              		.cfi_offset 1, -8
+ 614              		.cfi_offset 8, -16
+ 615 0314 13040101 		addi	s0,sp,16
+ 616              		.cfi_def_cfa 8, 0
+  72:src/KSemaphore.cpp **** }
+ 617              		.loc 1 72 5
+  72:src/KSemaphore.cpp **** }
+ 618              		.loc 1 72 18 is_stmt 0
+ 619 0318 93051000 		li	a1,1
+ 620 031c 97000000 		call	_ZN10KSemaphore6wait_nEj
+ 620      E7800000 
+ 621              	.LVL62:
+  73:src/KSemaphore.cpp **** 
+ 622              		.loc 1 73 1
+ 623 0324 83308100 		ld	ra,8(sp)
+ 624              		.cfi_restore 1
+ 625 0328 03340100 		ld	s0,0(sp)
+ 626              		.cfi_restore 8
+ 627              		.cfi_def_cfa 2, 16
+ 628 032c 13010101 		addi	sp,sp,16
+ 629              		.cfi_def_cfa_offset 0
+ 630 0330 67800000 		jr	ra
+ 631              		.cfi_endproc
+ 632              	.LFE20:
+ 634              		.align	2
+ 635              		.globl	_ZN10KSemaphore8signal_nEj
+GAS LISTING /tmp/ccJMRkVL.s 			page 16
+
+
+ 637              	_ZN10KSemaphore8signal_nEj:
+ 638              	.LFB23:
+ 115:src/KSemaphore.cpp **** 
+ 116:src/KSemaphore.cpp **** int KSemaphore::signal_n(unsigned n)
+ 117:src/KSemaphore.cpp **** {
+ 639              		.loc 1 117 1 is_stmt 1
+ 640              		.cfi_startproc
+ 641              	.LVL63:
+ 118:src/KSemaphore.cpp ****     if (closed) return -1;
+ 642              		.loc 1 118 5
+ 643              		.loc 1 118 9 is_stmt 0
+ 644 0334 83474500 		lbu	a5,4(a0)
+ 645              		.loc 1 118 5
+ 646 0338 63900706 		bnez	a5,.L46
+ 117:src/KSemaphore.cpp ****     if (closed) return -1;
+ 647              		.loc 1 117 1
+ 648 033c 130101FE 		addi	sp,sp,-32
+ 649              		.cfi_def_cfa_offset 32
+ 650 0340 233C1100 		sd	ra,24(sp)
+ 651 0344 23388100 		sd	s0,16(sp)
+ 652 0348 23349100 		sd	s1,8(sp)
+ 653              		.cfi_offset 1, -8
+ 654              		.cfi_offset 8, -16
+ 655              		.cfi_offset 9, -24
+ 656 034c 13040102 		addi	s0,sp,32
+ 657              		.cfi_def_cfa 8, 0
+ 658 0350 93040500 		mv	s1,a0
+ 119:src/KSemaphore.cpp ****     if (n == 0) return -1;
+ 659              		.loc 1 119 5 is_stmt 1
+ 660 0354 63860504 		beqz	a1,.L47
+ 120:src/KSemaphore.cpp **** 
+ 121:src/KSemaphore.cpp ****     value += (int)n;
+ 661              		.loc 1 121 5
+ 662              		.loc 1 121 11 is_stmt 0
+ 663 0358 83270500 		lw	a5,0(a0)
+ 664 035c BB85B700 		addw	a1,a5,a1
+ 665              	.LVL64:
+ 666 0360 2320B500 		sw	a1,0(a0)
+ 667              	.LVL65:
+ 668              	.L45:
+ 122:src/KSemaphore.cpp **** 
+ 123:src/KSemaphore.cpp ****     while (head && value >= (int)head->requested)
+ 669              		.loc 1 123 5 is_stmt 1
+ 670              		.loc 1 123 17
+ 671              		.loc 1 123 12 is_stmt 0
+ 672 0364 03B78400 		ld	a4,8(s1)
+ 673              		.loc 1 123 17
+ 674 0368 63000704 		beqz	a4,.L48
+ 675              		.loc 1 123 20 discriminator 1
+ 676 036c 83A70400 		lw	a5,0(s1)
+ 677              		.loc 1 123 29 discriminator 1
+ 678 0370 03278700 		lw	a4,8(a4)
+ 679              		.loc 1 123 17 discriminator 1
+ 680 0374 63C6E704 		blt	a5,a4,.L49
+ 124:src/KSemaphore.cpp ****     {
+ 125:src/KSemaphore.cpp ****         value -= (int)head->requested;
+ 681              		.loc 1 125 9 is_stmt 1
+GAS LISTING /tmp/ccJMRkVL.s 			page 17
+
+
+ 682              		.loc 1 125 15 is_stmt 0
+ 683 0378 BB87E740 		subw	a5,a5,a4
+ 684 037c 23A0F400 		sw	a5,0(s1)
+ 126:src/KSemaphore.cpp **** 
+ 127:src/KSemaphore.cpp ****         if (unblock() == nullptr) return -1;
+ 685              		.loc 1 127 9 is_stmt 1
+ 686              		.loc 1 127 20 is_stmt 0
+ 687 0380 13850400 		mv	a0,s1
+ 688 0384 97000000 		call	_ZN10KSemaphore7unblockEv
+ 688      E7800000 
+ 689              	.LVL66:
+ 690              		.loc 1 127 9
+ 691 038c E31C05FC 		bnez	a0,.L45
+ 692              		.loc 1 127 43
+ 693 0390 1305F0FF 		li	a0,-1
+ 694 0394 6F008001 		j	.L44
+ 695              	.LVL67:
+ 696              	.L46:
+ 697              		.cfi_def_cfa_register 2
+ 698              		.cfi_restore 1
+ 699              		.cfi_restore 8
+ 700              		.cfi_restore 9
+ 118:src/KSemaphore.cpp ****     if (n == 0) return -1;
+ 701              		.loc 1 118 25
+ 702 0398 1305F0FF 		li	a0,-1
+ 703              	.LVL68:
+ 128:src/KSemaphore.cpp ****     }
+ 129:src/KSemaphore.cpp **** 
+ 130:src/KSemaphore.cpp ****     return 0;
+ 131:src/KSemaphore.cpp **** }
+ 704              		.loc 1 131 1
+ 705 039c 67800000 		ret
+ 706              	.LVL69:
+ 707              	.L47:
+ 708              		.cfi_def_cfa_register 8
+ 709              		.cfi_offset 1, -8
+ 710              		.cfi_offset 8, -16
+ 711              		.cfi_offset 9, -24
+ 119:src/KSemaphore.cpp **** 
+ 712              		.loc 1 119 25
+ 713 03a0 1305F0FF 		li	a0,-1
+ 714 03a4 6F008000 		j	.L44
+ 715              	.LVL70:
+ 716              	.L48:
+ 130:src/KSemaphore.cpp **** }
+ 717              		.loc 1 130 12
+ 718 03a8 13050000 		li	a0,0
+ 719              	.L44:
+ 720              		.loc 1 131 1
+ 721 03ac 83308101 		ld	ra,24(sp)
+ 722              		.cfi_remember_state
+ 723              		.cfi_restore 1
+ 724 03b0 03340101 		ld	s0,16(sp)
+ 725              		.cfi_restore 8
+ 726              		.cfi_def_cfa 2, 32
+ 727 03b4 83348100 		ld	s1,8(sp)
+ 728              		.cfi_restore 9
+GAS LISTING /tmp/ccJMRkVL.s 			page 18
+
+
+ 729              	.LVL71:
+ 730 03b8 13010102 		addi	sp,sp,32
+ 731              		.cfi_def_cfa_offset 0
+ 732 03bc 67800000 		jr	ra
+ 733              	.LVL72:
+ 734              	.L49:
+ 735              		.cfi_restore_state
+ 130:src/KSemaphore.cpp **** }
+ 736              		.loc 1 130 12
+ 737 03c0 13050000 		li	a0,0
+ 738 03c4 6FF09FFE 		j	.L44
+ 739              		.cfi_endproc
+ 740              	.LFE23:
+ 742              		.align	2
+ 743              		.globl	_ZN10KSemaphore6signalEv
+ 745              	_ZN10KSemaphore6signalEv:
+ 746              	.LFB19:
+  66:src/KSemaphore.cpp ****     return signal_n(1);
+ 747              		.loc 1 66 1 is_stmt 1
+ 748              		.cfi_startproc
+ 749              	.LVL73:
+ 750 03c8 130101FF 		addi	sp,sp,-16
+ 751              		.cfi_def_cfa_offset 16
+ 752 03cc 23341100 		sd	ra,8(sp)
+ 753 03d0 23308100 		sd	s0,0(sp)
+ 754              		.cfi_offset 1, -8
+ 755              		.cfi_offset 8, -16
+ 756 03d4 13040101 		addi	s0,sp,16
+ 757              		.cfi_def_cfa 8, 0
+  67:src/KSemaphore.cpp **** }
+ 758              		.loc 1 67 5
+  67:src/KSemaphore.cpp **** }
+ 759              		.loc 1 67 20 is_stmt 0
+ 760 03d8 93051000 		li	a1,1
+ 761 03dc 97000000 		call	_ZN10KSemaphore8signal_nEj
+ 761      E7800000 
+ 762              	.LVL74:
+  68:src/KSemaphore.cpp **** 
+ 763              		.loc 1 68 1
+ 764 03e4 83308100 		ld	ra,8(sp)
+ 765              		.cfi_restore 1
+ 766 03e8 03340100 		ld	s0,0(sp)
+ 767              		.cfi_restore 8
+ 768              		.cfi_def_cfa 2, 16
+ 769 03ec 13010101 		addi	sp,sp,16
+ 770              		.cfi_def_cfa_offset 0
+ 771 03f0 67800000 		jr	ra
+ 772              		.cfi_endproc
+ 773              	.LFE19:
+ 775              	.Letext0:
+ 776              		.file 3 "src/../h/../h/../lib/hw.h"
+ 777              		.file 4 "src/../h/../h/../h/MemoryAllocator.hpp"
+ 778              		.file 5 "src/../h/../h/Scheduler.hpp"
+ 779              		.file 6 "src/../h/KSemaphore.hpp"
+GAS LISTING /tmp/ccJMRkVL.s 			page 19
+
+
+DEFINED SYMBOLS
+                            *ABS*:0000000000000000 KSemaphore.cpp
+     /tmp/ccJMRkVL.s:9      .text:0000000000000000 _ZN10KSemaphoreC2Ej
+     /tmp/ccJMRkVL.s:13     .text:0000000000000000 .L0 
+     /tmp/ccJMRkVL.s:15     .text:0000000000000000 .L0 
+     /tmp/ccJMRkVL.s:16     .text:0000000000000004 .L0 
+     /tmp/ccJMRkVL.s:18     .text:0000000000000008 .L0 
+     /tmp/ccJMRkVL.s:20     .text:000000000000000c .L0 
+     /tmp/ccJMRkVL.s:23     .text:000000000000000c .L0 
+     /tmp/ccJMRkVL.s:29     .text:000000000000001c .L0 
+     /tmp/ccJMRkVL.s:30     .text:0000000000000020 .L0 
+     /tmp/ccJMRkVL.s:31     .text:0000000000000020 .L0 
+     /tmp/ccJMRkVL.s:33     .text:0000000000000024 .L0 
+     /tmp/ccJMRkVL.s:35     .text:0000000000000028 .L0 
+     /tmp/ccJMRkVL.s:9      .text:0000000000000000 _ZN10KSemaphoreC1Ej
+     /tmp/ccJMRkVL.s:43     .text:0000000000000028 _ZN10KSemaphorenwEm
+     /tmp/ccJMRkVL.s:46     .text:0000000000000028 .L0 
+     /tmp/ccJMRkVL.s:48     .text:0000000000000028 .L0 
+     /tmp/ccJMRkVL.s:49     .text:000000000000002c .L0 
+     /tmp/ccJMRkVL.s:53     .text:0000000000000038 .L0 
+     /tmp/ccJMRkVL.s:54     .text:0000000000000038 .L0 
+     /tmp/ccJMRkVL.s:55     .text:0000000000000038 .L0 
+     /tmp/ccJMRkVL.s:57     .text:000000000000003c .L0 
+     /tmp/ccJMRkVL.s:59     .text:000000000000003c .L0 
+     /tmp/ccJMRkVL.s:60     .text:000000000000003c .L0 
+     /tmp/ccJMRkVL.s:62     .text:0000000000000040 .L0 
+     /tmp/ccJMRkVL.s:65     .text:0000000000000044 .L0 
+     /tmp/ccJMRkVL.s:66     .text:0000000000000044 .L0 
+     /tmp/ccJMRkVL.s:69     .text:000000000000004c .L0 
+     /tmp/ccJMRkVL.s:73     .text:0000000000000058 .L0 
+     /tmp/ccJMRkVL.s:74     .text:000000000000005c .L0 
+     /tmp/ccJMRkVL.s:76     .text:0000000000000060 .L0 
+     /tmp/ccJMRkVL.s:77     .text:0000000000000060 .L0 
+     /tmp/ccJMRkVL.s:79     .text:0000000000000064 .L0 
+     /tmp/ccJMRkVL.s:82     .text:0000000000000068 .L0 
+     /tmp/ccJMRkVL.s:84     .text:000000000000006c .L0 
+     /tmp/ccJMRkVL.s:90     .text:000000000000006c _ZN10KSemaphoredlEPv
+     /tmp/ccJMRkVL.s:93     .text:000000000000006c .L0 
+     /tmp/ccJMRkVL.s:95     .text:000000000000006c .L0 
+     /tmp/ccJMRkVL.s:96     .text:0000000000000070 .L0 
+     /tmp/ccJMRkVL.s:100    .text:000000000000007c .L0 
+     /tmp/ccJMRkVL.s:101    .text:000000000000007c .L0 
+     /tmp/ccJMRkVL.s:102    .text:000000000000007c .L0 
+     /tmp/ccJMRkVL.s:104    .text:0000000000000080 .L0 
+     /tmp/ccJMRkVL.s:107    .text:0000000000000084 .L0 
+     /tmp/ccJMRkVL.s:108    .text:0000000000000084 .L0 
+     /tmp/ccJMRkVL.s:111    .text:000000000000008c .L0 
+     /tmp/ccJMRkVL.s:115    .text:0000000000000098 .L0 
+     /tmp/ccJMRkVL.s:116    .text:000000000000009c .L0 
+     /tmp/ccJMRkVL.s:118    .text:00000000000000a0 .L0 
+     /tmp/ccJMRkVL.s:119    .text:00000000000000a0 .L0 
+     /tmp/ccJMRkVL.s:121    .text:00000000000000a4 .L0 
+     /tmp/ccJMRkVL.s:124    .text:00000000000000a8 .L0 
+     /tmp/ccJMRkVL.s:126    .text:00000000000000ac .L0 
+     /tmp/ccJMRkVL.s:132    .text:00000000000000ac _ZN10KSemaphore5blockEj
+     /tmp/ccJMRkVL.s:135    .text:00000000000000ac .L0 
+     /tmp/ccJMRkVL.s:137    .text:00000000000000ac .L0 
+GAS LISTING /tmp/ccJMRkVL.s 			page 20
+
+
+     /tmp/ccJMRkVL.s:138    .text:00000000000000b0 .L0 
+     /tmp/ccJMRkVL.s:144    .text:00000000000000c4 .L0 
+     /tmp/ccJMRkVL.s:145    .text:00000000000000c4 .L0 
+     /tmp/ccJMRkVL.s:146    .text:00000000000000c4 .L0 
+     /tmp/ccJMRkVL.s:147    .text:00000000000000c4 .L0 
+     /tmp/ccJMRkVL.s:148    .text:00000000000000c4 .L0 
+     /tmp/ccJMRkVL.s:150    .text:00000000000000c8 .L0 
+     /tmp/ccJMRkVL.s:155    .text:00000000000000c8 .L0 
+     /tmp/ccJMRkVL.s:156    .text:00000000000000c8 .L0 
+     /tmp/ccJMRkVL.s:157    .text:00000000000000c8 .L0 
+     /tmp/ccJMRkVL.s:163    .text:00000000000000d4 .L0 
+     /tmp/ccJMRkVL.s:168    .text:00000000000000e0 .L0 
+     /tmp/ccJMRkVL.s:169    .text:00000000000000e0 .L0 
+     /tmp/ccJMRkVL.s:170    .text:00000000000000e0 .L0 
+     /tmp/ccJMRkVL.s:173    .text:00000000000000e8 .L0 
+     /tmp/ccJMRkVL.s:177    .text:00000000000000f4 .L0 
+     /tmp/ccJMRkVL.s:179    .text:00000000000000f8 .L0 
+     /tmp/ccJMRkVL.s:180    .text:00000000000000f8 .L0 
+     /tmp/ccJMRkVL.s:182    .text:00000000000000fc .L0 
+     /tmp/ccJMRkVL.s:183    .text:00000000000000fc .L0 
+     /tmp/ccJMRkVL.s:185    .text:0000000000000100 .L0 
+     /tmp/ccJMRkVL.s:186    .text:0000000000000100 .L0 
+     /tmp/ccJMRkVL.s:188    .text:0000000000000104 .L0 
+     /tmp/ccJMRkVL.s:189    .text:0000000000000104 .L0 
+     /tmp/ccJMRkVL.s:191    .text:0000000000000108 .L0 
+     /tmp/ccJMRkVL.s:193    .text:000000000000010c .L0 
+     /tmp/ccJMRkVL.s:195    .text:0000000000000110 .L0 
+     /tmp/ccJMRkVL.s:197    .text:0000000000000114 .L0 
+     /tmp/ccJMRkVL.s:198    .text:0000000000000114 .L0 
+     /tmp/ccJMRkVL.s:204    .text:0000000000000118 .L0 
+     /tmp/ccJMRkVL.s:205    .text:0000000000000118 .L0 
+     /tmp/ccJMRkVL.s:206    .text:0000000000000118 .L0 
+     /tmp/ccJMRkVL.s:212    .text:0000000000000120 .L0 
+     /tmp/ccJMRkVL.s:213    .text:0000000000000120 .L0 
+     /tmp/ccJMRkVL.s:216    .text:0000000000000128 .L0 
+     /tmp/ccJMRkVL.s:217    .text:0000000000000128 .L0 
+     /tmp/ccJMRkVL.s:221    .text:000000000000012c .L0 
+     /tmp/ccJMRkVL.s:222    .text:0000000000000130 .L0 
+     /tmp/ccJMRkVL.s:223    .text:0000000000000130 .L0 
+     /tmp/ccJMRkVL.s:225    .text:0000000000000134 .L0 
+     /tmp/ccJMRkVL.s:226    .text:0000000000000134 .L0 
+     /tmp/ccJMRkVL.s:228    .text:0000000000000138 .L0 
+     /tmp/ccJMRkVL.s:230    .text:000000000000013c .L0 
+     /tmp/ccJMRkVL.s:232    .text:0000000000000140 .L0 
+     /tmp/ccJMRkVL.s:235    .text:0000000000000144 .L0 
+     /tmp/ccJMRkVL.s:239    .text:0000000000000148 .L0 
+     /tmp/ccJMRkVL.s:241    .text:0000000000000148 .L0 
+     /tmp/ccJMRkVL.s:242    .text:0000000000000148 .L0 
+     /tmp/ccJMRkVL.s:244    .text:000000000000014c .L0 
+     /tmp/ccJMRkVL.s:249    .text:0000000000000154 .L0 
+     /tmp/ccJMRkVL.s:255    .text:000000000000015c .L0 
+     /tmp/ccJMRkVL.s:258    .text:0000000000000164 .L0 
+     /tmp/ccJMRkVL.s:264    .text:0000000000000164 _ZN10KSemaphore7unblockEv
+     /tmp/ccJMRkVL.s:267    .text:0000000000000164 .L0 
+     /tmp/ccJMRkVL.s:269    .text:0000000000000164 .L0 
+     /tmp/ccJMRkVL.s:270    .text:0000000000000168 .L0 
+     /tmp/ccJMRkVL.s:275    .text:0000000000000178 .L0 
+GAS LISTING /tmp/ccJMRkVL.s 			page 21
+
+
+     /tmp/ccJMRkVL.s:276    .text:0000000000000178 .L0 
+     /tmp/ccJMRkVL.s:277    .text:0000000000000178 .L0 
+     /tmp/ccJMRkVL.s:278    .text:0000000000000178 .L0 
+     /tmp/ccJMRkVL.s:280    .text:000000000000017c .L0 
+     /tmp/ccJMRkVL.s:282    .text:000000000000017c .L0 
+     /tmp/ccJMRkVL.s:283    .text:000000000000017c .L0 
+     /tmp/ccJMRkVL.s:285    .text:0000000000000180 .L0 
+     /tmp/ccJMRkVL.s:288    .text:0000000000000184 .L0 
+     /tmp/ccJMRkVL.s:289    .text:0000000000000184 .L0 
+     /tmp/ccJMRkVL.s:290    .text:0000000000000184 .L0 
+     /tmp/ccJMRkVL.s:292    .text:0000000000000188 .L0 
+     /tmp/ccJMRkVL.s:295    .text:000000000000018c .L0 
+     /tmp/ccJMRkVL.s:296    .text:000000000000018c .L0 
+     /tmp/ccJMRkVL.s:298    .text:0000000000000190 .L0 
+     /tmp/ccJMRkVL.s:300    .text:0000000000000194 .L0 
+     /tmp/ccJMRkVL.s:301    .text:0000000000000194 .L0 
+     /tmp/ccJMRkVL.s:306    .text:0000000000000198 .L0 
+     /tmp/ccJMRkVL.s:307    .text:0000000000000198 .L0 
+     /tmp/ccJMRkVL.s:308    .text:0000000000000198 .L0 
+     /tmp/ccJMRkVL.s:313    .text:000000000000019c .L0 
+     /tmp/ccJMRkVL.s:314    .text:000000000000019c .L0 
+     /tmp/ccJMRkVL.s:317    .text:00000000000001a4 .L0 
+     /tmp/ccJMRkVL.s:321    .text:00000000000001b0 .L0 
+     /tmp/ccJMRkVL.s:322    .text:00000000000001b0 .L0 
+     /tmp/ccJMRkVL.s:325    .text:00000000000001b8 .L0 
+     /tmp/ccJMRkVL.s:330    .text:00000000000001c4 .L0 
+     /tmp/ccJMRkVL.s:331    .text:00000000000001c4 .L0 
+     /tmp/ccJMRkVL.s:333    .text:00000000000001cc .L0 
+     /tmp/ccJMRkVL.s:334    .text:00000000000001cc .L0 
+     /tmp/ccJMRkVL.s:336    .text:00000000000001d0 .L0 
+     /tmp/ccJMRkVL.s:337    .text:00000000000001d0 .L0 
+     /tmp/ccJMRkVL.s:339    .text:00000000000001d4 .L0 
+     /tmp/ccJMRkVL.s:341    .text:00000000000001d8 .L0 
+     /tmp/ccJMRkVL.s:343    .text:00000000000001dc .L0 
+     /tmp/ccJMRkVL.s:347    .text:00000000000001e0 .L0 
+     /tmp/ccJMRkVL.s:349    .text:00000000000001e0 .L0 
+     /tmp/ccJMRkVL.s:350    .text:00000000000001e0 .L0 
+     /tmp/ccJMRkVL.s:355    .text:00000000000001e8 .L0 
+     /tmp/ccJMRkVL.s:357    .text:00000000000001f0 .L0 
+     /tmp/ccJMRkVL.s:363    .text:00000000000001f0 _ZN10KSemaphore5closeEv
+     /tmp/ccJMRkVL.s:366    .text:00000000000001f0 .L0 
+     /tmp/ccJMRkVL.s:368    .text:00000000000001f0 .L0 
+     /tmp/ccJMRkVL.s:369    .text:00000000000001f0 .L0 
+     /tmp/ccJMRkVL.s:370    .text:00000000000001f0 .L0 
+     /tmp/ccJMRkVL.s:372    .text:00000000000001f4 .L0 
+     /tmp/ccJMRkVL.s:374    .text:00000000000001f8 .L0 
+     /tmp/ccJMRkVL.s:375    .text:00000000000001fc .L0 
+     /tmp/ccJMRkVL.s:379    .text:0000000000000208 .L0 
+     /tmp/ccJMRkVL.s:380    .text:0000000000000208 .L0 
+     /tmp/ccJMRkVL.s:381    .text:0000000000000208 .L0 
+     /tmp/ccJMRkVL.s:383    .text:000000000000020c .L0 
+     /tmp/ccJMRkVL.s:386    .text:0000000000000210 .L0 
+     /tmp/ccJMRkVL.s:387    .text:0000000000000210 .L0 
+     /tmp/ccJMRkVL.s:392    .text:0000000000000218 .L0 
+     /tmp/ccJMRkVL.s:393    .text:0000000000000218 .L0 
+     /tmp/ccJMRkVL.s:397    .text:0000000000000220 .L0 
+     /tmp/ccJMRkVL.s:398    .text:0000000000000220 .L0 
+GAS LISTING /tmp/ccJMRkVL.s 			page 22
+
+
+     /tmp/ccJMRkVL.s:403    .text:0000000000000224 .L0 
+     /tmp/ccJMRkVL.s:404    .text:0000000000000224 .L0 
+     /tmp/ccJMRkVL.s:405    .text:0000000000000224 .L0 
+     /tmp/ccJMRkVL.s:411    .text:000000000000022c .L0 
+     /tmp/ccJMRkVL.s:412    .text:000000000000022c .L0 
+     /tmp/ccJMRkVL.s:416    .text:0000000000000238 .L0 
+     /tmp/ccJMRkVL.s:418    .text:000000000000023c .L0 
+     /tmp/ccJMRkVL.s:422    .text:0000000000000244 .L0 
+     /tmp/ccJMRkVL.s:423    .text:0000000000000244 .L0 
+     /tmp/ccJMRkVL.s:424    .text:0000000000000244 .L0 
+     /tmp/ccJMRkVL.s:425    .text:0000000000000244 .L0 
+     /tmp/ccJMRkVL.s:428    .text:0000000000000244 .L0 
+     /tmp/ccJMRkVL.s:431    .text:0000000000000248 .L0 
+     /tmp/ccJMRkVL.s:434    .text:000000000000024c .L0 
+     /tmp/ccJMRkVL.s:435    .text:000000000000024c .L0 
+     /tmp/ccJMRkVL.s:436    .text:000000000000024c .L0 
+     /tmp/ccJMRkVL.s:437    .text:000000000000024c .L0 
+     /tmp/ccJMRkVL.s:439    .text:000000000000024c .L0 
+     /tmp/ccJMRkVL.s:442    .text:0000000000000250 .L0 
+     /tmp/ccJMRkVL.s:443    .text:0000000000000254 .L0 
+     /tmp/ccJMRkVL.s:445    .text:0000000000000258 .L0 
+     /tmp/ccJMRkVL.s:446    .text:0000000000000258 .L0 
+     /tmp/ccJMRkVL.s:448    .text:000000000000025c .L0 
+     /tmp/ccJMRkVL.s:451    .text:0000000000000260 .L0 
+     /tmp/ccJMRkVL.s:453    .text:0000000000000264 .L0 
+     /tmp/ccJMRkVL.s:459    .text:0000000000000264 _ZN10KSemaphore6wait_nEj
+     /tmp/ccJMRkVL.s:462    .text:0000000000000264 .L0 
+     /tmp/ccJMRkVL.s:464    .text:0000000000000264 .L0 
+     /tmp/ccJMRkVL.s:465    .text:0000000000000264 .L0 
+     /tmp/ccJMRkVL.s:466    .text:0000000000000264 .L0 
+     /tmp/ccJMRkVL.s:468    .text:0000000000000268 .L0 
+     /tmp/ccJMRkVL.s:470    .text:000000000000026c .L0 
+     /tmp/ccJMRkVL.s:473    .text:0000000000000270 .L0 
+     /tmp/ccJMRkVL.s:474    .text:0000000000000270 .L0 
+     /tmp/ccJMRkVL.s:476    .text:0000000000000274 .L0 
+     /tmp/ccJMRkVL.s:478    .text:0000000000000278 .L0 
+     /tmp/ccJMRkVL.s:480    .text:000000000000027c .L0 
+     /tmp/ccJMRkVL.s:481    .text:000000000000027c .L0 
+     /tmp/ccJMRkVL.s:485    .text:0000000000000284 .L0 
+     /tmp/ccJMRkVL.s:493    .text:000000000000028c .L0 
+     /tmp/ccJMRkVL.s:494    .text:0000000000000290 .L0 
+     /tmp/ccJMRkVL.s:498    .text:000000000000029c .L0 
+     /tmp/ccJMRkVL.s:499    .text:000000000000029c .L0 
+     /tmp/ccJMRkVL.s:500    .text:000000000000029c .L0 
+     /tmp/ccJMRkVL.s:502    .text:00000000000002a0 .L0 
+     /tmp/ccJMRkVL.s:508    .text:00000000000002a0 .L0 
+     /tmp/ccJMRkVL.s:509    .text:00000000000002a0 .L0 
+     /tmp/ccJMRkVL.s:510    .text:00000000000002a0 .L0 
+     /tmp/ccJMRkVL.s:516    .text:00000000000002ac .L0 
+     /tmp/ccJMRkVL.s:521    .text:00000000000002b0 .L0 
+     /tmp/ccJMRkVL.s:522    .text:00000000000002b0 .L0 
+     /tmp/ccJMRkVL.s:523    .text:00000000000002b0 .L0 
+     /tmp/ccJMRkVL.s:528    .text:00000000000002b4 .L0 
+     /tmp/ccJMRkVL.s:529    .text:00000000000002b4 .L0 
+     /tmp/ccJMRkVL.s:532    .text:00000000000002bc .L0 
+     /tmp/ccJMRkVL.s:537    .text:00000000000002c0 .L0 
+     /tmp/ccJMRkVL.s:538    .text:00000000000002c0 .L0 
+GAS LISTING /tmp/ccJMRkVL.s 			page 23
+
+
+     /tmp/ccJMRkVL.s:539    .text:00000000000002c0 .L0 
+     /tmp/ccJMRkVL.s:544    .text:00000000000002c4 .L0 
+     /tmp/ccJMRkVL.s:548    .text:00000000000002c8 .L0 
+     /tmp/ccJMRkVL.s:551    .text:00000000000002cc .L0 
+     /tmp/ccJMRkVL.s:552    .text:00000000000002d0 .L0 
+     /tmp/ccJMRkVL.s:554    .text:00000000000002d4 .L0 
+     /tmp/ccJMRkVL.s:555    .text:00000000000002d4 .L0 
+     /tmp/ccJMRkVL.s:557    .text:00000000000002d8 .L0 
+     /tmp/ccJMRkVL.s:560    .text:00000000000002dc .L0 
+     /tmp/ccJMRkVL.s:565    .text:00000000000002e0 .L0 
+     /tmp/ccJMRkVL.s:571    .text:00000000000002e8 .L0 
+     /tmp/ccJMRkVL.s:574    .text:00000000000002ec .L0 
+     /tmp/ccJMRkVL.s:577    .text:00000000000002f0 .L0 
+     /tmp/ccJMRkVL.s:578    .text:00000000000002f0 .L0 
+     /tmp/ccJMRkVL.s:579    .text:00000000000002f0 .L0 
+     /tmp/ccJMRkVL.s:580    .text:00000000000002f0 .L0 
+     /tmp/ccJMRkVL.s:584    .text:00000000000002f0 .L0 
+     /tmp/ccJMRkVL.s:590    .text:00000000000002f8 .L0 
+     /tmp/ccJMRkVL.s:594    .text:0000000000000300 .L0 
+     /tmp/ccJMRkVL.s:598    .text:0000000000000308 .L0 
+     /tmp/ccJMRkVL.s:604    .text:0000000000000308 _ZN10KSemaphore4waitEv
+     /tmp/ccJMRkVL.s:607    .text:0000000000000308 .L0 
+     /tmp/ccJMRkVL.s:609    .text:0000000000000308 .L0 
+     /tmp/ccJMRkVL.s:610    .text:000000000000030c .L0 
+     /tmp/ccJMRkVL.s:613    .text:0000000000000314 .L0 
+     /tmp/ccJMRkVL.s:614    .text:0000000000000314 .L0 
+     /tmp/ccJMRkVL.s:616    .text:0000000000000318 .L0 
+     /tmp/ccJMRkVL.s:618    .text:0000000000000318 .L0 
+     /tmp/ccJMRkVL.s:619    .text:0000000000000318 .L0 
+     /tmp/ccJMRkVL.s:623    .text:0000000000000324 .L0 
+     /tmp/ccJMRkVL.s:624    .text:0000000000000328 .L0 
+     /tmp/ccJMRkVL.s:626    .text:000000000000032c .L0 
+     /tmp/ccJMRkVL.s:627    .text:000000000000032c .L0 
+     /tmp/ccJMRkVL.s:629    .text:0000000000000330 .L0 
+     /tmp/ccJMRkVL.s:631    .text:0000000000000334 .L0 
+     /tmp/ccJMRkVL.s:637    .text:0000000000000334 _ZN10KSemaphore8signal_nEj
+     /tmp/ccJMRkVL.s:640    .text:0000000000000334 .L0 
+     /tmp/ccJMRkVL.s:642    .text:0000000000000334 .L0 
+     /tmp/ccJMRkVL.s:643    .text:0000000000000334 .L0 
+     /tmp/ccJMRkVL.s:644    .text:0000000000000334 .L0 
+     /tmp/ccJMRkVL.s:646    .text:0000000000000338 .L0 
+     /tmp/ccJMRkVL.s:648    .text:000000000000033c .L0 
+     /tmp/ccJMRkVL.s:649    .text:0000000000000340 .L0 
+     /tmp/ccJMRkVL.s:653    .text:000000000000034c .L0 
+     /tmp/ccJMRkVL.s:654    .text:000000000000034c .L0 
+     /tmp/ccJMRkVL.s:655    .text:000000000000034c .L0 
+     /tmp/ccJMRkVL.s:657    .text:0000000000000350 .L0 
+     /tmp/ccJMRkVL.s:660    .text:0000000000000354 .L0 
+     /tmp/ccJMRkVL.s:662    .text:0000000000000358 .L0 
+     /tmp/ccJMRkVL.s:663    .text:0000000000000358 .L0 
+     /tmp/ccJMRkVL.s:670    .text:0000000000000364 .L0 
+     /tmp/ccJMRkVL.s:671    .text:0000000000000364 .L0 
+     /tmp/ccJMRkVL.s:672    .text:0000000000000364 .L0 
+     /tmp/ccJMRkVL.s:674    .text:0000000000000368 .L0 
+     /tmp/ccJMRkVL.s:676    .text:000000000000036c .L0 
+     /tmp/ccJMRkVL.s:678    .text:0000000000000370 .L0 
+     /tmp/ccJMRkVL.s:680    .text:0000000000000374 .L0 
+GAS LISTING /tmp/ccJMRkVL.s 			page 24
+
+
+     /tmp/ccJMRkVL.s:682    .text:0000000000000378 .L0 
+     /tmp/ccJMRkVL.s:683    .text:0000000000000378 .L0 
+     /tmp/ccJMRkVL.s:686    .text:0000000000000380 .L0 
+     /tmp/ccJMRkVL.s:687    .text:0000000000000380 .L0 
+     /tmp/ccJMRkVL.s:691    .text:000000000000038c .L0 
+     /tmp/ccJMRkVL.s:693    .text:0000000000000390 .L0 
+     /tmp/ccJMRkVL.s:697    .text:0000000000000398 .L0 
+     /tmp/ccJMRkVL.s:698    .text:0000000000000398 .L0 
+     /tmp/ccJMRkVL.s:699    .text:0000000000000398 .L0 
+     /tmp/ccJMRkVL.s:700    .text:0000000000000398 .L0 
+     /tmp/ccJMRkVL.s:702    .text:0000000000000398 .L0 
+     /tmp/ccJMRkVL.s:705    .text:000000000000039c .L0 
+     /tmp/ccJMRkVL.s:708    .text:00000000000003a0 .L0 
+     /tmp/ccJMRkVL.s:709    .text:00000000000003a0 .L0 
+     /tmp/ccJMRkVL.s:710    .text:00000000000003a0 .L0 
+     /tmp/ccJMRkVL.s:711    .text:00000000000003a0 .L0 
+     /tmp/ccJMRkVL.s:713    .text:00000000000003a0 .L0 
+     /tmp/ccJMRkVL.s:718    .text:00000000000003a8 .L0 
+     /tmp/ccJMRkVL.s:721    .text:00000000000003ac .L0 
+     /tmp/ccJMRkVL.s:722    .text:00000000000003b0 .L0 
+     /tmp/ccJMRkVL.s:723    .text:00000000000003b0 .L0 
+     /tmp/ccJMRkVL.s:725    .text:00000000000003b4 .L0 
+     /tmp/ccJMRkVL.s:726    .text:00000000000003b4 .L0 
+     /tmp/ccJMRkVL.s:728    .text:00000000000003b8 .L0 
+     /tmp/ccJMRkVL.s:731    .text:00000000000003bc .L0 
+     /tmp/ccJMRkVL.s:735    .text:00000000000003c0 .L0 
+     /tmp/ccJMRkVL.s:737    .text:00000000000003c0 .L0 
+     /tmp/ccJMRkVL.s:739    .text:00000000000003c8 .L0 
+     /tmp/ccJMRkVL.s:745    .text:00000000000003c8 _ZN10KSemaphore6signalEv
+     /tmp/ccJMRkVL.s:748    .text:00000000000003c8 .L0 
+     /tmp/ccJMRkVL.s:750    .text:00000000000003c8 .L0 
+     /tmp/ccJMRkVL.s:751    .text:00000000000003cc .L0 
+     /tmp/ccJMRkVL.s:754    .text:00000000000003d4 .L0 
+     /tmp/ccJMRkVL.s:755    .text:00000000000003d4 .L0 
+     /tmp/ccJMRkVL.s:757    .text:00000000000003d8 .L0 
+     /tmp/ccJMRkVL.s:759    .text:00000000000003d8 .L0 
+     /tmp/ccJMRkVL.s:760    .text:00000000000003d8 .L0 
+     /tmp/ccJMRkVL.s:764    .text:00000000000003e4 .L0 
+     /tmp/ccJMRkVL.s:765    .text:00000000000003e8 .L0 
+     /tmp/ccJMRkVL.s:767    .text:00000000000003ec .L0 
+     /tmp/ccJMRkVL.s:768    .text:00000000000003ec .L0 
+     /tmp/ccJMRkVL.s:770    .text:00000000000003f0 .L0 
+     /tmp/ccJMRkVL.s:772    .text:00000000000003f4 .L0 
+     /tmp/ccJMRkVL.s:780    .text:00000000000003f4 .L0 
+     /tmp/ccJMRkVL.s:157    .text:00000000000000c8 .L0 
+     /tmp/ccJMRkVL.s:510    .text:00000000000002a0 .L0 
+     /tmp/ccJMRkVL.s:247    .text:0000000000000154 .L11
+     /tmp/ccJMRkVL.s:253    .text:000000000000015c .L12
+     /tmp/ccJMRkVL.s:238    .text:0000000000000148 .L14
+     /tmp/ccJMRkVL.s:199    .text:0000000000000118 .L10
+     /tmp/ccJMRkVL.s:219    .text:000000000000012c .L8
+     /tmp/ccJMRkVL.s:353    .text:00000000000001e8 .L18
+     /tmp/ccJMRkVL.s:346    .text:00000000000001e0 .L20
+     /tmp/ccJMRkVL.s:293    .text:000000000000018c .L17
+     /tmp/ccJMRkVL.s:329    .text:00000000000001c4 .L15
+     /tmp/ccJMRkVL.s:421    .text:0000000000000244 .L24
+     /tmp/ccJMRkVL.s:433    .text:000000000000024c .L25
+GAS LISTING /tmp/ccJMRkVL.s 			page 25
+
+
+     /tmp/ccJMRkVL.s:390    .text:0000000000000218 .L23
+     /tmp/ccJMRkVL.s:440    .text:0000000000000250 .L22
+     /tmp/ccJMRkVL.s:563    .text:00000000000002e0 .L33
+     /tmp/ccJMRkVL.s:569    .text:00000000000002e8 .L34
+     /tmp/ccJMRkVL.s:490    .text:000000000000028c .L32
+     /tmp/ccJMRkVL.s:576    .text:00000000000002f0 .L35
+     /tmp/ccJMRkVL.s:588    .text:00000000000002f8 .L36
+     /tmp/ccJMRkVL.s:592    .text:0000000000000300 .L37
+     /tmp/ccJMRkVL.s:549    .text:00000000000002cc .L31
+     /tmp/ccJMRkVL.s:696    .text:0000000000000398 .L46
+     /tmp/ccJMRkVL.s:707    .text:00000000000003a0 .L47
+     /tmp/ccJMRkVL.s:716    .text:00000000000003a8 .L48
+     /tmp/ccJMRkVL.s:734    .text:00000000000003c0 .L49
+     /tmp/ccJMRkVL.s:668    .text:0000000000000364 .L45
+     /tmp/ccJMRkVL.s:719    .text:00000000000003ac .L44
+     /tmp/ccJMRkVL.s:2371   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/ccJMRkVL.s:4090   .debug_str:0000000000000607 .LASF118
+     /tmp/ccJMRkVL.s:4004   .debug_str:00000000000003c8 .LASF119
+     /tmp/ccJMRkVL.s:3932   .debug_str:000000000000016a .LASF120
+     /tmp/ccJMRkVL.s:5      .text:0000000000000000 .Ltext0
+     /tmp/ccJMRkVL.s:775    .text:00000000000003f4 .Letext0
+     /tmp/ccJMRkVL.s:3878   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/ccJMRkVL.s:4018   .debug_str:000000000000041a .LASF0
+     /tmp/ccJMRkVL.s:4032   .debug_str:0000000000000486 .LASF1
+     /tmp/ccJMRkVL.s:4002   .debug_str:00000000000003ba .LASF2
+     /tmp/ccJMRkVL.s:3972   .debug_str:00000000000002ed .LASF4
+     /tmp/ccJMRkVL.s:4070   .debug_str:000000000000056c .LASF3
+     /tmp/ccJMRkVL.s:3906   .debug_str:00000000000000b0 .LASF5
+     /tmp/ccJMRkVL.s:4034   .debug_str:0000000000000499 .LASF6
+     /tmp/ccJMRkVL.s:4016   .debug_str:0000000000000407 .LASF7
+     /tmp/ccJMRkVL.s:4104   .debug_str:0000000000000743 .LASF8
+     /tmp/ccJMRkVL.s:3962   .debug_str:000000000000028f .LASF9
+     /tmp/ccJMRkVL.s:4046   .debug_str:00000000000004e3 .LASF10
+     /tmp/ccJMRkVL.s:4094   .debug_str:00000000000006d7 .LASF11
+     /tmp/ccJMRkVL.s:3912   .debug_str:00000000000000ca .LASF12
+     /tmp/ccJMRkVL.s:3886   .debug_str:0000000000000035 .LASF13
+     /tmp/ccJMRkVL.s:3922   .debug_str:0000000000000110 .LASF14
+     /tmp/ccJMRkVL.s:4066   .debug_str:0000000000000546 .LASF15
+     /tmp/ccJMRkVL.s:3934   .debug_str:000000000000018d .LASF16
+     /tmp/ccJMRkVL.s:3892   .debug_str:0000000000000059 .LASF121
+     /tmp/ccJMRkVL.s:3986   .debug_str:000000000000033a .LASF17
+     /tmp/ccJMRkVL.s:4028   .debug_str:0000000000000468 .LASF18
+     /tmp/ccJMRkVL.s:4056   .debug_str:0000000000000519 .LASF122
+     /tmp/ccJMRkVL.s:3914   .debug_str:00000000000000da .LASF20
+     /tmp/ccJMRkVL.s:3982   .debug_str:000000000000031c .LASF22
+     /tmp/ccJMRkVL.s:4134   .debug_str:000000000000084b .LASF51
+     /tmp/ccJMRkVL.s:4100   .debug_str:0000000000000711 .LASF53
+     /tmp/ccJMRkVL.s:4080   .debug_str:00000000000005bd .LASF47
+     /tmp/ccJMRkVL.s:4024   .debug_str:0000000000000446 .LASF49
+     /tmp/ccJMRkVL.s:3904   .debug_str:00000000000000a4 .LASF19
+     /tmp/ccJMRkVL.s:3970   .debug_str:00000000000002d6 .LASF27
+     /tmp/ccJMRkVL.s:4036   .debug_str:00000000000004ac .LASF21
+     /tmp/ccJMRkVL.s:3992   .debug_str:000000000000036f .LASF23
+     /tmp/ccJMRkVL.s:3890   .debug_str:000000000000004f .LASF24
+     /tmp/ccJMRkVL.s:4042   .debug_str:00000000000004c5 .LASF25
+     /tmp/ccJMRkVL.s:3976   .debug_str:0000000000000303 .LASF26
+     /tmp/ccJMRkVL.s:4098   .debug_str:00000000000006fb .LASF28
+GAS LISTING /tmp/ccJMRkVL.s 			page 26
+
+
+     /tmp/ccJMRkVL.s:4086   .debug_str:00000000000005f5 .LASF29
+     /tmp/ccJMRkVL.s:4132   .debug_str:0000000000000833 .LASF30
+     /tmp/ccJMRkVL.s:4116   .debug_str:00000000000007bc .LASF31
+     /tmp/ccJMRkVL.s:3944   .debug_str:00000000000001df .LASF32
+     /tmp/ccJMRkVL.s:3994   .debug_str:0000000000000385 .LASF33
+     /tmp/ccJMRkVL.s:3902   .debug_str:000000000000008b .LASF34
+     /tmp/ccJMRkVL.s:3974   .debug_str:00000000000002f4 .LASF35
+     /tmp/ccJMRkVL.s:4124   .debug_str:0000000000000804 .LASF36
+     /tmp/ccJMRkVL.s:4068   .debug_str:000000000000055c .LASF37
+     /tmp/ccJMRkVL.s:3966   .debug_str:00000000000002a2 .LASF38
+     /tmp/ccJMRkVL.s:4064   .debug_str:000000000000053b .LASF39
+     /tmp/ccJMRkVL.s:4022   .debug_str:0000000000000430 .LASF41
+     /tmp/ccJMRkVL.s:3998   .debug_str:00000000000003a5 .LASF40
+     /tmp/ccJMRkVL.s:3968   .debug_str:00000000000002bd .LASF42
+     /tmp/ccJMRkVL.s:4020   .debug_str:0000000000000427 .LASF43
+     /tmp/ccJMRkVL.s:3996   .debug_str:0000000000000392 .LASF44
+     /tmp/ccJMRkVL.s:4118   .debug_str:00000000000007c9 .LASF45
+     /tmp/ccJMRkVL.s:4084   .debug_str:00000000000005e9 .LASF46
+     /tmp/ccJMRkVL.s:4076   .debug_str:0000000000000599 .LASF48
+     /tmp/ccJMRkVL.s:4060   .debug_str:0000000000000523 .LASF50
+     /tmp/ccJMRkVL.s:4072   .debug_str:000000000000057e .LASF123
+     /tmp/ccJMRkVL.s:3990   .debug_str:0000000000000360 .LASF52
+     /tmp/ccJMRkVL.s:3988   .debug_str:0000000000000346 .LASF54
+     /tmp/ccJMRkVL.s:3984   .debug_str:0000000000000332 .LASF55
+     /tmp/ccJMRkVL.s:3956   .debug_str:000000000000024a .LASF56
+     /tmp/ccJMRkVL.s:3978   .debug_str:000000000000030e .LASF57
+     /tmp/ccJMRkVL.s:3880   .debug_str:0000000000000000 .LASF58
+     /tmp/ccJMRkVL.s:3888   .debug_str:0000000000000045 .LASF59
+     /tmp/ccJMRkVL.s:3980   .debug_str:0000000000000317 .LASF60
+     /tmp/ccJMRkVL.s:3924   .debug_str:000000000000011c .LASF61
+     /tmp/ccJMRkVL.s:4026   .debug_str:000000000000045e .LASF62
+     /tmp/ccJMRkVL.s:3954   .debug_str:0000000000000242 .LASF63
+     /tmp/ccJMRkVL.s:3910   .debug_str:00000000000000bf .LASF64
+     /tmp/ccJMRkVL.s:3916   .debug_str:00000000000000e5 .LASF124
+     /tmp/ccJMRkVL.s:4078   .debug_str:00000000000005a9 .LASF125
+     /tmp/ccJMRkVL.s:3896   .debug_str:0000000000000073 .LASF65
+     /tmp/ccJMRkVL.s:3920   .debug_str:0000000000000106 .LASF81
+     /tmp/ccJMRkVL.s:4130   .debug_str:000000000000082e .LASF66
+     /tmp/ccJMRkVL.s:4058   .debug_str:000000000000051e .LASF67
+     /tmp/ccJMRkVL.s:4010   .debug_str:00000000000003ea .LASF68
+     /tmp/ccJMRkVL.s:4092   .debug_str:00000000000006cb .LASF69
+     /tmp/ccJMRkVL.s:3882   .debug_str:0000000000000008 .LASF70
+     /tmp/ccJMRkVL.s:4074   .debug_str:000000000000058f .LASF71
+     /tmp/ccJMRkVL.s:4082   .debug_str:00000000000005c8 .LASF72
+     /tmp/ccJMRkVL.s:4050   .debug_str:0000000000000506 .LASF73
+     /tmp/ccJMRkVL.s:3960   .debug_str:000000000000026e .LASF74
+     /tmp/ccJMRkVL.s:3898   .debug_str:0000000000000078 .LASF75
+     /tmp/ccJMRkVL.s:3948   .debug_str:0000000000000210 .LASF76
+     /tmp/ccJMRkVL.s:4102   .debug_str:0000000000000727 .LASF77
+     /tmp/ccJMRkVL.s:4008   .debug_str:00000000000003e0 .LASF78
+     /tmp/ccJMRkVL.s:4114   .debug_str:00000000000007a0 .LASF79
+     /tmp/ccJMRkVL.s:4044   .debug_str:00000000000004d9 .LASF80
+     /tmp/ccJMRkVL.s:3952   .debug_str:000000000000023d .LASF82
+     /tmp/ccJMRkVL.s:4038   .debug_str:00000000000004b7 .LASF83
+     /tmp/ccJMRkVL.s:3942   .debug_str:00000000000001c2 .LASF84
+     /tmp/ccJMRkVL.s:3950   .debug_str:0000000000000229 .LASF126
+     /tmp/ccJMRkVL.s:3918   .debug_str:00000000000000ee .LASF85
+GAS LISTING /tmp/ccJMRkVL.s 			page 27
+
+
+     /tmp/ccJMRkVL.s:3894   .debug_str:0000000000000061 .LASF86
+     /tmp/ccJMRkVL.s:3938   .debug_str:00000000000001a9 .LASF87
+     /tmp/ccJMRkVL.s:4006   .debug_str:00000000000003db .LASF88
+     /tmp/ccJMRkVL.s:4096   .debug_str:00000000000006e6 .LASF89
+     /tmp/ccJMRkVL.s:4110   .debug_str:0000000000000785 .LASF90
+     /tmp/ccJMRkVL.s:4062   .debug_str:0000000000000530 .LASF91
+     /tmp/ccJMRkVL.s:3900   .debug_str:0000000000000081 .LASF92
+     /tmp/ccJMRkVL.s:4120   .debug_str:00000000000007d6 .LASF93
+     /tmp/ccJMRkVL.s:4054   .debug_str:0000000000000514 .LASF94
+     /tmp/ccJMRkVL.s:3958   .debug_str:0000000000000257 .LASF95
+     /tmp/ccJMRkVL.s:4040   .debug_str:00000000000004be .LASF96
+     /tmp/ccJMRkVL.s:4108   .debug_str:000000000000076c .LASF97
+     /tmp/ccJMRkVL.s:4112   .debug_str:000000000000079a .LASF98
+     /tmp/ccJMRkVL.s:3928   .debug_str:0000000000000137 .LASF99
+     /tmp/ccJMRkVL.s:4030   .debug_str:000000000000047f .LASF100
+     /tmp/ccJMRkVL.s:4106   .debug_str:0000000000000753 .LASF101
+     /tmp/ccJMRkVL.s:4128   .debug_str:0000000000000825 .LASF102
+     /tmp/ccJMRkVL.s:3930   .debug_str:000000000000014f .LASF103
+     /tmp/ccJMRkVL.s:3940   .debug_str:00000000000001ae .LASF104
+     /tmp/ccJMRkVL.s:3926   .debug_str:0000000000000122 .LASF105
+     /tmp/ccJMRkVL.s:3936   .debug_str:00000000000001a3 .LASF106
+     /tmp/ccJMRkVL.s:4000   .debug_str:00000000000003b3 .LASF107
+     /tmp/ccJMRkVL.s:4012   .debug_str:00000000000003fa .LASF108
+     /tmp/ccJMRkVL.s:3946   .debug_str:00000000000001f8 .LASF109
+     /tmp/ccJMRkVL.s:3908   .debug_str:00000000000000b7 .LASF110
+     /tmp/ccJMRkVL.s:4122   .debug_str:00000000000007ea .LASF111
+     /tmp/ccJMRkVL.s:638    .text:0000000000000334 .LFB23
+     /tmp/ccJMRkVL.s:740    .text:00000000000003c8 .LFE23
+     /tmp/ccJMRkVL.s:4052   .debug_str:000000000000050f .LASF112
+     /tmp/ccJMRkVL.s:3374   .debug_loc:0000000000000000 .LLST26
+     /tmp/ccJMRkVL.s:3411   .debug_loc:000000000000009b .LLST27
+     /tmp/ccJMRkVL.s:689    .text:000000000000038c .LVL66
+     /tmp/ccJMRkVL.s:460    .text:0000000000000264 .LFB22
+     /tmp/ccJMRkVL.s:599    .text:0000000000000308 .LFE22
+     /tmp/ccJMRkVL.s:3436   .debug_loc:00000000000000fd .LLST19
+     /tmp/ccJMRkVL.s:3494   .debug_loc:00000000000001da .LLST20
+     /tmp/ccJMRkVL.s:3870   .debug_ranges:0000000000000000 .Ldebug_ranges0
+     /tmp/ccJMRkVL.s:3519   .debug_loc:000000000000023c .LLST21
+     /tmp/ccJMRkVL.s:506    .text:00000000000002a0 .LBB31
+     /tmp/ccJMRkVL.s:514    .text:00000000000002ac .LBE31
+     /tmp/ccJMRkVL.s:519    .text:00000000000002b0 .LBB33
+     /tmp/ccJMRkVL.s:526    .text:00000000000002b4 .LBE33
+     /tmp/ccJMRkVL.s:3530   .debug_loc:0000000000000272 .LLST22
+     /tmp/ccJMRkVL.s:3538   .debug_loc:0000000000000296 .LLST23
+     /tmp/ccJMRkVL.s:535    .text:00000000000002c0 .LBB35
+     /tmp/ccJMRkVL.s:542    .text:00000000000002c4 .LBE35
+     /tmp/ccJMRkVL.s:3545   .debug_loc:00000000000002b9 .LLST24
+     /tmp/ccJMRkVL.s:530    .text:00000000000002bc .LVL50
+     /tmp/ccJMRkVL.s:364    .text:00000000000001f0 .LFB21
+     /tmp/ccJMRkVL.s:454    .text:0000000000000264 .LFE21
+     /tmp/ccJMRkVL.s:3552   .debug_loc:00000000000002dc .LLST15
+     /tmp/ccJMRkVL.s:395    .text:0000000000000220 .LBB26
+     /tmp/ccJMRkVL.s:426    .text:0000000000000244 .LBE26
+     /tmp/ccJMRkVL.s:3585   .debug_loc:0000000000000364 .LLST16
+     /tmp/ccJMRkVL.s:401    .text:0000000000000224 .LBB27
+     /tmp/ccJMRkVL.s:409    .text:000000000000022c .LBE27
+     /tmp/ccJMRkVL.s:3592   .debug_loc:0000000000000387 .LLST17
+GAS LISTING /tmp/ccJMRkVL.s 			page 28
+
+
+     /tmp/ccJMRkVL.s:3600   .debug_loc:00000000000003ab .LLST18
+     /tmp/ccJMRkVL.s:414    .text:0000000000000238 .LVL39
+     /tmp/ccJMRkVL.s:605    .text:0000000000000308 .LFB20
+     /tmp/ccJMRkVL.s:632    .text:0000000000000334 .LFE20
+     /tmp/ccJMRkVL.s:3607   .debug_loc:00000000000003ce .LLST25
+     /tmp/ccJMRkVL.s:621    .text:0000000000000324 .LVL62
+     /tmp/ccJMRkVL.s:746    .text:00000000000003c8 .LFB19
+     /tmp/ccJMRkVL.s:773    .text:00000000000003f4 .LFE19
+     /tmp/ccJMRkVL.s:3621   .debug_loc:0000000000000407 .LLST28
+     /tmp/ccJMRkVL.s:762    .text:00000000000003e4 .LVL74
+     /tmp/ccJMRkVL.s:265    .text:0000000000000164 .LFB18
+     /tmp/ccJMRkVL.s:358    .text:00000000000001f0 .LFE18
+     /tmp/ccJMRkVL.s:3635   .debug_loc:0000000000000440 .LLST10
+     /tmp/ccJMRkVL.s:4126   .debug_str:000000000000081f .LASF113
+     /tmp/ccJMRkVL.s:3653   .debug_loc:000000000000048c .LLST11
+     /tmp/ccJMRkVL.s:3884   .debug_str:000000000000002c .LASF114
+     /tmp/ccJMRkVL.s:3664   .debug_loc:00000000000004c2 .LLST12
+     /tmp/ccJMRkVL.s:304    .text:0000000000000198 .LBB24
+     /tmp/ccJMRkVL.s:311    .text:000000000000019c .LBE24
+     /tmp/ccJMRkVL.s:3671   .debug_loc:00000000000004e5 .LLST13
+     /tmp/ccJMRkVL.s:3679   .debug_loc:0000000000000509 .LLST14
+     /tmp/ccJMRkVL.s:315    .text:00000000000001a4 .LVL29
+     /tmp/ccJMRkVL.s:319    .text:00000000000001b0 .LVL30
+     /tmp/ccJMRkVL.s:323    .text:00000000000001b8 .LVL31
+     /tmp/ccJMRkVL.s:327    .text:00000000000001c4 .LVL32
+     /tmp/ccJMRkVL.s:133    .text:00000000000000ac .LFB17
+     /tmp/ccJMRkVL.s:259    .text:0000000000000164 .LFE17
+     /tmp/ccJMRkVL.s:3686   .debug_loc:000000000000052c .LLST3
+     /tmp/ccJMRkVL.s:3723   .debug_loc:00000000000005c7 .LLST4
+     /tmp/ccJMRkVL.s:3748   .debug_loc:0000000000000629 .LLST5
+     /tmp/ccJMRkVL.s:4014   .debug_str:0000000000000400 .LASF115
+     /tmp/ccJMRkVL.s:3759   .debug_loc:000000000000065f .LLST6
+     /tmp/ccJMRkVL.s:4088   .debug_str:0000000000000602 .LASF116
+     /tmp/ccJMRkVL.s:3777   .debug_loc:00000000000006ab .LLST7
+     /tmp/ccJMRkVL.s:152    .text:00000000000000c8 .LBB20
+     /tmp/ccJMRkVL.s:161    .text:00000000000000d4 .LBE20
+     /tmp/ccJMRkVL.s:202    .text:0000000000000118 .LBB22
+     /tmp/ccJMRkVL.s:210    .text:0000000000000120 .LBE22
+     /tmp/ccJMRkVL.s:3792   .debug_loc:00000000000006f4 .LLST8
+     /tmp/ccJMRkVL.s:3800   .debug_loc:0000000000000718 .LLST9
+     /tmp/ccJMRkVL.s:171    .text:00000000000000e8 .LVL13
+     /tmp/ccJMRkVL.s:175    .text:00000000000000f4 .LVL14
+     /tmp/ccJMRkVL.s:214    .text:0000000000000128 .LVL17
+     /tmp/ccJMRkVL.s:91     .text:000000000000006c .LFB16
+     /tmp/ccJMRkVL.s:127    .text:00000000000000ac .LFE16
+     /tmp/ccJMRkVL.s:3807   .debug_loc:000000000000073b .LLST2
+     /tmp/ccJMRkVL.s:109    .text:000000000000008c .LVL7
+     /tmp/ccJMRkVL.s:113    .text:0000000000000098 .LVL8
+     /tmp/ccJMRkVL.s:44     .text:0000000000000028 .LFB15
+     /tmp/ccJMRkVL.s:85     .text:000000000000006c .LFE15
+     /tmp/ccJMRkVL.s:3825   .debug_loc:0000000000000787 .LLST0
+     /tmp/ccJMRkVL.s:3839   .debug_loc:00000000000007c0 .LLST1
+     /tmp/ccJMRkVL.s:67     .text:000000000000004c .LVL3
+     /tmp/ccJMRkVL.s:71     .text:0000000000000058 .LVL4
+     /tmp/ccJMRkVL.s:3964   .debug_str:000000000000029d .LASF117
+     /tmp/ccJMRkVL.s:4048   .debug_str:00000000000004f2 .LASF127
+     /tmp/ccJMRkVL.s:10     .text:0000000000000000 .LFB13
+GAS LISTING /tmp/ccJMRkVL.s 			page 29
+
+
+     /tmp/ccJMRkVL.s:36     .text:0000000000000028 .LFE13
+     /tmp/ccJMRkVL.s:641    .text:0000000000000334 .LVL63
+     /tmp/ccJMRkVL.s:667    .text:0000000000000364 .LVL65
+     /tmp/ccJMRkVL.s:695    .text:0000000000000398 .LVL67
+     /tmp/ccJMRkVL.s:703    .text:000000000000039c .LVL68
+     /tmp/ccJMRkVL.s:706    .text:00000000000003a0 .LVL69
+     /tmp/ccJMRkVL.s:729    .text:00000000000003b8 .LVL71
+     /tmp/ccJMRkVL.s:733    .text:00000000000003c0 .LVL72
+     /tmp/ccJMRkVL.s:665    .text:0000000000000360 .LVL64
+     /tmp/ccJMRkVL.s:715    .text:00000000000003a8 .LVL70
+     /tmp/ccJMRkVL.s:463    .text:0000000000000264 .LVL44
+     /tmp/ccJMRkVL.s:486    .text:0000000000000288 .LVL45
+     /tmp/ccJMRkVL.s:489    .text:000000000000028c .LVL46
+     /tmp/ccJMRkVL.s:562    .text:00000000000002e0 .LVL54
+     /tmp/ccJMRkVL.s:566    .text:00000000000002e4 .LVL55
+     /tmp/ccJMRkVL.s:568    .text:00000000000002e8 .LVL56
+     /tmp/ccJMRkVL.s:572    .text:00000000000002ec .LVL57
+     /tmp/ccJMRkVL.s:575    .text:00000000000002f0 .LVL58
+     /tmp/ccJMRkVL.s:585    .text:00000000000002f4 .LVL59
+     /tmp/ccJMRkVL.s:587    .text:00000000000002f8 .LVL60
+     /tmp/ccJMRkVL.s:512    .text:00000000000002ac .LVL47
+     /tmp/ccJMRkVL.s:558    .text:00000000000002d8 .LVL53
+     /tmp/ccJMRkVL.s:518    .text:00000000000002b0 .LVL48
+     /tmp/ccJMRkVL.s:524    .text:00000000000002b4 .LVL49
+     /tmp/ccJMRkVL.s:534    .text:00000000000002c0 .LVL51
+     /tmp/ccJMRkVL.s:540    .text:00000000000002c4 .LVL52
+     /tmp/ccJMRkVL.s:367    .text:00000000000001f0 .LVL35
+     /tmp/ccJMRkVL.s:389    .text:0000000000000218 .LVL36
+     /tmp/ccJMRkVL.s:420    .text:0000000000000244 .LVL40
+     /tmp/ccJMRkVL.s:429    .text:0000000000000248 .LVL41
+     /tmp/ccJMRkVL.s:432    .text:000000000000024c .LVL42
+     /tmp/ccJMRkVL.s:449    .text:000000000000025c .LVL43
+     /tmp/ccJMRkVL.s:399    .text:0000000000000224 .LVL37
+     /tmp/ccJMRkVL.s:407    .text:000000000000022c .LVL38
+     /tmp/ccJMRkVL.s:608    .text:0000000000000308 .LVL61
+     /tmp/ccJMRkVL.s:749    .text:00000000000003c8 .LVL73
+     /tmp/ccJMRkVL.s:268    .text:0000000000000164 .LVL25
+     /tmp/ccJMRkVL.s:345    .text:00000000000001e0 .LVL33
+     /tmp/ccJMRkVL.s:287    .text:0000000000000184 .LVL26
+     /tmp/ccJMRkVL.s:352    .text:00000000000001e8 .LVL34
+     /tmp/ccJMRkVL.s:302    .text:0000000000000198 .LVL27
+     /tmp/ccJMRkVL.s:309    .text:000000000000019c .LVL28
+     /tmp/ccJMRkVL.s:136    .text:00000000000000ac .LVL10
+     /tmp/ccJMRkVL.s:218    .text:000000000000012c .LVL18
+     /tmp/ccJMRkVL.s:237    .text:0000000000000148 .LVL20
+     /tmp/ccJMRkVL.s:246    .text:0000000000000154 .LVL21
+     /tmp/ccJMRkVL.s:250    .text:0000000000000158 .LVL22
+     /tmp/ccJMRkVL.s:252    .text:000000000000015c .LVL23
+     /tmp/ccJMRkVL.s:159    .text:00000000000000d4 .LVL11
+     /tmp/ccJMRkVL.s:233    .text:0000000000000140 .LVL19
+     /tmp/ccJMRkVL.s:167    .text:00000000000000e0 .LVL12
+     /tmp/ccJMRkVL.s:256    .text:0000000000000160 .LVL24
+     /tmp/ccJMRkVL.s:201    .text:0000000000000118 .LVL15
+     /tmp/ccJMRkVL.s:208    .text:0000000000000120 .LVL16
+     /tmp/ccJMRkVL.s:94     .text:000000000000006c .LVL6
+     /tmp/ccJMRkVL.s:122    .text:00000000000000a4 .LVL9
+     /tmp/ccJMRkVL.s:47     .text:0000000000000028 .LVL1
+GAS LISTING /tmp/ccJMRkVL.s 			page 30
+
+
+     /tmp/ccJMRkVL.s:63     .text:0000000000000044 .LVL2
+     /tmp/ccJMRkVL.s:80     .text:0000000000000064 .LVL5
+     /tmp/ccJMRkVL.s:781    .debug_info:0000000000000000 .Ldebug_info0
+     /tmp/ccJMRkVL.s:504    .text:00000000000002a0 .LBB30
+     /tmp/ccJMRkVL.s:545    .text:00000000000002c8 .LBE30
+     /tmp/ccJMRkVL.s:582    .text:00000000000002f0 .LBB37
+     /tmp/ccJMRkVL.s:596    .text:0000000000000308 .LBE37
+
+UNDEFINED SYMBOLS
+_ZN15MemoryAllocator11getInstanceEv
+_ZN15MemoryAllocator9mem_allocEm
+_ZN15MemoryAllocator8mem_freeEPv
+_ZN3TCB7runningE
+_ZN3TCB8dispatchEv
+_ZN9Scheduler11getInstanceEv
+_ZN9Scheduler3putEP3TCB
