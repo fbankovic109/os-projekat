@@ -80,3 +80,11 @@ void KConsole::handleInterrupt()
         }
     }
 }
+
+void KConsole::flush()
+{
+    while (!outputBuffer.isEmpty())
+    {
+        TCB::dispatch();
+    }
+}
