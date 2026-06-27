@@ -21,6 +21,8 @@ public:
 
     void handleInterrupt();
 
+    void flush();
+
     static void outputConsumer(void*);
 private:
     KConsole();
