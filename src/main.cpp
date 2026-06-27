@@ -58,10 +58,7 @@ int main()
         Thread::dispatch();
     }
 
-    for (int i = 0; i < 1000; i++)
-    {
-        Thread::dispatch();
-    }
+    KConsole::getInstance().flush();
 
     delete userThread;
 
