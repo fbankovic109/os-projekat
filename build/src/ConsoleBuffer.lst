@@ -1,4 +1,4 @@
-GAS LISTING /tmp/cc1A5A9l.s 			page 1
+GAS LISTING /tmp/cccgaO3C.s 			page 1
 
 
    1              		.file	"ConsoleBuffer.cpp"
@@ -58,7 +58,7 @@ GAS LISTING /tmp/cc1A5A9l.s 			page 1
   52              		.cfi_def_cfa 8, 0
    7:src/ConsoleBuffer.cpp ****     return count == 0;
   53              		.loc 1 7 5
-GAS LISTING /tmp/cc1A5A9l.s 			page 2
+GAS LISTING /tmp/cccgaO3C.s 			page 2
 
 
   54              		.loc 1 7 12 is_stmt 0
@@ -118,7 +118,7 @@ GAS LISTING /tmp/cc1A5A9l.s 			page 1
   16:src/ConsoleBuffer.cpp **** {
  104              		.loc 1 16 1 is_stmt 1
  105              		.cfi_startproc
-GAS LISTING /tmp/cc1A5A9l.s 			page 3
+GAS LISTING /tmp/cccgaO3C.s 			page 3
 
 
  106              	.LVL5:
@@ -178,7 +178,7 @@ GAS LISTING /tmp/cc1A5A9l.s 			page 1
  152              		.cfi_restore 1
  153 00c4 03340101 		ld	s0,16(sp)
  154              		.cfi_restore 8
-GAS LISTING /tmp/cc1A5A9l.s 			page 4
+GAS LISTING /tmp/cccgaO3C.s 			page 4
 
 
  155              		.cfi_def_cfa 2, 32
@@ -238,7 +238,7 @@ GAS LISTING /tmp/cc1A5A9l.s 			page 1
  203 010c 83E70410 		lwu	a5,256(s1)
  204 0110 B387F400 		add	a5,s1,a5
  205 0114 83C70700 		lbu	a5,0(a5)
-GAS LISTING /tmp/cc1A5A9l.s 			page 5
+GAS LISTING /tmp/cccgaO3C.s 			page 5
 
 
  206              		.loc 1 29 7
@@ -290,187 +290,187 @@ GAS LISTING /tmp/cc1A5A9l.s 			page 1
  247              	.LFE6:
  249              	.Letext0:
  250              		.file 2 "src/../h/ConsoleBuffer.hpp"
-GAS LISTING /tmp/cc1A5A9l.s 			page 6
+GAS LISTING /tmp/cccgaO3C.s 			page 6
 
 
 DEFINED SYMBOLS
                             *ABS*:0000000000000000 ConsoleBuffer.cpp
-     /tmp/cc1A5A9l.s:9      .text:0000000000000000 _ZN13ConsoleBufferC2Ev
-     /tmp/cc1A5A9l.s:13     .text:0000000000000000 .L0 
-     /tmp/cc1A5A9l.s:15     .text:0000000000000000 .L0 
-     /tmp/cc1A5A9l.s:16     .text:0000000000000004 .L0 
-     /tmp/cc1A5A9l.s:18     .text:0000000000000008 .L0 
-     /tmp/cc1A5A9l.s:20     .text:000000000000000c .L0 
-     /tmp/cc1A5A9l.s:23     .text:000000000000000c .L0 
-     /tmp/cc1A5A9l.s:28     .text:0000000000000018 .L0 
-     /tmp/cc1A5A9l.s:29     .text:000000000000001c .L0 
-     /tmp/cc1A5A9l.s:30     .text:000000000000001c .L0 
-     /tmp/cc1A5A9l.s:32     .text:0000000000000020 .L0 
-     /tmp/cc1A5A9l.s:34     .text:0000000000000024 .L0 
-     /tmp/cc1A5A9l.s:9      .text:0000000000000000 _ZN13ConsoleBufferC1Ev
-     /tmp/cc1A5A9l.s:42     .text:0000000000000024 _ZNK13ConsoleBuffer7isEmptyEv
-     /tmp/cc1A5A9l.s:45     .text:0000000000000024 .L0 
-     /tmp/cc1A5A9l.s:47     .text:0000000000000024 .L0 
-     /tmp/cc1A5A9l.s:48     .text:0000000000000028 .L0 
-     /tmp/cc1A5A9l.s:50     .text:000000000000002c .L0 
-     /tmp/cc1A5A9l.s:52     .text:0000000000000030 .L0 
-     /tmp/cc1A5A9l.s:54     .text:0000000000000030 .L0 
-     /tmp/cc1A5A9l.s:55     .text:0000000000000030 .L0 
-     /tmp/cc1A5A9l.s:58     .text:0000000000000034 .L0 
-     /tmp/cc1A5A9l.s:60     .text:000000000000003c .L0 
-     /tmp/cc1A5A9l.s:61     .text:000000000000003c .L0 
-     /tmp/cc1A5A9l.s:63     .text:0000000000000040 .L0 
-     /tmp/cc1A5A9l.s:65     .text:0000000000000044 .L0 
-     /tmp/cc1A5A9l.s:71     .text:0000000000000044 _ZNK13ConsoleBuffer6isFullEv
-     /tmp/cc1A5A9l.s:74     .text:0000000000000044 .L0 
-     /tmp/cc1A5A9l.s:76     .text:0000000000000044 .L0 
-     /tmp/cc1A5A9l.s:77     .text:0000000000000048 .L0 
-     /tmp/cc1A5A9l.s:79     .text:000000000000004c .L0 
-     /tmp/cc1A5A9l.s:81     .text:0000000000000050 .L0 
-     /tmp/cc1A5A9l.s:83     .text:0000000000000050 .L0 
-     /tmp/cc1A5A9l.s:84     .text:0000000000000050 .L0 
-     /tmp/cc1A5A9l.s:87     .text:0000000000000054 .L0 
-     /tmp/cc1A5A9l.s:89     .text:0000000000000058 .L0 
-     /tmp/cc1A5A9l.s:91     .text:0000000000000060 .L0 
-     /tmp/cc1A5A9l.s:92     .text:0000000000000060 .L0 
-     /tmp/cc1A5A9l.s:94     .text:0000000000000064 .L0 
-     /tmp/cc1A5A9l.s:96     .text:0000000000000068 .L0 
-     /tmp/cc1A5A9l.s:102    .text:0000000000000068 _ZN13ConsoleBuffer3putEc
-     /tmp/cc1A5A9l.s:105    .text:0000000000000068 .L0 
-     /tmp/cc1A5A9l.s:107    .text:0000000000000068 .L0 
-     /tmp/cc1A5A9l.s:108    .text:000000000000006c .L0 
-     /tmp/cc1A5A9l.s:113    .text:000000000000007c .L0 
-     /tmp/cc1A5A9l.s:114    .text:000000000000007c .L0 
-     /tmp/cc1A5A9l.s:115    .text:000000000000007c .L0 
-     /tmp/cc1A5A9l.s:116    .text:000000000000007c .L0 
-     /tmp/cc1A5A9l.s:118    .text:0000000000000080 .L0 
-     /tmp/cc1A5A9l.s:122    .text:0000000000000088 .L0 
-     /tmp/cc1A5A9l.s:123    .text:0000000000000088 .L0 
-     /tmp/cc1A5A9l.s:126    .text:0000000000000090 .L0 
-     /tmp/cc1A5A9l.s:128    .text:0000000000000094 .L0 
-     /tmp/cc1A5A9l.s:129    .text:0000000000000094 .L0 
-     /tmp/cc1A5A9l.s:131    .text:0000000000000098 .L0 
-GAS LISTING /tmp/cc1A5A9l.s 			page 7
+     /tmp/cccgaO3C.s:9      .text:0000000000000000 _ZN13ConsoleBufferC2Ev
+     /tmp/cccgaO3C.s:13     .text:0000000000000000 .L0 
+     /tmp/cccgaO3C.s:15     .text:0000000000000000 .L0 
+     /tmp/cccgaO3C.s:16     .text:0000000000000004 .L0 
+     /tmp/cccgaO3C.s:18     .text:0000000000000008 .L0 
+     /tmp/cccgaO3C.s:20     .text:000000000000000c .L0 
+     /tmp/cccgaO3C.s:23     .text:000000000000000c .L0 
+     /tmp/cccgaO3C.s:28     .text:0000000000000018 .L0 
+     /tmp/cccgaO3C.s:29     .text:000000000000001c .L0 
+     /tmp/cccgaO3C.s:30     .text:000000000000001c .L0 
+     /tmp/cccgaO3C.s:32     .text:0000000000000020 .L0 
+     /tmp/cccgaO3C.s:34     .text:0000000000000024 .L0 
+     /tmp/cccgaO3C.s:9      .text:0000000000000000 _ZN13ConsoleBufferC1Ev
+     /tmp/cccgaO3C.s:42     .text:0000000000000024 _ZNK13ConsoleBuffer7isEmptyEv
+     /tmp/cccgaO3C.s:45     .text:0000000000000024 .L0 
+     /tmp/cccgaO3C.s:47     .text:0000000000000024 .L0 
+     /tmp/cccgaO3C.s:48     .text:0000000000000028 .L0 
+     /tmp/cccgaO3C.s:50     .text:000000000000002c .L0 
+     /tmp/cccgaO3C.s:52     .text:0000000000000030 .L0 
+     /tmp/cccgaO3C.s:54     .text:0000000000000030 .L0 
+     /tmp/cccgaO3C.s:55     .text:0000000000000030 .L0 
+     /tmp/cccgaO3C.s:58     .text:0000000000000034 .L0 
+     /tmp/cccgaO3C.s:60     .text:000000000000003c .L0 
+     /tmp/cccgaO3C.s:61     .text:000000000000003c .L0 
+     /tmp/cccgaO3C.s:63     .text:0000000000000040 .L0 
+     /tmp/cccgaO3C.s:65     .text:0000000000000044 .L0 
+     /tmp/cccgaO3C.s:71     .text:0000000000000044 _ZNK13ConsoleBuffer6isFullEv
+     /tmp/cccgaO3C.s:74     .text:0000000000000044 .L0 
+     /tmp/cccgaO3C.s:76     .text:0000000000000044 .L0 
+     /tmp/cccgaO3C.s:77     .text:0000000000000048 .L0 
+     /tmp/cccgaO3C.s:79     .text:000000000000004c .L0 
+     /tmp/cccgaO3C.s:81     .text:0000000000000050 .L0 
+     /tmp/cccgaO3C.s:83     .text:0000000000000050 .L0 
+     /tmp/cccgaO3C.s:84     .text:0000000000000050 .L0 
+     /tmp/cccgaO3C.s:87     .text:0000000000000054 .L0 
+     /tmp/cccgaO3C.s:89     .text:0000000000000058 .L0 
+     /tmp/cccgaO3C.s:91     .text:0000000000000060 .L0 
+     /tmp/cccgaO3C.s:92     .text:0000000000000060 .L0 
+     /tmp/cccgaO3C.s:94     .text:0000000000000064 .L0 
+     /tmp/cccgaO3C.s:96     .text:0000000000000068 .L0 
+     /tmp/cccgaO3C.s:102    .text:0000000000000068 _ZN13ConsoleBuffer3putEc
+     /tmp/cccgaO3C.s:105    .text:0000000000000068 .L0 
+     /tmp/cccgaO3C.s:107    .text:0000000000000068 .L0 
+     /tmp/cccgaO3C.s:108    .text:000000000000006c .L0 
+     /tmp/cccgaO3C.s:113    .text:000000000000007c .L0 
+     /tmp/cccgaO3C.s:114    .text:000000000000007c .L0 
+     /tmp/cccgaO3C.s:115    .text:000000000000007c .L0 
+     /tmp/cccgaO3C.s:116    .text:000000000000007c .L0 
+     /tmp/cccgaO3C.s:118    .text:0000000000000080 .L0 
+     /tmp/cccgaO3C.s:122    .text:0000000000000088 .L0 
+     /tmp/cccgaO3C.s:123    .text:0000000000000088 .L0 
+     /tmp/cccgaO3C.s:126    .text:0000000000000090 .L0 
+     /tmp/cccgaO3C.s:128    .text:0000000000000094 .L0 
+     /tmp/cccgaO3C.s:129    .text:0000000000000094 .L0 
+     /tmp/cccgaO3C.s:131    .text:0000000000000098 .L0 
+GAS LISTING /tmp/cccgaO3C.s 			page 7
 
 
-     /tmp/cc1A5A9l.s:136    .text:00000000000000a8 .L0 
-     /tmp/cc1A5A9l.s:137    .text:00000000000000a8 .L0 
-     /tmp/cc1A5A9l.s:139    .text:00000000000000ac .L0 
-     /tmp/cc1A5A9l.s:141    .text:00000000000000b0 .L0 
-     /tmp/cc1A5A9l.s:143    .text:00000000000000b4 .L0 
-     /tmp/cc1A5A9l.s:145    .text:00000000000000b8 .L0 
-     /tmp/cc1A5A9l.s:149    .text:00000000000000c0 .L0 
-     /tmp/cc1A5A9l.s:150    .text:00000000000000c0 .L0 
-     /tmp/cc1A5A9l.s:151    .text:00000000000000c4 .L0 
-     /tmp/cc1A5A9l.s:152    .text:00000000000000c4 .L0 
-     /tmp/cc1A5A9l.s:154    .text:00000000000000c8 .L0 
-     /tmp/cc1A5A9l.s:155    .text:00000000000000c8 .L0 
-     /tmp/cc1A5A9l.s:157    .text:00000000000000cc .L0 
-     /tmp/cc1A5A9l.s:160    .text:00000000000000d0 .L0 
-     /tmp/cc1A5A9l.s:162    .text:00000000000000d4 .L0 
-     /tmp/cc1A5A9l.s:166    .text:00000000000000d8 .L0 
-     /tmp/cc1A5A9l.s:168    .text:00000000000000d8 .L0 
-     /tmp/cc1A5A9l.s:170    .text:00000000000000e0 .L0 
-     /tmp/cc1A5A9l.s:176    .text:00000000000000e0 _ZN13ConsoleBuffer3getERc
-     /tmp/cc1A5A9l.s:179    .text:00000000000000e0 .L0 
-     /tmp/cc1A5A9l.s:181    .text:00000000000000e0 .L0 
-     /tmp/cc1A5A9l.s:182    .text:00000000000000e4 .L0 
-     /tmp/cc1A5A9l.s:187    .text:00000000000000f4 .L0 
-     /tmp/cc1A5A9l.s:188    .text:00000000000000f4 .L0 
-     /tmp/cc1A5A9l.s:189    .text:00000000000000f4 .L0 
-     /tmp/cc1A5A9l.s:190    .text:00000000000000f4 .L0 
-     /tmp/cc1A5A9l.s:192    .text:00000000000000f8 .L0 
-     /tmp/cc1A5A9l.s:196    .text:0000000000000100 .L0 
-     /tmp/cc1A5A9l.s:197    .text:0000000000000100 .L0 
-     /tmp/cc1A5A9l.s:200    .text:0000000000000108 .L0 
-     /tmp/cc1A5A9l.s:202    .text:000000000000010c .L0 
-     /tmp/cc1A5A9l.s:203    .text:000000000000010c .L0 
-     /tmp/cc1A5A9l.s:207    .text:0000000000000118 .L0 
-     /tmp/cc1A5A9l.s:209    .text:000000000000011c .L0 
-     /tmp/cc1A5A9l.s:210    .text:000000000000011c .L0 
-     /tmp/cc1A5A9l.s:212    .text:0000000000000120 .L0 
-     /tmp/cc1A5A9l.s:214    .text:0000000000000124 .L0 
-     /tmp/cc1A5A9l.s:216    .text:0000000000000128 .L0 
-     /tmp/cc1A5A9l.s:218    .text:000000000000012c .L0 
-     /tmp/cc1A5A9l.s:220    .text:0000000000000130 .L0 
-     /tmp/cc1A5A9l.s:224    .text:0000000000000138 .L0 
-     /tmp/cc1A5A9l.s:225    .text:0000000000000138 .L0 
-     /tmp/cc1A5A9l.s:226    .text:000000000000013c .L0 
-     /tmp/cc1A5A9l.s:227    .text:000000000000013c .L0 
-     /tmp/cc1A5A9l.s:229    .text:0000000000000140 .L0 
-     /tmp/cc1A5A9l.s:230    .text:0000000000000140 .L0 
-     /tmp/cc1A5A9l.s:232    .text:0000000000000144 .L0 
-     /tmp/cc1A5A9l.s:235    .text:0000000000000148 .L0 
-     /tmp/cc1A5A9l.s:238    .text:000000000000014c .L0 
-     /tmp/cc1A5A9l.s:242    .text:0000000000000150 .L0 
-     /tmp/cc1A5A9l.s:244    .text:0000000000000150 .L0 
-     /tmp/cc1A5A9l.s:246    .text:0000000000000158 .L0 
-     /tmp/cc1A5A9l.s:251    .text:0000000000000158 .L0 
-     /tmp/cc1A5A9l.s:165    .text:00000000000000d8 .L9
-     /tmp/cc1A5A9l.s:148    .text:00000000000000c0 .L8
-     /tmp/cc1A5A9l.s:241    .text:0000000000000150 .L13
-     /tmp/cc1A5A9l.s:223    .text:0000000000000138 .L12
-GAS LISTING /tmp/cc1A5A9l.s 			page 8
+     /tmp/cccgaO3C.s:136    .text:00000000000000a8 .L0 
+     /tmp/cccgaO3C.s:137    .text:00000000000000a8 .L0 
+     /tmp/cccgaO3C.s:139    .text:00000000000000ac .L0 
+     /tmp/cccgaO3C.s:141    .text:00000000000000b0 .L0 
+     /tmp/cccgaO3C.s:143    .text:00000000000000b4 .L0 
+     /tmp/cccgaO3C.s:145    .text:00000000000000b8 .L0 
+     /tmp/cccgaO3C.s:149    .text:00000000000000c0 .L0 
+     /tmp/cccgaO3C.s:150    .text:00000000000000c0 .L0 
+     /tmp/cccgaO3C.s:151    .text:00000000000000c4 .L0 
+     /tmp/cccgaO3C.s:152    .text:00000000000000c4 .L0 
+     /tmp/cccgaO3C.s:154    .text:00000000000000c8 .L0 
+     /tmp/cccgaO3C.s:155    .text:00000000000000c8 .L0 
+     /tmp/cccgaO3C.s:157    .text:00000000000000cc .L0 
+     /tmp/cccgaO3C.s:160    .text:00000000000000d0 .L0 
+     /tmp/cccgaO3C.s:162    .text:00000000000000d4 .L0 
+     /tmp/cccgaO3C.s:166    .text:00000000000000d8 .L0 
+     /tmp/cccgaO3C.s:168    .text:00000000000000d8 .L0 
+     /tmp/cccgaO3C.s:170    .text:00000000000000e0 .L0 
+     /tmp/cccgaO3C.s:176    .text:00000000000000e0 _ZN13ConsoleBuffer3getERc
+     /tmp/cccgaO3C.s:179    .text:00000000000000e0 .L0 
+     /tmp/cccgaO3C.s:181    .text:00000000000000e0 .L0 
+     /tmp/cccgaO3C.s:182    .text:00000000000000e4 .L0 
+     /tmp/cccgaO3C.s:187    .text:00000000000000f4 .L0 
+     /tmp/cccgaO3C.s:188    .text:00000000000000f4 .L0 
+     /tmp/cccgaO3C.s:189    .text:00000000000000f4 .L0 
+     /tmp/cccgaO3C.s:190    .text:00000000000000f4 .L0 
+     /tmp/cccgaO3C.s:192    .text:00000000000000f8 .L0 
+     /tmp/cccgaO3C.s:196    .text:0000000000000100 .L0 
+     /tmp/cccgaO3C.s:197    .text:0000000000000100 .L0 
+     /tmp/cccgaO3C.s:200    .text:0000000000000108 .L0 
+     /tmp/cccgaO3C.s:202    .text:000000000000010c .L0 
+     /tmp/cccgaO3C.s:203    .text:000000000000010c .L0 
+     /tmp/cccgaO3C.s:207    .text:0000000000000118 .L0 
+     /tmp/cccgaO3C.s:209    .text:000000000000011c .L0 
+     /tmp/cccgaO3C.s:210    .text:000000000000011c .L0 
+     /tmp/cccgaO3C.s:212    .text:0000000000000120 .L0 
+     /tmp/cccgaO3C.s:214    .text:0000000000000124 .L0 
+     /tmp/cccgaO3C.s:216    .text:0000000000000128 .L0 
+     /tmp/cccgaO3C.s:218    .text:000000000000012c .L0 
+     /tmp/cccgaO3C.s:220    .text:0000000000000130 .L0 
+     /tmp/cccgaO3C.s:224    .text:0000000000000138 .L0 
+     /tmp/cccgaO3C.s:225    .text:0000000000000138 .L0 
+     /tmp/cccgaO3C.s:226    .text:000000000000013c .L0 
+     /tmp/cccgaO3C.s:227    .text:000000000000013c .L0 
+     /tmp/cccgaO3C.s:229    .text:0000000000000140 .L0 
+     /tmp/cccgaO3C.s:230    .text:0000000000000140 .L0 
+     /tmp/cccgaO3C.s:232    .text:0000000000000144 .L0 
+     /tmp/cccgaO3C.s:235    .text:0000000000000148 .L0 
+     /tmp/cccgaO3C.s:238    .text:000000000000014c .L0 
+     /tmp/cccgaO3C.s:242    .text:0000000000000150 .L0 
+     /tmp/cccgaO3C.s:244    .text:0000000000000150 .L0 
+     /tmp/cccgaO3C.s:246    .text:0000000000000158 .L0 
+     /tmp/cccgaO3C.s:251    .text:0000000000000158 .L0 
+     /tmp/cccgaO3C.s:165    .text:00000000000000d8 .L9
+     /tmp/cccgaO3C.s:148    .text:00000000000000c0 .L8
+     /tmp/cccgaO3C.s:241    .text:0000000000000150 .L13
+     /tmp/cccgaO3C.s:223    .text:0000000000000138 .L12
+GAS LISTING /tmp/cccgaO3C.s 			page 8
 
 
-     /tmp/cc1A5A9l.s:546    .debug_abbrev:0000000000000000 .Ldebug_abbrev0
-     /tmp/cc1A5A9l.s:1087   .debug_str:00000000000000e3 .LASF15
-     /tmp/cc1A5A9l.s:1067   .debug_str:0000000000000036 .LASF16
-     /tmp/cc1A5A9l.s:1071   .debug_str:000000000000005e .LASF17
-     /tmp/cc1A5A9l.s:5      .text:0000000000000000 .Ltext0
-     /tmp/cc1A5A9l.s:249    .text:0000000000000158 .Letext0
-     /tmp/cc1A5A9l.s:1057   .debug_line:0000000000000000 .Ldebug_line0
-     /tmp/cc1A5A9l.s:1085   .debug_str:00000000000000d5 .LASF18
-     /tmp/cc1A5A9l.s:1083   .debug_str:00000000000000c9 .LASF19
-     /tmp/cc1A5A9l.s:1101   .debug_str:00000000000001f0 .LASF20
-     /tmp/cc1A5A9l.s:1093   .debug_str:00000000000001c3 .LASF0
-     /tmp/cc1A5A9l.s:1073   .debug_str:0000000000000081 .LASF1
-     /tmp/cc1A5A9l.s:1097   .debug_str:00000000000001e3 .LASF2
-     /tmp/cc1A5A9l.s:1077   .debug_str:00000000000000a0 .LASF4
-     /tmp/cc1A5A9l.s:1059   .debug_str:0000000000000000 .LASF3
-     /tmp/cc1A5A9l.s:1063   .debug_str:0000000000000014 .LASF5
-     /tmp/cc1A5A9l.s:1095   .debug_str:00000000000001dc .LASF6
-     /tmp/cc1A5A9l.s:1065   .debug_str:0000000000000031 .LASF7
-     /tmp/cc1A5A9l.s:1091   .debug_str:00000000000001be .LASF8
-     /tmp/cc1A5A9l.s:1079   .debug_str:00000000000000be .LASF9
-     /tmp/cc1A5A9l.s:1061   .debug_str:0000000000000007 .LASF10
-     /tmp/cc1A5A9l.s:1099   .debug_str:00000000000001eb .LASF11
-     /tmp/cc1A5A9l.s:1075   .debug_str:000000000000009b .LASF12
-     /tmp/cc1A5A9l.s:1069   .debug_str:000000000000004c .LASF13
-     /tmp/cc1A5A9l.s:177    .text:00000000000000e0 .LFB6
-     /tmp/cc1A5A9l.s:247    .text:0000000000000158 .LFE6
-     /tmp/cc1A5A9l.s:1081   .debug_str:00000000000000c4 .LASF14
-     /tmp/cc1A5A9l.s:936    .debug_loc:0000000000000000 .LLST4
-     /tmp/cc1A5A9l.s:958    .debug_loc:000000000000005f .LLST5
-     /tmp/cc1A5A9l.s:198    .text:0000000000000108 .LVL10
-     /tmp/cc1A5A9l.s:103    .text:0000000000000068 .LFB5
-     /tmp/cc1A5A9l.s:171    .text:00000000000000e0 .LFE5
-     /tmp/cc1A5A9l.s:980    .debug_loc:00000000000000be .LLST2
-     /tmp/cc1A5A9l.s:1002   .debug_loc:000000000000011d .LLST3
-     /tmp/cc1A5A9l.s:124    .text:0000000000000090 .LVL6
-     /tmp/cc1A5A9l.s:72     .text:0000000000000044 .LFB4
-     /tmp/cc1A5A9l.s:97     .text:0000000000000068 .LFE4
-     /tmp/cc1A5A9l.s:1016   .debug_loc:0000000000000156 .LLST1
-     /tmp/cc1A5A9l.s:43     .text:0000000000000024 .LFB3
-     /tmp/cc1A5A9l.s:66     .text:0000000000000044 .LFE3
-     /tmp/cc1A5A9l.s:1030   .debug_loc:000000000000018f .LLST0
-     /tmp/cc1A5A9l.s:1089   .debug_str:00000000000001a7 .LASF21
-     /tmp/cc1A5A9l.s:10     .text:0000000000000000 .LFB1
-     /tmp/cc1A5A9l.s:35     .text:0000000000000024 .LFE1
-     /tmp/cc1A5A9l.s:180    .text:00000000000000e0 .LVL9
-     /tmp/cc1A5A9l.s:233    .text:0000000000000144 .LVL11
-     /tmp/cc1A5A9l.s:240    .text:0000000000000150 .LVL13
-     /tmp/cc1A5A9l.s:236    .text:0000000000000148 .LVL12
-     /tmp/cc1A5A9l.s:106    .text:0000000000000068 .LVL5
-     /tmp/cc1A5A9l.s:158    .text:00000000000000cc .LVL7
-     /tmp/cc1A5A9l.s:164    .text:00000000000000d8 .LVL8
-     /tmp/cc1A5A9l.s:75     .text:0000000000000044 .LVL3
-     /tmp/cc1A5A9l.s:85     .text:0000000000000054 .LVL4
-     /tmp/cc1A5A9l.s:46     .text:0000000000000024 .LVL1
-     /tmp/cc1A5A9l.s:56     .text:0000000000000034 .LVL2
-     /tmp/cc1A5A9l.s:252    .debug_info:0000000000000000 .Ldebug_info0
+     /tmp/cccgaO3C.s:546    .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/cccgaO3C.s:1087   .debug_str:00000000000000e3 .LASF15
+     /tmp/cccgaO3C.s:1067   .debug_str:0000000000000036 .LASF16
+     /tmp/cccgaO3C.s:1071   .debug_str:000000000000005e .LASF17
+     /tmp/cccgaO3C.s:5      .text:0000000000000000 .Ltext0
+     /tmp/cccgaO3C.s:249    .text:0000000000000158 .Letext0
+     /tmp/cccgaO3C.s:1057   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/cccgaO3C.s:1085   .debug_str:00000000000000d5 .LASF18
+     /tmp/cccgaO3C.s:1083   .debug_str:00000000000000c9 .LASF19
+     /tmp/cccgaO3C.s:1101   .debug_str:00000000000001f0 .LASF20
+     /tmp/cccgaO3C.s:1093   .debug_str:00000000000001c3 .LASF0
+     /tmp/cccgaO3C.s:1073   .debug_str:0000000000000081 .LASF1
+     /tmp/cccgaO3C.s:1097   .debug_str:00000000000001e3 .LASF2
+     /tmp/cccgaO3C.s:1077   .debug_str:00000000000000a0 .LASF4
+     /tmp/cccgaO3C.s:1059   .debug_str:0000000000000000 .LASF3
+     /tmp/cccgaO3C.s:1063   .debug_str:0000000000000014 .LASF5
+     /tmp/cccgaO3C.s:1095   .debug_str:00000000000001dc .LASF6
+     /tmp/cccgaO3C.s:1065   .debug_str:0000000000000031 .LASF7
+     /tmp/cccgaO3C.s:1091   .debug_str:00000000000001be .LASF8
+     /tmp/cccgaO3C.s:1079   .debug_str:00000000000000be .LASF9
+     /tmp/cccgaO3C.s:1061   .debug_str:0000000000000007 .LASF10
+     /tmp/cccgaO3C.s:1099   .debug_str:00000000000001eb .LASF11
+     /tmp/cccgaO3C.s:1075   .debug_str:000000000000009b .LASF12
+     /tmp/cccgaO3C.s:1069   .debug_str:000000000000004c .LASF13
+     /tmp/cccgaO3C.s:177    .text:00000000000000e0 .LFB6
+     /tmp/cccgaO3C.s:247    .text:0000000000000158 .LFE6
+     /tmp/cccgaO3C.s:1081   .debug_str:00000000000000c4 .LASF14
+     /tmp/cccgaO3C.s:936    .debug_loc:0000000000000000 .LLST4
+     /tmp/cccgaO3C.s:958    .debug_loc:000000000000005f .LLST5
+     /tmp/cccgaO3C.s:198    .text:0000000000000108 .LVL10
+     /tmp/cccgaO3C.s:103    .text:0000000000000068 .LFB5
+     /tmp/cccgaO3C.s:171    .text:00000000000000e0 .LFE5
+     /tmp/cccgaO3C.s:980    .debug_loc:00000000000000be .LLST2
+     /tmp/cccgaO3C.s:1002   .debug_loc:000000000000011d .LLST3
+     /tmp/cccgaO3C.s:124    .text:0000000000000090 .LVL6
+     /tmp/cccgaO3C.s:72     .text:0000000000000044 .LFB4
+     /tmp/cccgaO3C.s:97     .text:0000000000000068 .LFE4
+     /tmp/cccgaO3C.s:1016   .debug_loc:0000000000000156 .LLST1
+     /tmp/cccgaO3C.s:43     .text:0000000000000024 .LFB3
+     /tmp/cccgaO3C.s:66     .text:0000000000000044 .LFE3
+     /tmp/cccgaO3C.s:1030   .debug_loc:000000000000018f .LLST0
+     /tmp/cccgaO3C.s:1089   .debug_str:00000000000001a7 .LASF21
+     /tmp/cccgaO3C.s:10     .text:0000000000000000 .LFB1
+     /tmp/cccgaO3C.s:35     .text:0000000000000024 .LFE1
+     /tmp/cccgaO3C.s:180    .text:00000000000000e0 .LVL9
+     /tmp/cccgaO3C.s:233    .text:0000000000000144 .LVL11
+     /tmp/cccgaO3C.s:240    .text:0000000000000150 .LVL13
+     /tmp/cccgaO3C.s:236    .text:0000000000000148 .LVL12
+     /tmp/cccgaO3C.s:106    .text:0000000000000068 .LVL5
+     /tmp/cccgaO3C.s:158    .text:00000000000000cc .LVL7
+     /tmp/cccgaO3C.s:164    .text:00000000000000d8 .LVL8
+     /tmp/cccgaO3C.s:75     .text:0000000000000044 .LVL3
+     /tmp/cccgaO3C.s:85     .text:0000000000000054 .LVL4
+     /tmp/cccgaO3C.s:46     .text:0000000000000024 .LVL1
+     /tmp/cccgaO3C.s:56     .text:0000000000000034 .LVL2
+     /tmp/cccgaO3C.s:252    .debug_info:0000000000000000 .Ldebug_info0
 
-GAS LISTING /tmp/cc1A5A9l.s 			page 9
+GAS LISTING /tmp/cccgaO3C.s 			page 9
 
 
 NO UNDEFINED SYMBOLS

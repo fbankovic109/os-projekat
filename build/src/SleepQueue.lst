@@ -1,4 +1,4 @@
-GAS LISTING /tmp/cc23l889.s 			page 1
+GAS LISTING /tmp/ccCIZimm.s 			page 1
 
 
    1              		.file	"SleepQueue.cpp"
@@ -58,7 +58,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
   10:src/SleepQueue.cpp ****     return instance;
   48              		.loc 1 10 5 is_stmt 1
   11:src/SleepQueue.cpp **** }
-GAS LISTING /tmp/cc23l889.s 			page 2
+GAS LISTING /tmp/ccCIZimm.s 			page 2
 
 
   49              		.loc 1 11 1 is_stmt 0
@@ -118,7 +118,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
   94 0084 23349100 		sd	s1,8(sp)
   95 0088 23302101 		sd	s2,0(sp)
   96              		.cfi_offset 1, -8
-GAS LISTING /tmp/cc23l889.s 			page 3
+GAS LISTING /tmp/ccCIZimm.s 			page 3
 
 
   97              		.cfi_offset 8, -16
@@ -178,7 +178,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
  138              	.LVL7:
  139 00cc 13010102 		addi	sp,sp,32
  140              		.cfi_def_cfa_offset 0
-GAS LISTING /tmp/cc23l889.s 			page 4
+GAS LISTING /tmp/ccCIZimm.s 			page 4
 
 
  141 00d0 67800000 		jr	ra
@@ -238,7 +238,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
   33:src/SleepQueue.cpp ****     while (current != nullptr && remaining > current->relRemaining)
  188              		.loc 1 33 5 is_stmt 1
  189              		.loc 1 33 31
-GAS LISTING /tmp/cc23l889.s 			page 5
+GAS LISTING /tmp/ccCIZimm.s 			page 5
 
 
  190 0114 638E0400 		beqz	s1,.L15
@@ -298,7 +298,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
  227              		.loc 1 47 21 is_stmt 0
  228 0150 23B8A900 		sd	a0,16(s3)
  229              	.L18:
-GAS LISTING /tmp/cc23l889.s 			page 6
+GAS LISTING /tmp/ccCIZimm.s 			page 6
 
 
   48:src/SleepQueue.cpp **** 
@@ -358,7 +358,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
   37:src/../h/../h/TCB.hpp ****     static TCB* getRunning()
   38:src/../h/../h/TCB.hpp ****     {
   39:src/../h/../h/TCB.hpp ****         return running;
-GAS LISTING /tmp/cc23l889.s 			page 7
+GAS LISTING /tmp/ccCIZimm.s 			page 7
 
 
   40:src/../h/../h/TCB.hpp ****     }
@@ -418,7 +418,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
  270              		.cfi_restore 20
  271              	.LVL21:
  272 0188 833A8100 		ld	s5,8(sp)
-GAS LISTING /tmp/cc23l889.s 			page 8
+GAS LISTING /tmp/ccCIZimm.s 			page 8
 
 
  273              		.cfi_restore 21
@@ -478,7 +478,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
  323              		.align	2
  324              		.globl	_ZN10SleepQueue4tickEv
  326              	_ZN10SleepQueue4tickEv:
-GAS LISTING /tmp/cc23l889.s 			page 9
+GAS LISTING /tmp/ccCIZimm.s 			page 9
 
 
  327              	.LFB18:
@@ -538,7 +538,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
  372 01f8 63900704 		bnez	a5,.L28
  373              	.LBB10:
   63:src/SleepQueue.cpp ****     {
-GAS LISTING /tmp/cc23l889.s 			page 10
+GAS LISTING /tmp/ccCIZimm.s 			page 10
 
 
   64:src/SleepQueue.cpp ****         SleepNode* current = head;
@@ -598,7 +598,7 @@ GAS LISTING /tmp/cc23l889.s 			page 1
   72:src/SleepQueue.cpp ****     }
   73:src/SleepQueue.cpp **** }
  415              		.loc 1 73 1
-GAS LISTING /tmp/cc23l889.s 			page 11
+GAS LISTING /tmp/ccCIZimm.s 			page 11
 
 
  416 0238 83308102 		ld	ra,40(sp)
@@ -636,450 +636,450 @@ GAS LISTING /tmp/cc23l889.s 			page 1
  451              		.file 4 "src/../h/SleepQueue.hpp"
  452              		.file 5 "src/../h/MemoryAllocator.hpp"
  453              		.file 6 "src/../h/Scheduler.hpp"
-GAS LISTING /tmp/cc23l889.s 			page 12
+GAS LISTING /tmp/ccCIZimm.s 			page 12
 
 
 DEFINED SYMBOLS
                             *ABS*:0000000000000000 SleepQueue.cpp
-     /tmp/cc23l889.s:9      .text:0000000000000000 _ZN10SleepQueueC2Ev
-     /tmp/cc23l889.s:13     .text:0000000000000000 .L0 
-     /tmp/cc23l889.s:15     .text:0000000000000000 .L0 
-     /tmp/cc23l889.s:16     .text:0000000000000004 .L0 
-     /tmp/cc23l889.s:18     .text:0000000000000008 .L0 
-     /tmp/cc23l889.s:20     .text:000000000000000c .L0 
-     /tmp/cc23l889.s:23     .text:000000000000000c .L0 
-     /tmp/cc23l889.s:26     .text:0000000000000010 .L0 
-     /tmp/cc23l889.s:27     .text:0000000000000014 .L0 
-     /tmp/cc23l889.s:28     .text:0000000000000014 .L0 
-     /tmp/cc23l889.s:30     .text:0000000000000018 .L0 
-     /tmp/cc23l889.s:32     .text:000000000000001c .L0 
-     /tmp/cc23l889.s:9      .text:0000000000000000 _ZN10SleepQueueC1Ev
-     /tmp/cc23l889.s:40     .text:000000000000001c _ZN10SleepQueue11getInstanceEv
-     /tmp/cc23l889.s:43     .text:000000000000001c .L0 
-     /tmp/cc23l889.s:44     .text:000000000000001c .L0 
-     /tmp/cc23l889.s:45     .text:000000000000001c .L0 
-     /tmp/cc23l889.s:46     .text:000000000000001c .L0 
-     /tmp/cc23l889.s:49     .text:0000000000000028 .L0 
-     /tmp/cc23l889.s:50     .text:0000000000000028 .L0 
-     /tmp/cc23l889.s:54     .text:0000000000000034 .L0 
-     /tmp/cc23l889.s:55     .text:0000000000000038 .L0 
-     /tmp/cc23l889.s:58     .text:0000000000000040 .L0 
-     /tmp/cc23l889.s:59     .text:0000000000000040 .L0 
-     /tmp/cc23l889.s:61     .text:0000000000000044 .L0 
-     /tmp/cc23l889.s:63     .text:0000000000000044 .L0 
-     /tmp/cc23l889.s:69     .text:0000000000000060 .L0 
-     /tmp/cc23l889.s:70     .text:0000000000000060 .L0 
-     /tmp/cc23l889.s:72     .text:000000000000006c .L0 
-     /tmp/cc23l889.s:74     .text:0000000000000070 .L0 
-     /tmp/cc23l889.s:75     .text:0000000000000070 .L0 
-     /tmp/cc23l889.s:77     .text:0000000000000074 .L0 
-     /tmp/cc23l889.s:79     .text:0000000000000078 .L0 
-     /tmp/cc23l889.s:85     .text:0000000000000078 _ZN10SleepQueue12allocateNodeEP3TCBm
-     /tmp/cc23l889.s:88     .text:0000000000000078 .L0 
-     /tmp/cc23l889.s:90     .text:0000000000000078 .L0 
-     /tmp/cc23l889.s:91     .text:000000000000007c .L0 
-     /tmp/cc23l889.s:96     .text:000000000000008c .L0 
-     /tmp/cc23l889.s:97     .text:000000000000008c .L0 
-     /tmp/cc23l889.s:98     .text:000000000000008c .L0 
-     /tmp/cc23l889.s:99     .text:000000000000008c .L0 
-     /tmp/cc23l889.s:101    .text:0000000000000090 .L0 
-     /tmp/cc23l889.s:106    .text:0000000000000098 .L0 
-     /tmp/cc23l889.s:107    .text:0000000000000098 .L0 
-     /tmp/cc23l889.s:108    .text:0000000000000098 .L0 
-     /tmp/cc23l889.s:111    .text:00000000000000a0 .L0 
-     /tmp/cc23l889.s:115    .text:00000000000000ac .L0 
-     /tmp/cc23l889.s:117    .text:00000000000000b0 .L0 
-     /tmp/cc23l889.s:118    .text:00000000000000b0 .L0 
-     /tmp/cc23l889.s:120    .text:00000000000000b4 .L0 
-     /tmp/cc23l889.s:121    .text:00000000000000b4 .L0 
-     /tmp/cc23l889.s:123    .text:00000000000000b8 .L0 
-     /tmp/cc23l889.s:124    .text:00000000000000b8 .L0 
-     /tmp/cc23l889.s:127    .text:00000000000000bc .L0 
-     /tmp/cc23l889.s:128    .text:00000000000000bc .L0 
-GAS LISTING /tmp/cc23l889.s 			page 13
+     /tmp/ccCIZimm.s:9      .text:0000000000000000 _ZN10SleepQueueC2Ev
+     /tmp/ccCIZimm.s:13     .text:0000000000000000 .L0 
+     /tmp/ccCIZimm.s:15     .text:0000000000000000 .L0 
+     /tmp/ccCIZimm.s:16     .text:0000000000000004 .L0 
+     /tmp/ccCIZimm.s:18     .text:0000000000000008 .L0 
+     /tmp/ccCIZimm.s:20     .text:000000000000000c .L0 
+     /tmp/ccCIZimm.s:23     .text:000000000000000c .L0 
+     /tmp/ccCIZimm.s:26     .text:0000000000000010 .L0 
+     /tmp/ccCIZimm.s:27     .text:0000000000000014 .L0 
+     /tmp/ccCIZimm.s:28     .text:0000000000000014 .L0 
+     /tmp/ccCIZimm.s:30     .text:0000000000000018 .L0 
+     /tmp/ccCIZimm.s:32     .text:000000000000001c .L0 
+     /tmp/ccCIZimm.s:9      .text:0000000000000000 _ZN10SleepQueueC1Ev
+     /tmp/ccCIZimm.s:40     .text:000000000000001c _ZN10SleepQueue11getInstanceEv
+     /tmp/ccCIZimm.s:43     .text:000000000000001c .L0 
+     /tmp/ccCIZimm.s:44     .text:000000000000001c .L0 
+     /tmp/ccCIZimm.s:45     .text:000000000000001c .L0 
+     /tmp/ccCIZimm.s:46     .text:000000000000001c .L0 
+     /tmp/ccCIZimm.s:49     .text:0000000000000028 .L0 
+     /tmp/ccCIZimm.s:50     .text:0000000000000028 .L0 
+     /tmp/ccCIZimm.s:54     .text:0000000000000034 .L0 
+     /tmp/ccCIZimm.s:55     .text:0000000000000038 .L0 
+     /tmp/ccCIZimm.s:58     .text:0000000000000040 .L0 
+     /tmp/ccCIZimm.s:59     .text:0000000000000040 .L0 
+     /tmp/ccCIZimm.s:61     .text:0000000000000044 .L0 
+     /tmp/ccCIZimm.s:63     .text:0000000000000044 .L0 
+     /tmp/ccCIZimm.s:69     .text:0000000000000060 .L0 
+     /tmp/ccCIZimm.s:70     .text:0000000000000060 .L0 
+     /tmp/ccCIZimm.s:72     .text:000000000000006c .L0 
+     /tmp/ccCIZimm.s:74     .text:0000000000000070 .L0 
+     /tmp/ccCIZimm.s:75     .text:0000000000000070 .L0 
+     /tmp/ccCIZimm.s:77     .text:0000000000000074 .L0 
+     /tmp/ccCIZimm.s:79     .text:0000000000000078 .L0 
+     /tmp/ccCIZimm.s:85     .text:0000000000000078 _ZN10SleepQueue12allocateNodeEP3TCBm
+     /tmp/ccCIZimm.s:88     .text:0000000000000078 .L0 
+     /tmp/ccCIZimm.s:90     .text:0000000000000078 .L0 
+     /tmp/ccCIZimm.s:91     .text:000000000000007c .L0 
+     /tmp/ccCIZimm.s:96     .text:000000000000008c .L0 
+     /tmp/ccCIZimm.s:97     .text:000000000000008c .L0 
+     /tmp/ccCIZimm.s:98     .text:000000000000008c .L0 
+     /tmp/ccCIZimm.s:99     .text:000000000000008c .L0 
+     /tmp/ccCIZimm.s:101    .text:0000000000000090 .L0 
+     /tmp/ccCIZimm.s:106    .text:0000000000000098 .L0 
+     /tmp/ccCIZimm.s:107    .text:0000000000000098 .L0 
+     /tmp/ccCIZimm.s:108    .text:0000000000000098 .L0 
+     /tmp/ccCIZimm.s:111    .text:00000000000000a0 .L0 
+     /tmp/ccCIZimm.s:115    .text:00000000000000ac .L0 
+     /tmp/ccCIZimm.s:117    .text:00000000000000b0 .L0 
+     /tmp/ccCIZimm.s:118    .text:00000000000000b0 .L0 
+     /tmp/ccCIZimm.s:120    .text:00000000000000b4 .L0 
+     /tmp/ccCIZimm.s:121    .text:00000000000000b4 .L0 
+     /tmp/ccCIZimm.s:123    .text:00000000000000b8 .L0 
+     /tmp/ccCIZimm.s:124    .text:00000000000000b8 .L0 
+     /tmp/ccCIZimm.s:127    .text:00000000000000bc .L0 
+     /tmp/ccCIZimm.s:128    .text:00000000000000bc .L0 
+GAS LISTING /tmp/ccCIZimm.s 			page 13
 
 
-     /tmp/cc23l889.s:129    .text:00000000000000c0 .L0 
-     /tmp/cc23l889.s:131    .text:00000000000000c4 .L0 
-     /tmp/cc23l889.s:132    .text:00000000000000c4 .L0 
-     /tmp/cc23l889.s:134    .text:00000000000000c8 .L0 
-     /tmp/cc23l889.s:137    .text:00000000000000cc .L0 
-     /tmp/cc23l889.s:140    .text:00000000000000d0 .L0 
-     /tmp/cc23l889.s:142    .text:00000000000000d4 .L0 
-     /tmp/cc23l889.s:148    .text:00000000000000d4 _ZN10SleepQueue3putEP3TCBm
-     /tmp/cc23l889.s:151    .text:00000000000000d4 .L0 
-     /tmp/cc23l889.s:153    .text:00000000000000d4 .L0 
-     /tmp/cc23l889.s:154    .text:00000000000000d4 .L0 
-     /tmp/cc23l889.s:156    .text:00000000000000d8 .L0 
-     /tmp/cc23l889.s:157    .text:00000000000000dc .L0 
-     /tmp/cc23l889.s:165    .text:00000000000000f8 .L0 
-     /tmp/cc23l889.s:166    .text:00000000000000f8 .L0 
-     /tmp/cc23l889.s:167    .text:00000000000000f8 .L0 
-     /tmp/cc23l889.s:168    .text:00000000000000f8 .L0 
-     /tmp/cc23l889.s:169    .text:00000000000000f8 .L0 
-     /tmp/cc23l889.s:170    .text:00000000000000f8 .L0 
-     /tmp/cc23l889.s:171    .text:00000000000000f8 .L0 
-     /tmp/cc23l889.s:173    .text:00000000000000fc .L0 
-     /tmp/cc23l889.s:178    .text:0000000000000108 .L0 
-     /tmp/cc23l889.s:180    .text:000000000000010c .L0 
-     /tmp/cc23l889.s:181    .text:000000000000010c .L0 
-     /tmp/cc23l889.s:184    .text:0000000000000110 .L0 
-     /tmp/cc23l889.s:185    .text:0000000000000110 .L0 
-     /tmp/cc23l889.s:189    .text:0000000000000114 .L0 
-     /tmp/cc23l889.s:190    .text:0000000000000114 .L0 
-     /tmp/cc23l889.s:192    .text:0000000000000118 .L0 
-     /tmp/cc23l889.s:194    .text:000000000000011c .L0 
-     /tmp/cc23l889.s:196    .text:0000000000000120 .L0 
-     /tmp/cc23l889.s:197    .text:0000000000000120 .L0 
-     /tmp/cc23l889.s:200    .text:0000000000000124 .L0 
-     /tmp/cc23l889.s:201    .text:0000000000000124 .L0 
-     /tmp/cc23l889.s:202    .text:0000000000000124 .L0 
-     /tmp/cc23l889.s:204    .text:0000000000000128 .L0 
-     /tmp/cc23l889.s:207    .text:000000000000012c .L0 
-     /tmp/cc23l889.s:210    .text:0000000000000130 .L0 
-     /tmp/cc23l889.s:211    .text:0000000000000130 .L0 
-     /tmp/cc23l889.s:220    .text:0000000000000144 .L0 
-     /tmp/cc23l889.s:222    .text:0000000000000148 .L0 
-     /tmp/cc23l889.s:223    .text:0000000000000148 .L0 
-     /tmp/cc23l889.s:225    .text:000000000000014c .L0 
-     /tmp/cc23l889.s:227    .text:0000000000000150 .L0 
-     /tmp/cc23l889.s:228    .text:0000000000000150 .L0 
-     /tmp/cc23l889.s:231    .text:0000000000000154 .L0 
-     /tmp/cc23l889.s:233    .text:0000000000000158 .L0 
-     /tmp/cc23l889.s:234    .text:0000000000000158 .L0 
-     /tmp/cc23l889.s:244    .text:0000000000000164 .L0 
-     /tmp/cc23l889.s:245    .text:0000000000000164 .L0 
-     /tmp/cc23l889.s:246    .text:0000000000000164 .L0 
-     /tmp/cc23l889.s:252    .text:000000000000016c .L0 
-     /tmp/cc23l889.s:253    .text:000000000000016c .L0 
-     /tmp/cc23l889.s:257    .text:0000000000000170 .L0 
-     /tmp/cc23l889.s:258    .text:0000000000000174 .L0 
-     /tmp/cc23l889.s:259    .text:0000000000000174 .L0 
-     /tmp/cc23l889.s:261    .text:0000000000000178 .L0 
-GAS LISTING /tmp/cc23l889.s 			page 14
+     /tmp/ccCIZimm.s:129    .text:00000000000000c0 .L0 
+     /tmp/ccCIZimm.s:131    .text:00000000000000c4 .L0 
+     /tmp/ccCIZimm.s:132    .text:00000000000000c4 .L0 
+     /tmp/ccCIZimm.s:134    .text:00000000000000c8 .L0 
+     /tmp/ccCIZimm.s:137    .text:00000000000000cc .L0 
+     /tmp/ccCIZimm.s:140    .text:00000000000000d0 .L0 
+     /tmp/ccCIZimm.s:142    .text:00000000000000d4 .L0 
+     /tmp/ccCIZimm.s:148    .text:00000000000000d4 _ZN10SleepQueue3putEP3TCBm
+     /tmp/ccCIZimm.s:151    .text:00000000000000d4 .L0 
+     /tmp/ccCIZimm.s:153    .text:00000000000000d4 .L0 
+     /tmp/ccCIZimm.s:154    .text:00000000000000d4 .L0 
+     /tmp/ccCIZimm.s:156    .text:00000000000000d8 .L0 
+     /tmp/ccCIZimm.s:157    .text:00000000000000dc .L0 
+     /tmp/ccCIZimm.s:165    .text:00000000000000f8 .L0 
+     /tmp/ccCIZimm.s:166    .text:00000000000000f8 .L0 
+     /tmp/ccCIZimm.s:167    .text:00000000000000f8 .L0 
+     /tmp/ccCIZimm.s:168    .text:00000000000000f8 .L0 
+     /tmp/ccCIZimm.s:169    .text:00000000000000f8 .L0 
+     /tmp/ccCIZimm.s:170    .text:00000000000000f8 .L0 
+     /tmp/ccCIZimm.s:171    .text:00000000000000f8 .L0 
+     /tmp/ccCIZimm.s:173    .text:00000000000000fc .L0 
+     /tmp/ccCIZimm.s:178    .text:0000000000000108 .L0 
+     /tmp/ccCIZimm.s:180    .text:000000000000010c .L0 
+     /tmp/ccCIZimm.s:181    .text:000000000000010c .L0 
+     /tmp/ccCIZimm.s:184    .text:0000000000000110 .L0 
+     /tmp/ccCIZimm.s:185    .text:0000000000000110 .L0 
+     /tmp/ccCIZimm.s:189    .text:0000000000000114 .L0 
+     /tmp/ccCIZimm.s:190    .text:0000000000000114 .L0 
+     /tmp/ccCIZimm.s:192    .text:0000000000000118 .L0 
+     /tmp/ccCIZimm.s:194    .text:000000000000011c .L0 
+     /tmp/ccCIZimm.s:196    .text:0000000000000120 .L0 
+     /tmp/ccCIZimm.s:197    .text:0000000000000120 .L0 
+     /tmp/ccCIZimm.s:200    .text:0000000000000124 .L0 
+     /tmp/ccCIZimm.s:201    .text:0000000000000124 .L0 
+     /tmp/ccCIZimm.s:202    .text:0000000000000124 .L0 
+     /tmp/ccCIZimm.s:204    .text:0000000000000128 .L0 
+     /tmp/ccCIZimm.s:207    .text:000000000000012c .L0 
+     /tmp/ccCIZimm.s:210    .text:0000000000000130 .L0 
+     /tmp/ccCIZimm.s:211    .text:0000000000000130 .L0 
+     /tmp/ccCIZimm.s:220    .text:0000000000000144 .L0 
+     /tmp/ccCIZimm.s:222    .text:0000000000000148 .L0 
+     /tmp/ccCIZimm.s:223    .text:0000000000000148 .L0 
+     /tmp/ccCIZimm.s:225    .text:000000000000014c .L0 
+     /tmp/ccCIZimm.s:227    .text:0000000000000150 .L0 
+     /tmp/ccCIZimm.s:228    .text:0000000000000150 .L0 
+     /tmp/ccCIZimm.s:231    .text:0000000000000154 .L0 
+     /tmp/ccCIZimm.s:233    .text:0000000000000158 .L0 
+     /tmp/ccCIZimm.s:234    .text:0000000000000158 .L0 
+     /tmp/ccCIZimm.s:244    .text:0000000000000164 .L0 
+     /tmp/ccCIZimm.s:245    .text:0000000000000164 .L0 
+     /tmp/ccCIZimm.s:246    .text:0000000000000164 .L0 
+     /tmp/ccCIZimm.s:252    .text:000000000000016c .L0 
+     /tmp/ccCIZimm.s:253    .text:000000000000016c .L0 
+     /tmp/ccCIZimm.s:257    .text:0000000000000170 .L0 
+     /tmp/ccCIZimm.s:258    .text:0000000000000174 .L0 
+     /tmp/ccCIZimm.s:259    .text:0000000000000174 .L0 
+     /tmp/ccCIZimm.s:261    .text:0000000000000178 .L0 
+GAS LISTING /tmp/ccCIZimm.s 			page 14
 
 
-     /tmp/cc23l889.s:262    .text:0000000000000178 .L0 
-     /tmp/cc23l889.s:264    .text:000000000000017c .L0 
-     /tmp/cc23l889.s:266    .text:0000000000000180 .L0 
-     /tmp/cc23l889.s:268    .text:0000000000000184 .L0 
-     /tmp/cc23l889.s:270    .text:0000000000000188 .L0 
-     /tmp/cc23l889.s:273    .text:000000000000018c .L0 
-     /tmp/cc23l889.s:276    .text:0000000000000190 .L0 
-     /tmp/cc23l889.s:280    .text:0000000000000194 .L0 
-     /tmp/cc23l889.s:282    .text:0000000000000194 .L0 
-     /tmp/cc23l889.s:283    .text:0000000000000194 .L0 
-     /tmp/cc23l889.s:287    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:288    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:289    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:290    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:291    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:292    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:293    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:294    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:296    .text:000000000000019c .L0 
-     /tmp/cc23l889.s:299    .text:00000000000001a0 .L0 
-     /tmp/cc23l889.s:302    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:303    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:304    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:305    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:306    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:307    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:308    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:309    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:311    .text:00000000000001a4 .L0 
-     /tmp/cc23l889.s:317    .text:00000000000001ac .L0 
-     /tmp/cc23l889.s:320    .text:00000000000001b4 .L0 
-     /tmp/cc23l889.s:326    .text:00000000000001b4 _ZN10SleepQueue4tickEv
-     /tmp/cc23l889.s:329    .text:00000000000001b4 .L0 
-     /tmp/cc23l889.s:331    .text:00000000000001b4 .L0 
-     /tmp/cc23l889.s:332    .text:00000000000001b4 .L0 
-     /tmp/cc23l889.s:333    .text:00000000000001b4 .L0 
-     /tmp/cc23l889.s:335    .text:00000000000001b8 .L0 
-     /tmp/cc23l889.s:337    .text:00000000000001bc .L0 
-     /tmp/cc23l889.s:338    .text:00000000000001c0 .L0 
-     /tmp/cc23l889.s:344    .text:00000000000001d4 .L0 
-     /tmp/cc23l889.s:345    .text:00000000000001d4 .L0 
-     /tmp/cc23l889.s:346    .text:00000000000001d4 .L0 
-     /tmp/cc23l889.s:347    .text:00000000000001d4 .L0 
-     /tmp/cc23l889.s:348    .text:00000000000001d4 .L0 
-     /tmp/cc23l889.s:350    .text:00000000000001d8 .L0 
-     /tmp/cc23l889.s:353    .text:00000000000001dc .L0 
-     /tmp/cc23l889.s:354    .text:00000000000001dc .L0 
-     /tmp/cc23l889.s:356    .text:00000000000001e0 .L0 
-     /tmp/cc23l889.s:358    .text:00000000000001e4 .L0 
-     /tmp/cc23l889.s:359    .text:00000000000001e4 .L0 
-     /tmp/cc23l889.s:364    .text:00000000000001ec .L0 
-     /tmp/cc23l889.s:365    .text:00000000000001ec .L0 
-     /tmp/cc23l889.s:366    .text:00000000000001ec .L0 
-     /tmp/cc23l889.s:368    .text:00000000000001f0 .L0 
-     /tmp/cc23l889.s:370    .text:00000000000001f4 .L0 
-     /tmp/cc23l889.s:372    .text:00000000000001f8 .L0 
-     /tmp/cc23l889.s:376    .text:00000000000001fc .L0 
-GAS LISTING /tmp/cc23l889.s 			page 15
+     /tmp/ccCIZimm.s:262    .text:0000000000000178 .L0 
+     /tmp/ccCIZimm.s:264    .text:000000000000017c .L0 
+     /tmp/ccCIZimm.s:266    .text:0000000000000180 .L0 
+     /tmp/ccCIZimm.s:268    .text:0000000000000184 .L0 
+     /tmp/ccCIZimm.s:270    .text:0000000000000188 .L0 
+     /tmp/ccCIZimm.s:273    .text:000000000000018c .L0 
+     /tmp/ccCIZimm.s:276    .text:0000000000000190 .L0 
+     /tmp/ccCIZimm.s:280    .text:0000000000000194 .L0 
+     /tmp/ccCIZimm.s:282    .text:0000000000000194 .L0 
+     /tmp/ccCIZimm.s:283    .text:0000000000000194 .L0 
+     /tmp/ccCIZimm.s:287    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:288    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:289    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:290    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:291    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:292    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:293    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:294    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:296    .text:000000000000019c .L0 
+     /tmp/ccCIZimm.s:299    .text:00000000000001a0 .L0 
+     /tmp/ccCIZimm.s:302    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:303    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:304    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:305    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:306    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:307    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:308    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:309    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:311    .text:00000000000001a4 .L0 
+     /tmp/ccCIZimm.s:317    .text:00000000000001ac .L0 
+     /tmp/ccCIZimm.s:320    .text:00000000000001b4 .L0 
+     /tmp/ccCIZimm.s:326    .text:00000000000001b4 _ZN10SleepQueue4tickEv
+     /tmp/ccCIZimm.s:329    .text:00000000000001b4 .L0 
+     /tmp/ccCIZimm.s:331    .text:00000000000001b4 .L0 
+     /tmp/ccCIZimm.s:332    .text:00000000000001b4 .L0 
+     /tmp/ccCIZimm.s:333    .text:00000000000001b4 .L0 
+     /tmp/ccCIZimm.s:335    .text:00000000000001b8 .L0 
+     /tmp/ccCIZimm.s:337    .text:00000000000001bc .L0 
+     /tmp/ccCIZimm.s:338    .text:00000000000001c0 .L0 
+     /tmp/ccCIZimm.s:344    .text:00000000000001d4 .L0 
+     /tmp/ccCIZimm.s:345    .text:00000000000001d4 .L0 
+     /tmp/ccCIZimm.s:346    .text:00000000000001d4 .L0 
+     /tmp/ccCIZimm.s:347    .text:00000000000001d4 .L0 
+     /tmp/ccCIZimm.s:348    .text:00000000000001d4 .L0 
+     /tmp/ccCIZimm.s:350    .text:00000000000001d8 .L0 
+     /tmp/ccCIZimm.s:353    .text:00000000000001dc .L0 
+     /tmp/ccCIZimm.s:354    .text:00000000000001dc .L0 
+     /tmp/ccCIZimm.s:356    .text:00000000000001e0 .L0 
+     /tmp/ccCIZimm.s:358    .text:00000000000001e4 .L0 
+     /tmp/ccCIZimm.s:359    .text:00000000000001e4 .L0 
+     /tmp/ccCIZimm.s:364    .text:00000000000001ec .L0 
+     /tmp/ccCIZimm.s:365    .text:00000000000001ec .L0 
+     /tmp/ccCIZimm.s:366    .text:00000000000001ec .L0 
+     /tmp/ccCIZimm.s:368    .text:00000000000001f0 .L0 
+     /tmp/ccCIZimm.s:370    .text:00000000000001f4 .L0 
+     /tmp/ccCIZimm.s:372    .text:00000000000001f8 .L0 
+     /tmp/ccCIZimm.s:376    .text:00000000000001fc .L0 
+GAS LISTING /tmp/ccCIZimm.s 			page 15
 
 
-     /tmp/cc23l889.s:377    .text:00000000000001fc .L0 
-     /tmp/cc23l889.s:378    .text:00000000000001fc .L0 
-     /tmp/cc23l889.s:380    .text:0000000000000200 .L0 
-     /tmp/cc23l889.s:382    .text:0000000000000204 .L0 
-     /tmp/cc23l889.s:383    .text:0000000000000204 .L0 
-     /tmp/cc23l889.s:388    .text:0000000000000208 .L0 
-     /tmp/cc23l889.s:389    .text:0000000000000208 .L0 
-     /tmp/cc23l889.s:390    .text:0000000000000208 .L0 
-     /tmp/cc23l889.s:395    .text:000000000000020c .L0 
-     /tmp/cc23l889.s:396    .text:000000000000020c .L0 
-     /tmp/cc23l889.s:399    .text:0000000000000214 .L0 
-     /tmp/cc23l889.s:403    .text:0000000000000220 .L0 
-     /tmp/cc23l889.s:404    .text:0000000000000220 .L0 
-     /tmp/cc23l889.s:407    .text:0000000000000228 .L0 
-     /tmp/cc23l889.s:412    .text:0000000000000234 .L0 
-     /tmp/cc23l889.s:416    .text:0000000000000238 .L0 
-     /tmp/cc23l889.s:417    .text:000000000000023c .L0 
-     /tmp/cc23l889.s:419    .text:0000000000000240 .L0 
-     /tmp/cc23l889.s:420    .text:0000000000000240 .L0 
-     /tmp/cc23l889.s:422    .text:0000000000000244 .L0 
-     /tmp/cc23l889.s:424    .text:0000000000000248 .L0 
-     /tmp/cc23l889.s:426    .text:000000000000024c .L0 
-     /tmp/cc23l889.s:429    .text:0000000000000250 .L0 
-     /tmp/cc23l889.s:434    .text:0000000000000258 .L0 
-     /tmp/cc23l889.s:439    .bss:0000000000000000 .LANCHOR0
-     /tmp/cc23l889.s:442    .bss:0000000000000000 _ZGVZN10SleepQueue11getInstanceEvE8instance
-     /tmp/cc23l889.s:446    .bss:0000000000000008 _ZZN10SleepQueue11getInstanceEvE8instance
-     /tmp/cc23l889.s:454    .text:0000000000000258 .L0 
-     /tmp/cc23l889.s:46     .text:000000000000001c .L0 
-     /tmp/cc23l889.s:50     .text:0000000000000028 .L0 
-     /tmp/cc23l889.s:63     .text:0000000000000044 .L0 
-     /tmp/cc23l889.s:67     .text:0000000000000058 .L0 
-     /tmp/cc23l889.s:70     .text:0000000000000060 .L0 
-     /tmp/cc23l889.s:52     .text:0000000000000034 .L9
-     /tmp/cc23l889.s:126    .text:00000000000000bc .L10
-     /tmp/cc23l889.s:286    .text:000000000000019c .L20
-     /tmp/cc23l889.s:301    .text:00000000000001a4 .L21
-     /tmp/cc23l889.s:208    .text:0000000000000130 .L15
-     /tmp/cc23l889.s:187    .text:0000000000000114 .L16
-     /tmp/cc23l889.s:315    .text:00000000000001ac .L22
-     /tmp/cc23l889.s:279    .text:0000000000000194 .L27
-     /tmp/cc23l889.s:238    .text:0000000000000164 .L19
-     /tmp/cc23l889.s:229    .text:0000000000000154 .L18
-     /tmp/cc23l889.s:255    .text:0000000000000170 .L14
-     /tmp/cc23l889.s:432    .text:0000000000000254 .L33
-     /tmp/cc23l889.s:362    .text:00000000000001ec .L31
-     /tmp/cc23l889.s:414    .text:0000000000000238 .L28
-     /tmp/cc23l889.s:1771   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
-     /tmp/cc23l889.s:3215   .debug_str:00000000000005fe .LASF114
-     /tmp/cc23l889.s:3057   .debug_str:000000000000014f .LASF115
-     /tmp/cc23l889.s:3055   .debug_str:000000000000012c .LASF116
-     /tmp/cc23l889.s:5      .text:0000000000000000 .Ltext0
-     /tmp/cc23l889.s:449    .text:0000000000000258 .Letext0
-     /tmp/cc23l889.s:3009   .debug_line:0000000000000000 .Ldebug_line0
-     /tmp/cc23l889.s:3145   .debug_str:00000000000003d7 .LASF0
-     /tmp/cc23l889.s:3159   .debug_str:000000000000044c .LASF1
-     /tmp/cc23l889.s:3123   .debug_str:000000000000034b .LASF2
-GAS LISTING /tmp/cc23l889.s 			page 16
+     /tmp/ccCIZimm.s:377    .text:00000000000001fc .L0 
+     /tmp/ccCIZimm.s:378    .text:00000000000001fc .L0 
+     /tmp/ccCIZimm.s:380    .text:0000000000000200 .L0 
+     /tmp/ccCIZimm.s:382    .text:0000000000000204 .L0 
+     /tmp/ccCIZimm.s:383    .text:0000000000000204 .L0 
+     /tmp/ccCIZimm.s:388    .text:0000000000000208 .L0 
+     /tmp/ccCIZimm.s:389    .text:0000000000000208 .L0 
+     /tmp/ccCIZimm.s:390    .text:0000000000000208 .L0 
+     /tmp/ccCIZimm.s:395    .text:000000000000020c .L0 
+     /tmp/ccCIZimm.s:396    .text:000000000000020c .L0 
+     /tmp/ccCIZimm.s:399    .text:0000000000000214 .L0 
+     /tmp/ccCIZimm.s:403    .text:0000000000000220 .L0 
+     /tmp/ccCIZimm.s:404    .text:0000000000000220 .L0 
+     /tmp/ccCIZimm.s:407    .text:0000000000000228 .L0 
+     /tmp/ccCIZimm.s:412    .text:0000000000000234 .L0 
+     /tmp/ccCIZimm.s:416    .text:0000000000000238 .L0 
+     /tmp/ccCIZimm.s:417    .text:000000000000023c .L0 
+     /tmp/ccCIZimm.s:419    .text:0000000000000240 .L0 
+     /tmp/ccCIZimm.s:420    .text:0000000000000240 .L0 
+     /tmp/ccCIZimm.s:422    .text:0000000000000244 .L0 
+     /tmp/ccCIZimm.s:424    .text:0000000000000248 .L0 
+     /tmp/ccCIZimm.s:426    .text:000000000000024c .L0 
+     /tmp/ccCIZimm.s:429    .text:0000000000000250 .L0 
+     /tmp/ccCIZimm.s:434    .text:0000000000000258 .L0 
+     /tmp/ccCIZimm.s:439    .bss:0000000000000000 .LANCHOR0
+     /tmp/ccCIZimm.s:442    .bss:0000000000000000 _ZGVZN10SleepQueue11getInstanceEvE8instance
+     /tmp/ccCIZimm.s:446    .bss:0000000000000008 _ZZN10SleepQueue11getInstanceEvE8instance
+     /tmp/ccCIZimm.s:454    .text:0000000000000258 .L0 
+     /tmp/ccCIZimm.s:46     .text:000000000000001c .L0 
+     /tmp/ccCIZimm.s:50     .text:0000000000000028 .L0 
+     /tmp/ccCIZimm.s:63     .text:0000000000000044 .L0 
+     /tmp/ccCIZimm.s:67     .text:0000000000000058 .L0 
+     /tmp/ccCIZimm.s:70     .text:0000000000000060 .L0 
+     /tmp/ccCIZimm.s:52     .text:0000000000000034 .L9
+     /tmp/ccCIZimm.s:126    .text:00000000000000bc .L10
+     /tmp/ccCIZimm.s:286    .text:000000000000019c .L20
+     /tmp/ccCIZimm.s:301    .text:00000000000001a4 .L21
+     /tmp/ccCIZimm.s:208    .text:0000000000000130 .L15
+     /tmp/ccCIZimm.s:187    .text:0000000000000114 .L16
+     /tmp/ccCIZimm.s:315    .text:00000000000001ac .L22
+     /tmp/ccCIZimm.s:279    .text:0000000000000194 .L27
+     /tmp/ccCIZimm.s:238    .text:0000000000000164 .L19
+     /tmp/ccCIZimm.s:229    .text:0000000000000154 .L18
+     /tmp/ccCIZimm.s:255    .text:0000000000000170 .L14
+     /tmp/ccCIZimm.s:432    .text:0000000000000254 .L33
+     /tmp/ccCIZimm.s:362    .text:00000000000001ec .L31
+     /tmp/ccCIZimm.s:414    .text:0000000000000238 .L28
+     /tmp/ccCIZimm.s:1771   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/ccCIZimm.s:3215   .debug_str:00000000000005fe .LASF114
+     /tmp/ccCIZimm.s:3057   .debug_str:000000000000014f .LASF115
+     /tmp/ccCIZimm.s:3055   .debug_str:000000000000012c .LASF116
+     /tmp/ccCIZimm.s:5      .text:0000000000000000 .Ltext0
+     /tmp/ccCIZimm.s:449    .text:0000000000000258 .Letext0
+     /tmp/ccCIZimm.s:3009   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/ccCIZimm.s:3145   .debug_str:00000000000003d7 .LASF0
+     /tmp/ccCIZimm.s:3159   .debug_str:000000000000044c .LASF1
+     /tmp/ccCIZimm.s:3123   .debug_str:000000000000034b .LASF2
+GAS LISTING /tmp/ccCIZimm.s 			page 16
 
 
-     /tmp/cc23l889.s:3091   .debug_str:000000000000025f .LASF4
-     /tmp/cc23l889.s:3193   .debug_str:000000000000053e .LASF3
-     /tmp/cc23l889.s:3033   .debug_str:000000000000009b .LASF5
-     /tmp/cc23l889.s:3063   .debug_str:000000000000016c .LASF6
-     /tmp/cc23l889.s:3161   .debug_str:000000000000045f .LASF7
-     /tmp/cc23l889.s:3143   .debug_str:00000000000003c4 .LASF8
-     /tmp/cc23l889.s:3231   .debug_str:0000000000000751 .LASF9
-     /tmp/cc23l889.s:3081   .debug_str:00000000000001fb .LASF10
-     /tmp/cc23l889.s:3171   .debug_str:00000000000004a2 .LASF11
-     /tmp/cc23l889.s:3219   .debug_str:00000000000006ce .LASF12
-     /tmp/cc23l889.s:3039   .debug_str:00000000000000c4 .LASF13
-     /tmp/cc23l889.s:3013   .debug_str:0000000000000008 .LASF14
-     /tmp/cc23l889.s:3049   .debug_str:000000000000010a .LASF15
-     /tmp/cc23l889.s:3189   .debug_str:0000000000000518 .LASF16
-     /tmp/cc23l889.s:3149   .debug_str:00000000000003ed .LASF17
-     /tmp/cc23l889.s:3019   .debug_str:000000000000002c .LASF117
-     /tmp/cc23l889.s:3107   .debug_str:00000000000002c9 .LASF18
-     /tmp/cc23l889.s:3157   .debug_str:0000000000000435 .LASF19
-     /tmp/cc23l889.s:3181   .debug_str:00000000000004e4 .LASF118
-     /tmp/cc23l889.s:3041   .debug_str:00000000000000d4 .LASF21
-     /tmp/cc23l889.s:3101   .debug_str:000000000000028e .LASF23
-     /tmp/cc23l889.s:3257   .debug_str:000000000000082d .LASF52
-     /tmp/cc23l889.s:3227   .debug_str:000000000000071f .LASF54
-     /tmp/cc23l889.s:3203   .debug_str:000000000000058f .LASF48
-     /tmp/cc23l889.s:3151   .debug_str:0000000000000403 .LASF50
-     /tmp/cc23l889.s:3125   .debug_str:0000000000000359 .LASF20
-     /tmp/cc23l889.s:3089   .debug_str:0000000000000248 .LASF28
-     /tmp/cc23l889.s:3163   .debug_str:0000000000000472 .LASF22
-     /tmp/cc23l889.s:3113   .debug_str:00000000000002fe .LASF24
-     /tmp/cc23l889.s:3017   .debug_str:0000000000000022 .LASF25
-     /tmp/cc23l889.s:3167   .debug_str:0000000000000484 .LASF26
-     /tmp/cc23l889.s:3095   .debug_str:0000000000000275 .LASF27
-     /tmp/cc23l889.s:3225   .debug_str:0000000000000709 .LASF29
-     /tmp/cc23l889.s:3211   .debug_str:00000000000005db .LASF30
-     /tmp/cc23l889.s:3255   .debug_str:0000000000000815 .LASF31
-     /tmp/cc23l889.s:3241   .debug_str:00000000000007a7 .LASF32
-     /tmp/cc23l889.s:3067   .debug_str:000000000000017a .LASF33
-     /tmp/cc23l889.s:3115   .debug_str:0000000000000314 .LASF34
-     /tmp/cc23l889.s:3029   .debug_str:000000000000005e .LASF35
-     /tmp/cc23l889.s:3093   .debug_str:0000000000000266 .LASF36
-     /tmp/cc23l889.s:3251   .debug_str:00000000000007f5 .LASF37
-     /tmp/cc23l889.s:3191   .debug_str:000000000000052e .LASF38
-     /tmp/cc23l889.s:3083   .debug_str:0000000000000209 .LASF39
-     /tmp/cc23l889.s:3187   .debug_str:000000000000050d .LASF40
-     /tmp/cc23l889.s:3213   .debug_str:00000000000005e8 .LASF42
-     /tmp/cc23l889.s:3119   .debug_str:0000000000000334 .LASF41
-     /tmp/cc23l889.s:3085   .debug_str:0000000000000224 .LASF43
-     /tmp/cc23l889.s:3147   .debug_str:00000000000003e4 .LASF44
-     /tmp/cc23l889.s:3117   .debug_str:0000000000000321 .LASF45
-     /tmp/cc23l889.s:3243   .debug_str:00000000000007b4 .LASF46
-     /tmp/cc23l889.s:3207   .debug_str:00000000000005bb .LASF47
-     /tmp/cc23l889.s:3199   .debug_str:000000000000056b .LASF49
-     /tmp/cc23l889.s:3185   .debug_str:0000000000000500 .LASF51
-     /tmp/cc23l889.s:3195   .debug_str:0000000000000550 .LASF119
-     /tmp/cc23l889.s:3111   .debug_str:00000000000002ef .LASF53
-     /tmp/cc23l889.s:3109   .debug_str:00000000000002d5 .LASF55
-     /tmp/cc23l889.s:3103   .debug_str:00000000000002a4 .LASF56
-GAS LISTING /tmp/cc23l889.s 			page 17
+     /tmp/ccCIZimm.s:3091   .debug_str:000000000000025f .LASF4
+     /tmp/ccCIZimm.s:3193   .debug_str:000000000000053e .LASF3
+     /tmp/ccCIZimm.s:3033   .debug_str:000000000000009b .LASF5
+     /tmp/ccCIZimm.s:3063   .debug_str:000000000000016c .LASF6
+     /tmp/ccCIZimm.s:3161   .debug_str:000000000000045f .LASF7
+     /tmp/ccCIZimm.s:3143   .debug_str:00000000000003c4 .LASF8
+     /tmp/ccCIZimm.s:3231   .debug_str:0000000000000751 .LASF9
+     /tmp/ccCIZimm.s:3081   .debug_str:00000000000001fb .LASF10
+     /tmp/ccCIZimm.s:3171   .debug_str:00000000000004a2 .LASF11
+     /tmp/ccCIZimm.s:3219   .debug_str:00000000000006ce .LASF12
+     /tmp/ccCIZimm.s:3039   .debug_str:00000000000000c4 .LASF13
+     /tmp/ccCIZimm.s:3013   .debug_str:0000000000000008 .LASF14
+     /tmp/ccCIZimm.s:3049   .debug_str:000000000000010a .LASF15
+     /tmp/ccCIZimm.s:3189   .debug_str:0000000000000518 .LASF16
+     /tmp/ccCIZimm.s:3149   .debug_str:00000000000003ed .LASF17
+     /tmp/ccCIZimm.s:3019   .debug_str:000000000000002c .LASF117
+     /tmp/ccCIZimm.s:3107   .debug_str:00000000000002c9 .LASF18
+     /tmp/ccCIZimm.s:3157   .debug_str:0000000000000435 .LASF19
+     /tmp/ccCIZimm.s:3181   .debug_str:00000000000004e4 .LASF118
+     /tmp/ccCIZimm.s:3041   .debug_str:00000000000000d4 .LASF21
+     /tmp/ccCIZimm.s:3101   .debug_str:000000000000028e .LASF23
+     /tmp/ccCIZimm.s:3257   .debug_str:000000000000082d .LASF52
+     /tmp/ccCIZimm.s:3227   .debug_str:000000000000071f .LASF54
+     /tmp/ccCIZimm.s:3203   .debug_str:000000000000058f .LASF48
+     /tmp/ccCIZimm.s:3151   .debug_str:0000000000000403 .LASF50
+     /tmp/ccCIZimm.s:3125   .debug_str:0000000000000359 .LASF20
+     /tmp/ccCIZimm.s:3089   .debug_str:0000000000000248 .LASF28
+     /tmp/ccCIZimm.s:3163   .debug_str:0000000000000472 .LASF22
+     /tmp/ccCIZimm.s:3113   .debug_str:00000000000002fe .LASF24
+     /tmp/ccCIZimm.s:3017   .debug_str:0000000000000022 .LASF25
+     /tmp/ccCIZimm.s:3167   .debug_str:0000000000000484 .LASF26
+     /tmp/ccCIZimm.s:3095   .debug_str:0000000000000275 .LASF27
+     /tmp/ccCIZimm.s:3225   .debug_str:0000000000000709 .LASF29
+     /tmp/ccCIZimm.s:3211   .debug_str:00000000000005db .LASF30
+     /tmp/ccCIZimm.s:3255   .debug_str:0000000000000815 .LASF31
+     /tmp/ccCIZimm.s:3241   .debug_str:00000000000007a7 .LASF32
+     /tmp/ccCIZimm.s:3067   .debug_str:000000000000017a .LASF33
+     /tmp/ccCIZimm.s:3115   .debug_str:0000000000000314 .LASF34
+     /tmp/ccCIZimm.s:3029   .debug_str:000000000000005e .LASF35
+     /tmp/ccCIZimm.s:3093   .debug_str:0000000000000266 .LASF36
+     /tmp/ccCIZimm.s:3251   .debug_str:00000000000007f5 .LASF37
+     /tmp/ccCIZimm.s:3191   .debug_str:000000000000052e .LASF38
+     /tmp/ccCIZimm.s:3083   .debug_str:0000000000000209 .LASF39
+     /tmp/ccCIZimm.s:3187   .debug_str:000000000000050d .LASF40
+     /tmp/ccCIZimm.s:3213   .debug_str:00000000000005e8 .LASF42
+     /tmp/ccCIZimm.s:3119   .debug_str:0000000000000334 .LASF41
+     /tmp/ccCIZimm.s:3085   .debug_str:0000000000000224 .LASF43
+     /tmp/ccCIZimm.s:3147   .debug_str:00000000000003e4 .LASF44
+     /tmp/ccCIZimm.s:3117   .debug_str:0000000000000321 .LASF45
+     /tmp/ccCIZimm.s:3243   .debug_str:00000000000007b4 .LASF46
+     /tmp/ccCIZimm.s:3207   .debug_str:00000000000005bb .LASF47
+     /tmp/ccCIZimm.s:3199   .debug_str:000000000000056b .LASF49
+     /tmp/ccCIZimm.s:3185   .debug_str:0000000000000500 .LASF51
+     /tmp/ccCIZimm.s:3195   .debug_str:0000000000000550 .LASF119
+     /tmp/ccCIZimm.s:3111   .debug_str:00000000000002ef .LASF53
+     /tmp/ccCIZimm.s:3109   .debug_str:00000000000002d5 .LASF55
+     /tmp/ccCIZimm.s:3103   .debug_str:00000000000002a4 .LASF56
+GAS LISTING /tmp/ccCIZimm.s 			page 17
 
 
-     /tmp/cc23l889.s:3077   .debug_str:00000000000001cd .LASF57
-     /tmp/cc23l889.s:3097   .debug_str:0000000000000280 .LASF58
-     /tmp/cc23l889.s:3011   .debug_str:0000000000000000 .LASF59
-     /tmp/cc23l889.s:3015   .debug_str:0000000000000018 .LASF60
-     /tmp/cc23l889.s:3099   .debug_str:0000000000000289 .LASF61
-     /tmp/cc23l889.s:3051   .debug_str:0000000000000116 .LASF62
-     /tmp/cc23l889.s:3153   .debug_str:000000000000041b .LASF63
-     /tmp/cc23l889.s:3075   .debug_str:00000000000001c5 .LASF64
-     /tmp/cc23l889.s:3037   .debug_str:00000000000000b9 .LASF65
-     /tmp/cc23l889.s:3043   .debug_str:00000000000000df .LASF120
-     /tmp/cc23l889.s:3201   .debug_str:000000000000057b .LASF121
-     /tmp/cc23l889.s:3023   .debug_str:0000000000000046 .LASF66
-     /tmp/cc23l889.s:3087   .debug_str:000000000000023d .LASF67
-     /tmp/cc23l889.s:3025   .debug_str:000000000000004b .LASF82
-     /tmp/cc23l889.s:3165   .debug_str:000000000000047d .LASF68
-     /tmp/cc23l889.s:3233   .debug_str:0000000000000761 .LASF69
-     /tmp/cc23l889.s:3253   .debug_str:0000000000000810 .LASF70
-     /tmp/cc23l889.s:3217   .debug_str:00000000000006c2 .LASF71
-     /tmp/cc23l889.s:3127   .debug_str:0000000000000365 .LASF72
-     /tmp/cc23l889.s:3179   .debug_str:00000000000004c9 .LASF98
-     /tmp/cc23l889.s:3247   .debug_str:00000000000007e6 .LASF73
-     /tmp/cc23l889.s:3183   .debug_str:00000000000004e9 .LASF74
-     /tmp/cc23l889.s:3141   .debug_str:00000000000003b0 .LASF75
-     /tmp/cc23l889.s:3061   .debug_str:0000000000000167 .LASF76
-     /tmp/cc23l889.s:3133   .debug_str:000000000000038e .LASF77
-     /tmp/cc23l889.s:3245   .debug_str:00000000000007c1 .LASF78
-     /tmp/cc23l889.s:3035   .debug_str:00000000000000a2 .LASF79
-     /tmp/cc23l889.s:3135   .debug_str:000000000000039b .LASF80
-     /tmp/cc23l889.s:3223   .debug_str:00000000000006f2 .LASF81
-     /tmp/cc23l889.s:3047   .debug_str:0000000000000100 .LASF83
-     /tmp/cc23l889.s:3137   .debug_str:00000000000003a5 .LASF84
-     /tmp/cc23l889.s:3155   .debug_str:0000000000000425 .LASF85
-     /tmp/cc23l889.s:3031   .debug_str:0000000000000077 .LASF86
-     /tmp/cc23l889.s:3197   .debug_str:0000000000000561 .LASF87
-     /tmp/cc23l889.s:3205   .debug_str:000000000000059a .LASF88
-     /tmp/cc23l889.s:3175   .debug_str:00000000000004bb .LASF89
-     /tmp/cc23l889.s:3079   .debug_str:00000000000001da .LASF90
-     /tmp/cc23l889.s:3027   .debug_str:0000000000000055 .LASF91
-     /tmp/cc23l889.s:3069   .debug_str:0000000000000193 .LASF92
-     /tmp/cc23l889.s:3229   .debug_str:0000000000000735 .LASF93
-     /tmp/cc23l889.s:3239   .debug_str:000000000000078b .LASF94
-     /tmp/cc23l889.s:3169   .debug_str:0000000000000498 .LASF95
-     /tmp/cc23l889.s:3073   .debug_str:00000000000001c0 .LASF96
-     /tmp/cc23l889.s:3105   .debug_str:00000000000002ac .LASF97
-     /tmp/cc23l889.s:3071   .debug_str:00000000000001ac .LASF99
-     /tmp/cc23l889.s:3045   .debug_str:00000000000000e8 .LASF100
-     /tmp/cc23l889.s:3021   .debug_str:0000000000000034 .LASF101
-     /tmp/cc23l889.s:3129   .debug_str:0000000000000384 .LASF102
-     /tmp/cc23l889.s:3221   .debug_str:00000000000006dd .LASF103
-     /tmp/cc23l889.s:3235   .debug_str:000000000000076e .LASF104
-     /tmp/cc23l889.s:327    .text:00000000000001b4 .LFB18
-     /tmp/cc23l889.s:435    .text:0000000000000258 .LFE18
-     /tmp/cc23l889.s:3177   .debug_str:00000000000004c4 .LASF107
-     /tmp/cc23l889.s:2698   .debug_loc:0000000000000000 .LLST12
-     /tmp/cc23l889.s:373    .text:00000000000001fc .LBB10
-     /tmp/cc23l889.s:410    .text:0000000000000234 .LBE10
-     /tmp/cc23l889.s:3237   .debug_str:0000000000000783 .LASF105
-GAS LISTING /tmp/cc23l889.s 			page 18
+     /tmp/ccCIZimm.s:3077   .debug_str:00000000000001cd .LASF57
+     /tmp/ccCIZimm.s:3097   .debug_str:0000000000000280 .LASF58
+     /tmp/ccCIZimm.s:3011   .debug_str:0000000000000000 .LASF59
+     /tmp/ccCIZimm.s:3015   .debug_str:0000000000000018 .LASF60
+     /tmp/ccCIZimm.s:3099   .debug_str:0000000000000289 .LASF61
+     /tmp/ccCIZimm.s:3051   .debug_str:0000000000000116 .LASF62
+     /tmp/ccCIZimm.s:3153   .debug_str:000000000000041b .LASF63
+     /tmp/ccCIZimm.s:3075   .debug_str:00000000000001c5 .LASF64
+     /tmp/ccCIZimm.s:3037   .debug_str:00000000000000b9 .LASF65
+     /tmp/ccCIZimm.s:3043   .debug_str:00000000000000df .LASF120
+     /tmp/ccCIZimm.s:3201   .debug_str:000000000000057b .LASF121
+     /tmp/ccCIZimm.s:3023   .debug_str:0000000000000046 .LASF66
+     /tmp/ccCIZimm.s:3087   .debug_str:000000000000023d .LASF67
+     /tmp/ccCIZimm.s:3025   .debug_str:000000000000004b .LASF82
+     /tmp/ccCIZimm.s:3165   .debug_str:000000000000047d .LASF68
+     /tmp/ccCIZimm.s:3233   .debug_str:0000000000000761 .LASF69
+     /tmp/ccCIZimm.s:3253   .debug_str:0000000000000810 .LASF70
+     /tmp/ccCIZimm.s:3217   .debug_str:00000000000006c2 .LASF71
+     /tmp/ccCIZimm.s:3127   .debug_str:0000000000000365 .LASF72
+     /tmp/ccCIZimm.s:3179   .debug_str:00000000000004c9 .LASF98
+     /tmp/ccCIZimm.s:3247   .debug_str:00000000000007e6 .LASF73
+     /tmp/ccCIZimm.s:3183   .debug_str:00000000000004e9 .LASF74
+     /tmp/ccCIZimm.s:3141   .debug_str:00000000000003b0 .LASF75
+     /tmp/ccCIZimm.s:3061   .debug_str:0000000000000167 .LASF76
+     /tmp/ccCIZimm.s:3133   .debug_str:000000000000038e .LASF77
+     /tmp/ccCIZimm.s:3245   .debug_str:00000000000007c1 .LASF78
+     /tmp/ccCIZimm.s:3035   .debug_str:00000000000000a2 .LASF79
+     /tmp/ccCIZimm.s:3135   .debug_str:000000000000039b .LASF80
+     /tmp/ccCIZimm.s:3223   .debug_str:00000000000006f2 .LASF81
+     /tmp/ccCIZimm.s:3047   .debug_str:0000000000000100 .LASF83
+     /tmp/ccCIZimm.s:3137   .debug_str:00000000000003a5 .LASF84
+     /tmp/ccCIZimm.s:3155   .debug_str:0000000000000425 .LASF85
+     /tmp/ccCIZimm.s:3031   .debug_str:0000000000000077 .LASF86
+     /tmp/ccCIZimm.s:3197   .debug_str:0000000000000561 .LASF87
+     /tmp/ccCIZimm.s:3205   .debug_str:000000000000059a .LASF88
+     /tmp/ccCIZimm.s:3175   .debug_str:00000000000004bb .LASF89
+     /tmp/ccCIZimm.s:3079   .debug_str:00000000000001da .LASF90
+     /tmp/ccCIZimm.s:3027   .debug_str:0000000000000055 .LASF91
+     /tmp/ccCIZimm.s:3069   .debug_str:0000000000000193 .LASF92
+     /tmp/ccCIZimm.s:3229   .debug_str:0000000000000735 .LASF93
+     /tmp/ccCIZimm.s:3239   .debug_str:000000000000078b .LASF94
+     /tmp/ccCIZimm.s:3169   .debug_str:0000000000000498 .LASF95
+     /tmp/ccCIZimm.s:3073   .debug_str:00000000000001c0 .LASF96
+     /tmp/ccCIZimm.s:3105   .debug_str:00000000000002ac .LASF97
+     /tmp/ccCIZimm.s:3071   .debug_str:00000000000001ac .LASF99
+     /tmp/ccCIZimm.s:3045   .debug_str:00000000000000e8 .LASF100
+     /tmp/ccCIZimm.s:3021   .debug_str:0000000000000034 .LASF101
+     /tmp/ccCIZimm.s:3129   .debug_str:0000000000000384 .LASF102
+     /tmp/ccCIZimm.s:3221   .debug_str:00000000000006dd .LASF103
+     /tmp/ccCIZimm.s:3235   .debug_str:000000000000076e .LASF104
+     /tmp/ccCIZimm.s:327    .text:00000000000001b4 .LFB18
+     /tmp/ccCIZimm.s:435    .text:0000000000000258 .LFE18
+     /tmp/ccCIZimm.s:3177   .debug_str:00000000000004c4 .LASF107
+     /tmp/ccCIZimm.s:2698   .debug_loc:0000000000000000 .LLST12
+     /tmp/ccCIZimm.s:373    .text:00000000000001fc .LBB10
+     /tmp/ccCIZimm.s:410    .text:0000000000000234 .LBE10
+     /tmp/ccCIZimm.s:3237   .debug_str:0000000000000783 .LASF105
+GAS LISTING /tmp/ccCIZimm.s 			page 18
 
 
-     /tmp/cc23l889.s:2720   .debug_loc:000000000000005f .LLST13
-     /tmp/cc23l889.s:3053   .debug_str:000000000000011c .LASF106
-     /tmp/cc23l889.s:2727   .debug_loc:0000000000000082 .LLST14
-     /tmp/cc23l889.s:386    .text:0000000000000208 .LBB11
-     /tmp/cc23l889.s:393    .text:000000000000020c .LBE11
-     /tmp/cc23l889.s:2734   .debug_loc:00000000000000a5 .LLST15
-     /tmp/cc23l889.s:2742   .debug_loc:00000000000000c9 .LLST16
-     /tmp/cc23l889.s:397    .text:0000000000000214 .LVL35
-     /tmp/cc23l889.s:401    .text:0000000000000220 .LVL36
-     /tmp/cc23l889.s:405    .text:0000000000000228 .LVL37
-     /tmp/cc23l889.s:409    .text:0000000000000234 .LVL38
-     /tmp/cc23l889.s:149    .text:00000000000000d4 .LFB17
-     /tmp/cc23l889.s:321    .text:00000000000001b4 .LFE17
-     /tmp/cc23l889.s:2749   .debug_loc:00000000000000ec .LLST3
-     /tmp/cc23l889.s:2790   .debug_loc:000000000000019a .LLST4
-     /tmp/cc23l889.s:3173   .debug_str:00000000000004b1 .LASF108
-     /tmp/cc23l889.s:2820   .debug_loc:000000000000021f .LLST5
-     /tmp/cc23l889.s:2845   .debug_loc:0000000000000281 .LLST6
-     /tmp/cc23l889.s:3131   .debug_str:0000000000000389 .LASF109
-     /tmp/cc23l889.s:2869   .debug_loc:00000000000002f1 .LLST7
-     /tmp/cc23l889.s:3249   .debug_str:00000000000007eb .LASF110
-     /tmp/cc23l889.s:2897   .debug_loc:0000000000000374 .LLST8
-     /tmp/cc23l889.s:3059   .debug_str:0000000000000162 .LASF111
-     /tmp/cc23l889.s:2916   .debug_loc:00000000000003d0 .LLST9
-     /tmp/cc23l889.s:241    .text:0000000000000164 .LBB8
-     /tmp/cc23l889.s:250    .text:000000000000016c .LBE8
-     /tmp/cc23l889.s:2931   .debug_loc:0000000000000419 .LLST10
-     /tmp/cc23l889.s:2939   .debug_loc:000000000000043d .LLST11
-     /tmp/cc23l889.s:218    .text:0000000000000144 .LVL16
-     /tmp/cc23l889.s:86     .text:0000000000000078 .LFB16
-     /tmp/cc23l889.s:143    .text:00000000000000d4 .LFE16
-     /tmp/cc23l889.s:2946   .debug_loc:0000000000000460 .LLST0
-     /tmp/cc23l889.s:2960   .debug_loc:0000000000000499 .LLST1
-     /tmp/cc23l889.s:2978   .debug_loc:00000000000004e5 .LLST2
-     /tmp/cc23l889.s:3065   .debug_str:0000000000000173 .LASF112
-     /tmp/cc23l889.s:109    .text:00000000000000a0 .LVL4
-     /tmp/cc23l889.s:113    .text:00000000000000ac .LVL5
-     /tmp/cc23l889.s:41     .text:000000000000001c .LFB15
-     /tmp/cc23l889.s:80     .text:0000000000000078 .LFE15
-     /tmp/cc23l889.s:3121   .debug_str:0000000000000342 .LASF113
-     /tmp/cc23l889.s:65     .text:0000000000000054 .LVL1
-     /tmp/cc23l889.s:3209   .debug_str:00000000000005c7 .LASF122
-     /tmp/cc23l889.s:10     .text:0000000000000000 .LFB13
-     /tmp/cc23l889.s:33     .text:000000000000001c .LFE13
-     /tmp/cc23l889.s:3139   .debug_str:00000000000003aa .LASF123
-     /tmp/cc23l889.s:330    .text:00000000000001b4 .LVL30
-     /tmp/cc23l889.s:361    .text:00000000000001ec .LVL31
-     /tmp/cc23l889.s:427    .text:000000000000024c .LVL40
-     /tmp/cc23l889.s:431    .text:0000000000000254 .LVL41
-     /tmp/cc23l889.s:375    .text:00000000000001fc .LVL32
-     /tmp/cc23l889.s:413    .text:0000000000000238 .LVL39
-     /tmp/cc23l889.s:384    .text:0000000000000208 .LVL33
-     /tmp/cc23l889.s:391    .text:000000000000020c .LVL34
-     /tmp/cc23l889.s:152    .text:00000000000000d4 .LVL8
-     /tmp/cc23l889.s:216    .text:000000000000013c .LVL15
-     /tmp/cc23l889.s:274    .text:000000000000018c .LVL22
-     /tmp/cc23l889.s:278    .text:0000000000000194 .LVL23
-GAS LISTING /tmp/cc23l889.s 			page 19
+     /tmp/ccCIZimm.s:2720   .debug_loc:000000000000005f .LLST13
+     /tmp/ccCIZimm.s:3053   .debug_str:000000000000011c .LASF106
+     /tmp/ccCIZimm.s:2727   .debug_loc:0000000000000082 .LLST14
+     /tmp/ccCIZimm.s:386    .text:0000000000000208 .LBB11
+     /tmp/ccCIZimm.s:393    .text:000000000000020c .LBE11
+     /tmp/ccCIZimm.s:2734   .debug_loc:00000000000000a5 .LLST15
+     /tmp/ccCIZimm.s:2742   .debug_loc:00000000000000c9 .LLST16
+     /tmp/ccCIZimm.s:397    .text:0000000000000214 .LVL35
+     /tmp/ccCIZimm.s:401    .text:0000000000000220 .LVL36
+     /tmp/ccCIZimm.s:405    .text:0000000000000228 .LVL37
+     /tmp/ccCIZimm.s:409    .text:0000000000000234 .LVL38
+     /tmp/ccCIZimm.s:149    .text:00000000000000d4 .LFB17
+     /tmp/ccCIZimm.s:321    .text:00000000000001b4 .LFE17
+     /tmp/ccCIZimm.s:2749   .debug_loc:00000000000000ec .LLST3
+     /tmp/ccCIZimm.s:2790   .debug_loc:000000000000019a .LLST4
+     /tmp/ccCIZimm.s:3173   .debug_str:00000000000004b1 .LASF108
+     /tmp/ccCIZimm.s:2820   .debug_loc:000000000000021f .LLST5
+     /tmp/ccCIZimm.s:2845   .debug_loc:0000000000000281 .LLST6
+     /tmp/ccCIZimm.s:3131   .debug_str:0000000000000389 .LASF109
+     /tmp/ccCIZimm.s:2869   .debug_loc:00000000000002f1 .LLST7
+     /tmp/ccCIZimm.s:3249   .debug_str:00000000000007eb .LASF110
+     /tmp/ccCIZimm.s:2897   .debug_loc:0000000000000374 .LLST8
+     /tmp/ccCIZimm.s:3059   .debug_str:0000000000000162 .LASF111
+     /tmp/ccCIZimm.s:2916   .debug_loc:00000000000003d0 .LLST9
+     /tmp/ccCIZimm.s:241    .text:0000000000000164 .LBB8
+     /tmp/ccCIZimm.s:250    .text:000000000000016c .LBE8
+     /tmp/ccCIZimm.s:2931   .debug_loc:0000000000000419 .LLST10
+     /tmp/ccCIZimm.s:2939   .debug_loc:000000000000043d .LLST11
+     /tmp/ccCIZimm.s:218    .text:0000000000000144 .LVL16
+     /tmp/ccCIZimm.s:86     .text:0000000000000078 .LFB16
+     /tmp/ccCIZimm.s:143    .text:00000000000000d4 .LFE16
+     /tmp/ccCIZimm.s:2946   .debug_loc:0000000000000460 .LLST0
+     /tmp/ccCIZimm.s:2960   .debug_loc:0000000000000499 .LLST1
+     /tmp/ccCIZimm.s:2978   .debug_loc:00000000000004e5 .LLST2
+     /tmp/ccCIZimm.s:3065   .debug_str:0000000000000173 .LASF112
+     /tmp/ccCIZimm.s:109    .text:00000000000000a0 .LVL4
+     /tmp/ccCIZimm.s:113    .text:00000000000000ac .LVL5
+     /tmp/ccCIZimm.s:41     .text:000000000000001c .LFB15
+     /tmp/ccCIZimm.s:80     .text:0000000000000078 .LFE15
+     /tmp/ccCIZimm.s:3121   .debug_str:0000000000000342 .LASF113
+     /tmp/ccCIZimm.s:65     .text:0000000000000054 .LVL1
+     /tmp/ccCIZimm.s:3209   .debug_str:00000000000005c7 .LASF122
+     /tmp/ccCIZimm.s:10     .text:0000000000000000 .LFB13
+     /tmp/ccCIZimm.s:33     .text:000000000000001c .LFE13
+     /tmp/ccCIZimm.s:3139   .debug_str:00000000000003aa .LASF123
+     /tmp/ccCIZimm.s:330    .text:00000000000001b4 .LVL30
+     /tmp/ccCIZimm.s:361    .text:00000000000001ec .LVL31
+     /tmp/ccCIZimm.s:427    .text:000000000000024c .LVL40
+     /tmp/ccCIZimm.s:431    .text:0000000000000254 .LVL41
+     /tmp/ccCIZimm.s:375    .text:00000000000001fc .LVL32
+     /tmp/ccCIZimm.s:413    .text:0000000000000238 .LVL39
+     /tmp/ccCIZimm.s:384    .text:0000000000000208 .LVL33
+     /tmp/ccCIZimm.s:391    .text:000000000000020c .LVL34
+     /tmp/ccCIZimm.s:152    .text:00000000000000d4 .LVL8
+     /tmp/ccCIZimm.s:216    .text:000000000000013c .LVL15
+     /tmp/ccCIZimm.s:274    .text:000000000000018c .LVL22
+     /tmp/ccCIZimm.s:278    .text:0000000000000194 .LVL23
+GAS LISTING /tmp/ccCIZimm.s 			page 19
 
 
-     /tmp/cc23l889.s:285    .text:000000000000019c .LVL24
-     /tmp/cc23l889.s:297    .text:00000000000001a0 .LVL25
-     /tmp/cc23l889.s:300    .text:00000000000001a4 .LVL26
-     /tmp/cc23l889.s:312    .text:00000000000001a8 .LVL27
-     /tmp/cc23l889.s:214    .text:0000000000000138 .LVL14
-     /tmp/cc23l889.s:271    .text:0000000000000188 .LVL21
-     /tmp/cc23l889.s:314    .text:00000000000001ac .LVL28
-     /tmp/cc23l889.s:212    .text:0000000000000134 .LVL13
-     /tmp/cc23l889.s:182    .text:0000000000000110 .LVL9
-     /tmp/cc23l889.s:198    .text:0000000000000124 .LVL11
-     /tmp/cc23l889.s:205    .text:000000000000012c .LVL12
-     /tmp/cc23l889.s:254    .text:0000000000000170 .LVL20
-     /tmp/cc23l889.s:186    .text:0000000000000114 .LVL10
-     /tmp/cc23l889.s:236    .text:0000000000000160 .LVL17
-     /tmp/cc23l889.s:318    .text:00000000000001b0 .LVL29
-     /tmp/cc23l889.s:240    .text:0000000000000164 .LVL18
-     /tmp/cc23l889.s:248    .text:000000000000016c .LVL19
-     /tmp/cc23l889.s:89     .text:0000000000000078 .LVL2
-     /tmp/cc23l889.s:138    .text:00000000000000cc .LVL7
-     /tmp/cc23l889.s:135    .text:00000000000000c8 .LVL6
-     /tmp/cc23l889.s:455    .debug_info:0000000000000000 .Ldebug_info0
+     /tmp/ccCIZimm.s:285    .text:000000000000019c .LVL24
+     /tmp/ccCIZimm.s:297    .text:00000000000001a0 .LVL25
+     /tmp/ccCIZimm.s:300    .text:00000000000001a4 .LVL26
+     /tmp/ccCIZimm.s:312    .text:00000000000001a8 .LVL27
+     /tmp/ccCIZimm.s:214    .text:0000000000000138 .LVL14
+     /tmp/ccCIZimm.s:271    .text:0000000000000188 .LVL21
+     /tmp/ccCIZimm.s:314    .text:00000000000001ac .LVL28
+     /tmp/ccCIZimm.s:212    .text:0000000000000134 .LVL13
+     /tmp/ccCIZimm.s:182    .text:0000000000000110 .LVL9
+     /tmp/ccCIZimm.s:198    .text:0000000000000124 .LVL11
+     /tmp/ccCIZimm.s:205    .text:000000000000012c .LVL12
+     /tmp/ccCIZimm.s:254    .text:0000000000000170 .LVL20
+     /tmp/ccCIZimm.s:186    .text:0000000000000114 .LVL10
+     /tmp/ccCIZimm.s:236    .text:0000000000000160 .LVL17
+     /tmp/ccCIZimm.s:318    .text:00000000000001b0 .LVL29
+     /tmp/ccCIZimm.s:240    .text:0000000000000164 .LVL18
+     /tmp/ccCIZimm.s:248    .text:000000000000016c .LVL19
+     /tmp/ccCIZimm.s:89     .text:0000000000000078 .LVL2
+     /tmp/ccCIZimm.s:138    .text:00000000000000cc .LVL7
+     /tmp/ccCIZimm.s:135    .text:00000000000000c8 .LVL6
+     /tmp/ccCIZimm.s:455    .debug_info:0000000000000000 .Ldebug_info0
 
 UNDEFINED SYMBOLS
 _ZN15MemoryAllocator11getInstanceEv

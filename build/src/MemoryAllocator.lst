@@ -1,4 +1,4 @@
-GAS LISTING /tmp/ccc8Z9H8.s 			page 1
+GAS LISTING /tmp/cc2fKxjs.s 			page 1
 
 
    1              		.file	"MemoryAllocator.cpp"
@@ -58,7 +58,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
   46 0040 67800000 		jr	ra
   47              		.cfi_endproc
   48              	.LFE1:
-GAS LISTING /tmp/ccc8Z9H8.s 			page 2
+GAS LISTING /tmp/cc2fKxjs.s 			page 2
 
 
   50              		.globl	_ZN15MemoryAllocatorC1Ev
@@ -118,7 +118,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
   90              		.cfi_def_cfa 2, 16
   91 0098 13010101 		addi	sp,sp,16
   92              		.cfi_def_cfa_offset 0
-GAS LISTING /tmp/ccc8Z9H8.s 			page 3
+GAS LISTING /tmp/cc2fKxjs.s 			page 3
 
 
   93 009c 67800000 		jr	ra
@@ -178,7 +178,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
   25:src/MemoryAllocator.cpp ****         current = current->next;
  139              		.loc 1 25 9
   24:src/MemoryAllocator.cpp ****         current = current->next;
-GAS LISTING /tmp/ccc8Z9H8.s 			page 4
+GAS LISTING /tmp/cc2fKxjs.s 			page 4
 
 
  140              		.loc 1 24 14 is_stmt 0
@@ -238,7 +238,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
  180              	.L16:
   39:src/MemoryAllocator.cpp **** 
   40:src/MemoryAllocator.cpp ****         current->size = totalSize;
-GAS LISTING /tmp/ccc8Z9H8.s 			page 5
+GAS LISTING /tmp/cc2fKxjs.s 			page 5
 
 
  181              		.loc 1 40 9 is_stmt 1
@@ -298,7 +298,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
   46:src/MemoryAllocator.cpp ****     }
  220              		.loc 1 46 36 is_stmt 0
  221 012c 83370500 		ld	a5,0(a0)
-GAS LISTING /tmp/ccc8Z9H8.s 			page 6
+GAS LISTING /tmp/cc2fKxjs.s 			page 6
 
 
  222              	.LVL18:
@@ -358,7 +358,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
  265              		.loc 1 59 5 is_stmt 1
  266              		.loc 1 59 16 is_stmt 0
  267 0160 83370500 		ld	a5,0(a0)
-GAS LISTING /tmp/ccc8Z9H8.s 			page 7
+GAS LISTING /tmp/cc2fKxjs.s 			page 7
 
 
  268              	.LVL25:
@@ -418,7 +418,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
  302              		.loc 1 77 44 discriminator 1
  303 0190 3385C600 		add	a0,a3,a2
  304              	.LVL29:
-GAS LISTING /tmp/ccc8Z9H8.s 			page 8
+GAS LISTING /tmp/cc2fKxjs.s 			page 8
 
 
  305              		.loc 1 77 28 discriminator 1
@@ -478,7 +478,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
   79:src/MemoryAllocator.cpp ****         block->next = current->next;
  342              		.loc 1 79 33 is_stmt 0
  343 01c4 03B58700 		ld	a0,8(a5)
-GAS LISTING /tmp/ccc8Z9H8.s 			page 9
+GAS LISTING /tmp/cc2fKxjs.s 			page 9
 
 
   79:src/MemoryAllocator.cpp ****         block->next = current->next;
@@ -538,7 +538,7 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
  386              		.set	.LANCHOR0,. + 0
  389              	_ZGVZN15MemoryAllocator11getInstanceEvE9allocator:
  390 0000 00000000 		.zero	8
-GAS LISTING /tmp/ccc8Z9H8.s 			page 10
+GAS LISTING /tmp/cc2fKxjs.s 			page 10
 
 
  390      00000000 
@@ -549,329 +549,329 @@ GAS LISTING /tmp/ccc8Z9H8.s 			page 1
  396              	.Letext0:
  397              		.file 2 "src/../h/../lib/hw.h"
  398              		.file 3 "src/../h/MemoryAllocator.hpp"
-GAS LISTING /tmp/ccc8Z9H8.s 			page 11
+GAS LISTING /tmp/cc2fKxjs.s 			page 11
 
 
 DEFINED SYMBOLS
                             *ABS*:0000000000000000 MemoryAllocator.cpp
-     /tmp/ccc8Z9H8.s:9      .text:0000000000000000 _ZN15MemoryAllocatorC2Ev
-     /tmp/ccc8Z9H8.s:13     .text:0000000000000000 .L0 
-     /tmp/ccc8Z9H8.s:15     .text:0000000000000000 .L0 
-     /tmp/ccc8Z9H8.s:16     .text:0000000000000004 .L0 
-     /tmp/ccc8Z9H8.s:18     .text:0000000000000008 .L0 
-     /tmp/ccc8Z9H8.s:20     .text:000000000000000c .L0 
-     /tmp/ccc8Z9H8.s:23     .text:000000000000000c .L0 
-     /tmp/ccc8Z9H8.s:24     .text:000000000000000c .L0 
-     /tmp/ccc8Z9H8.s:28     .text:000000000000001c .L0 
-     /tmp/ccc8Z9H8.s:29     .text:000000000000001c .L0 
-     /tmp/ccc8Z9H8.s:32     .text:0000000000000028 .L0 
-     /tmp/ccc8Z9H8.s:34     .text:000000000000002c .L0 
-     /tmp/ccc8Z9H8.s:36     .text:0000000000000030 .L0 
-     /tmp/ccc8Z9H8.s:38     .text:0000000000000034 .L0 
-     /tmp/ccc8Z9H8.s:41     .text:0000000000000038 .L0 
-     /tmp/ccc8Z9H8.s:42     .text:000000000000003c .L0 
-     /tmp/ccc8Z9H8.s:43     .text:000000000000003c .L0 
-     /tmp/ccc8Z9H8.s:45     .text:0000000000000040 .L0 
-     /tmp/ccc8Z9H8.s:47     .text:0000000000000044 .L0 
-     /tmp/ccc8Z9H8.s:9      .text:0000000000000000 _ZN15MemoryAllocatorC1Ev
-     /tmp/ccc8Z9H8.s:55     .text:0000000000000044 _ZN15MemoryAllocator11getInstanceEv
-     /tmp/ccc8Z9H8.s:58     .text:0000000000000044 .L0 
-     /tmp/ccc8Z9H8.s:59     .text:0000000000000044 .L0 
-     /tmp/ccc8Z9H8.s:60     .text:0000000000000044 .L0 
-     /tmp/ccc8Z9H8.s:61     .text:0000000000000044 .L0 
-     /tmp/ccc8Z9H8.s:64     .text:0000000000000050 .L0 
-     /tmp/ccc8Z9H8.s:65     .text:0000000000000050 .L0 
-     /tmp/ccc8Z9H8.s:69     .text:000000000000005c .L0 
-     /tmp/ccc8Z9H8.s:70     .text:0000000000000060 .L0 
-     /tmp/ccc8Z9H8.s:73     .text:0000000000000068 .L0 
-     /tmp/ccc8Z9H8.s:74     .text:0000000000000068 .L0 
-     /tmp/ccc8Z9H8.s:76     .text:000000000000006c .L0 
-     /tmp/ccc8Z9H8.s:78     .text:000000000000006c .L0 
-     /tmp/ccc8Z9H8.s:84     .text:0000000000000088 .L0 
-     /tmp/ccc8Z9H8.s:85     .text:0000000000000088 .L0 
-     /tmp/ccc8Z9H8.s:87     .text:0000000000000094 .L0 
-     /tmp/ccc8Z9H8.s:89     .text:0000000000000098 .L0 
-     /tmp/ccc8Z9H8.s:90     .text:0000000000000098 .L0 
-     /tmp/ccc8Z9H8.s:92     .text:000000000000009c .L0 
-     /tmp/ccc8Z9H8.s:94     .text:00000000000000a0 .L0 
-     /tmp/ccc8Z9H8.s:100    .text:00000000000000a0 _ZN15MemoryAllocator9mem_allocEm
-     /tmp/ccc8Z9H8.s:103    .text:00000000000000a0 .L0 
-     /tmp/ccc8Z9H8.s:105    .text:00000000000000a0 .L0 
-     /tmp/ccc8Z9H8.s:106    .text:00000000000000a4 .L0 
-     /tmp/ccc8Z9H8.s:108    .text:00000000000000a8 .L0 
-     /tmp/ccc8Z9H8.s:110    .text:00000000000000ac .L0 
-     /tmp/ccc8Z9H8.s:112    .text:00000000000000ac .L0 
-     /tmp/ccc8Z9H8.s:115    .text:00000000000000b4 .L0 
-     /tmp/ccc8Z9H8.s:116    .text:00000000000000b4 .L0 
-     /tmp/ccc8Z9H8.s:119    .text:00000000000000b8 .L0 
-     /tmp/ccc8Z9H8.s:120    .text:00000000000000b8 .L0 
-     /tmp/ccc8Z9H8.s:123    .text:00000000000000bc .L0 
-     /tmp/ccc8Z9H8.s:124    .text:00000000000000bc .L0 
-     /tmp/ccc8Z9H8.s:127    .text:00000000000000c0 .L0 
-     /tmp/ccc8Z9H8.s:131    .text:00000000000000c4 .L0 
-GAS LISTING /tmp/ccc8Z9H8.s 			page 12
+     /tmp/cc2fKxjs.s:9      .text:0000000000000000 _ZN15MemoryAllocatorC2Ev
+     /tmp/cc2fKxjs.s:13     .text:0000000000000000 .L0 
+     /tmp/cc2fKxjs.s:15     .text:0000000000000000 .L0 
+     /tmp/cc2fKxjs.s:16     .text:0000000000000004 .L0 
+     /tmp/cc2fKxjs.s:18     .text:0000000000000008 .L0 
+     /tmp/cc2fKxjs.s:20     .text:000000000000000c .L0 
+     /tmp/cc2fKxjs.s:23     .text:000000000000000c .L0 
+     /tmp/cc2fKxjs.s:24     .text:000000000000000c .L0 
+     /tmp/cc2fKxjs.s:28     .text:000000000000001c .L0 
+     /tmp/cc2fKxjs.s:29     .text:000000000000001c .L0 
+     /tmp/cc2fKxjs.s:32     .text:0000000000000028 .L0 
+     /tmp/cc2fKxjs.s:34     .text:000000000000002c .L0 
+     /tmp/cc2fKxjs.s:36     .text:0000000000000030 .L0 
+     /tmp/cc2fKxjs.s:38     .text:0000000000000034 .L0 
+     /tmp/cc2fKxjs.s:41     .text:0000000000000038 .L0 
+     /tmp/cc2fKxjs.s:42     .text:000000000000003c .L0 
+     /tmp/cc2fKxjs.s:43     .text:000000000000003c .L0 
+     /tmp/cc2fKxjs.s:45     .text:0000000000000040 .L0 
+     /tmp/cc2fKxjs.s:47     .text:0000000000000044 .L0 
+     /tmp/cc2fKxjs.s:9      .text:0000000000000000 _ZN15MemoryAllocatorC1Ev
+     /tmp/cc2fKxjs.s:55     .text:0000000000000044 _ZN15MemoryAllocator11getInstanceEv
+     /tmp/cc2fKxjs.s:58     .text:0000000000000044 .L0 
+     /tmp/cc2fKxjs.s:59     .text:0000000000000044 .L0 
+     /tmp/cc2fKxjs.s:60     .text:0000000000000044 .L0 
+     /tmp/cc2fKxjs.s:61     .text:0000000000000044 .L0 
+     /tmp/cc2fKxjs.s:64     .text:0000000000000050 .L0 
+     /tmp/cc2fKxjs.s:65     .text:0000000000000050 .L0 
+     /tmp/cc2fKxjs.s:69     .text:000000000000005c .L0 
+     /tmp/cc2fKxjs.s:70     .text:0000000000000060 .L0 
+     /tmp/cc2fKxjs.s:73     .text:0000000000000068 .L0 
+     /tmp/cc2fKxjs.s:74     .text:0000000000000068 .L0 
+     /tmp/cc2fKxjs.s:76     .text:000000000000006c .L0 
+     /tmp/cc2fKxjs.s:78     .text:000000000000006c .L0 
+     /tmp/cc2fKxjs.s:84     .text:0000000000000088 .L0 
+     /tmp/cc2fKxjs.s:85     .text:0000000000000088 .L0 
+     /tmp/cc2fKxjs.s:87     .text:0000000000000094 .L0 
+     /tmp/cc2fKxjs.s:89     .text:0000000000000098 .L0 
+     /tmp/cc2fKxjs.s:90     .text:0000000000000098 .L0 
+     /tmp/cc2fKxjs.s:92     .text:000000000000009c .L0 
+     /tmp/cc2fKxjs.s:94     .text:00000000000000a0 .L0 
+     /tmp/cc2fKxjs.s:100    .text:00000000000000a0 _ZN15MemoryAllocator9mem_allocEm
+     /tmp/cc2fKxjs.s:103    .text:00000000000000a0 .L0 
+     /tmp/cc2fKxjs.s:105    .text:00000000000000a0 .L0 
+     /tmp/cc2fKxjs.s:106    .text:00000000000000a4 .L0 
+     /tmp/cc2fKxjs.s:108    .text:00000000000000a8 .L0 
+     /tmp/cc2fKxjs.s:110    .text:00000000000000ac .L0 
+     /tmp/cc2fKxjs.s:112    .text:00000000000000ac .L0 
+     /tmp/cc2fKxjs.s:115    .text:00000000000000b4 .L0 
+     /tmp/cc2fKxjs.s:116    .text:00000000000000b4 .L0 
+     /tmp/cc2fKxjs.s:119    .text:00000000000000b8 .L0 
+     /tmp/cc2fKxjs.s:120    .text:00000000000000b8 .L0 
+     /tmp/cc2fKxjs.s:123    .text:00000000000000bc .L0 
+     /tmp/cc2fKxjs.s:124    .text:00000000000000bc .L0 
+     /tmp/cc2fKxjs.s:127    .text:00000000000000c0 .L0 
+     /tmp/cc2fKxjs.s:131    .text:00000000000000c4 .L0 
+GAS LISTING /tmp/cc2fKxjs.s 			page 12
 
 
-     /tmp/ccc8Z9H8.s:132    .text:00000000000000c4 .L0 
-     /tmp/ccc8Z9H8.s:134    .text:00000000000000c8 .L0 
-     /tmp/ccc8Z9H8.s:136    .text:00000000000000cc .L0 
-     /tmp/ccc8Z9H8.s:139    .text:00000000000000d0 .L0 
-     /tmp/ccc8Z9H8.s:140    .text:00000000000000d0 .L0 
-     /tmp/ccc8Z9H8.s:141    .text:00000000000000d0 .L0 
-     /tmp/ccc8Z9H8.s:143    .text:00000000000000d4 .L0 
-     /tmp/ccc8Z9H8.s:146    .text:00000000000000d8 .L0 
-     /tmp/ccc8Z9H8.s:149    .text:00000000000000dc .L0 
-     /tmp/ccc8Z9H8.s:151    .text:00000000000000e0 .L0 
-     /tmp/ccc8Z9H8.s:152    .text:00000000000000e0 .L0 
-     /tmp/ccc8Z9H8.s:154    .text:00000000000000e4 .L0 
-     /tmp/ccc8Z9H8.s:158    .text:00000000000000e8 .L0 
-     /tmp/ccc8Z9H8.s:162    .text:00000000000000f0 .L0 
-     /tmp/ccc8Z9H8.s:163    .text:00000000000000f0 .L0 
-     /tmp/ccc8Z9H8.s:166    .text:00000000000000f4 .L0 
-     /tmp/ccc8Z9H8.s:167    .text:00000000000000f4 .L0 
-     /tmp/ccc8Z9H8.s:169    .text:00000000000000f8 .L0 
-     /tmp/ccc8Z9H8.s:170    .text:00000000000000f8 .L0 
-     /tmp/ccc8Z9H8.s:173    .text:00000000000000fc .L0 
-     /tmp/ccc8Z9H8.s:175    .text:0000000000000100 .L0 
-     /tmp/ccc8Z9H8.s:177    .text:0000000000000104 .L0 
-     /tmp/ccc8Z9H8.s:178    .text:0000000000000104 .L0 
-     /tmp/ccc8Z9H8.s:182    .text:0000000000000108 .L0 
-     /tmp/ccc8Z9H8.s:183    .text:0000000000000108 .L0 
-     /tmp/ccc8Z9H8.s:189    .text:000000000000010c .L0 
-     /tmp/ccc8Z9H8.s:190    .text:000000000000010c .L0 
-     /tmp/ccc8Z9H8.s:192    .text:0000000000000110 .L0 
-     /tmp/ccc8Z9H8.s:193    .text:0000000000000110 .L0 
-     /tmp/ccc8Z9H8.s:197    .text:0000000000000114 .L0 
-     /tmp/ccc8Z9H8.s:198    .text:0000000000000118 .L0 
-     /tmp/ccc8Z9H8.s:199    .text:0000000000000118 .L0 
-     /tmp/ccc8Z9H8.s:200    .text:0000000000000118 .L0 
-     /tmp/ccc8Z9H8.s:202    .text:000000000000011c .L0 
-     /tmp/ccc8Z9H8.s:206    .text:0000000000000120 .L0 
-     /tmp/ccc8Z9H8.s:210    .text:0000000000000120 .L0 
-     /tmp/ccc8Z9H8.s:211    .text:0000000000000120 .L0 
-     /tmp/ccc8Z9H8.s:218    .text:0000000000000128 .L0 
-     /tmp/ccc8Z9H8.s:220    .text:000000000000012c .L0 
-     /tmp/ccc8Z9H8.s:221    .text:000000000000012c .L0 
-     /tmp/ccc8Z9H8.s:224    .text:0000000000000130 .L0 
-     /tmp/ccc8Z9H8.s:229    .text:0000000000000138 .L0 
-     /tmp/ccc8Z9H8.s:230    .text:0000000000000138 .L0 
-     /tmp/ccc8Z9H8.s:233    .text:000000000000013c .L0 
-     /tmp/ccc8Z9H8.s:239    .text:0000000000000144 .L0 
-     /tmp/ccc8Z9H8.s:242    .text:000000000000014c .L0 
-     /tmp/ccc8Z9H8.s:248    .text:000000000000014c _ZN15MemoryAllocator8mem_freeEPv
-     /tmp/ccc8Z9H8.s:251    .text:000000000000014c .L0 
-     /tmp/ccc8Z9H8.s:253    .text:000000000000014c .L0 
-     /tmp/ccc8Z9H8.s:254    .text:0000000000000150 .L0 
-     /tmp/ccc8Z9H8.s:256    .text:0000000000000154 .L0 
-     /tmp/ccc8Z9H8.s:258    .text:0000000000000158 .L0 
-     /tmp/ccc8Z9H8.s:260    .text:0000000000000158 .L0 
-     /tmp/ccc8Z9H8.s:262    .text:000000000000015c .L0 
-     /tmp/ccc8Z9H8.s:263    .text:000000000000015c .L0 
-     /tmp/ccc8Z9H8.s:266    .text:0000000000000160 .L0 
-     /tmp/ccc8Z9H8.s:267    .text:0000000000000160 .L0 
-GAS LISTING /tmp/ccc8Z9H8.s 			page 13
+     /tmp/cc2fKxjs.s:132    .text:00000000000000c4 .L0 
+     /tmp/cc2fKxjs.s:134    .text:00000000000000c8 .L0 
+     /tmp/cc2fKxjs.s:136    .text:00000000000000cc .L0 
+     /tmp/cc2fKxjs.s:139    .text:00000000000000d0 .L0 
+     /tmp/cc2fKxjs.s:140    .text:00000000000000d0 .L0 
+     /tmp/cc2fKxjs.s:141    .text:00000000000000d0 .L0 
+     /tmp/cc2fKxjs.s:143    .text:00000000000000d4 .L0 
+     /tmp/cc2fKxjs.s:146    .text:00000000000000d8 .L0 
+     /tmp/cc2fKxjs.s:149    .text:00000000000000dc .L0 
+     /tmp/cc2fKxjs.s:151    .text:00000000000000e0 .L0 
+     /tmp/cc2fKxjs.s:152    .text:00000000000000e0 .L0 
+     /tmp/cc2fKxjs.s:154    .text:00000000000000e4 .L0 
+     /tmp/cc2fKxjs.s:158    .text:00000000000000e8 .L0 
+     /tmp/cc2fKxjs.s:162    .text:00000000000000f0 .L0 
+     /tmp/cc2fKxjs.s:163    .text:00000000000000f0 .L0 
+     /tmp/cc2fKxjs.s:166    .text:00000000000000f4 .L0 
+     /tmp/cc2fKxjs.s:167    .text:00000000000000f4 .L0 
+     /tmp/cc2fKxjs.s:169    .text:00000000000000f8 .L0 
+     /tmp/cc2fKxjs.s:170    .text:00000000000000f8 .L0 
+     /tmp/cc2fKxjs.s:173    .text:00000000000000fc .L0 
+     /tmp/cc2fKxjs.s:175    .text:0000000000000100 .L0 
+     /tmp/cc2fKxjs.s:177    .text:0000000000000104 .L0 
+     /tmp/cc2fKxjs.s:178    .text:0000000000000104 .L0 
+     /tmp/cc2fKxjs.s:182    .text:0000000000000108 .L0 
+     /tmp/cc2fKxjs.s:183    .text:0000000000000108 .L0 
+     /tmp/cc2fKxjs.s:189    .text:000000000000010c .L0 
+     /tmp/cc2fKxjs.s:190    .text:000000000000010c .L0 
+     /tmp/cc2fKxjs.s:192    .text:0000000000000110 .L0 
+     /tmp/cc2fKxjs.s:193    .text:0000000000000110 .L0 
+     /tmp/cc2fKxjs.s:197    .text:0000000000000114 .L0 
+     /tmp/cc2fKxjs.s:198    .text:0000000000000118 .L0 
+     /tmp/cc2fKxjs.s:199    .text:0000000000000118 .L0 
+     /tmp/cc2fKxjs.s:200    .text:0000000000000118 .L0 
+     /tmp/cc2fKxjs.s:202    .text:000000000000011c .L0 
+     /tmp/cc2fKxjs.s:206    .text:0000000000000120 .L0 
+     /tmp/cc2fKxjs.s:210    .text:0000000000000120 .L0 
+     /tmp/cc2fKxjs.s:211    .text:0000000000000120 .L0 
+     /tmp/cc2fKxjs.s:218    .text:0000000000000128 .L0 
+     /tmp/cc2fKxjs.s:220    .text:000000000000012c .L0 
+     /tmp/cc2fKxjs.s:221    .text:000000000000012c .L0 
+     /tmp/cc2fKxjs.s:224    .text:0000000000000130 .L0 
+     /tmp/cc2fKxjs.s:229    .text:0000000000000138 .L0 
+     /tmp/cc2fKxjs.s:230    .text:0000000000000138 .L0 
+     /tmp/cc2fKxjs.s:233    .text:000000000000013c .L0 
+     /tmp/cc2fKxjs.s:239    .text:0000000000000144 .L0 
+     /tmp/cc2fKxjs.s:242    .text:000000000000014c .L0 
+     /tmp/cc2fKxjs.s:248    .text:000000000000014c _ZN15MemoryAllocator8mem_freeEPv
+     /tmp/cc2fKxjs.s:251    .text:000000000000014c .L0 
+     /tmp/cc2fKxjs.s:253    .text:000000000000014c .L0 
+     /tmp/cc2fKxjs.s:254    .text:0000000000000150 .L0 
+     /tmp/cc2fKxjs.s:256    .text:0000000000000154 .L0 
+     /tmp/cc2fKxjs.s:258    .text:0000000000000158 .L0 
+     /tmp/cc2fKxjs.s:260    .text:0000000000000158 .L0 
+     /tmp/cc2fKxjs.s:262    .text:000000000000015c .L0 
+     /tmp/cc2fKxjs.s:263    .text:000000000000015c .L0 
+     /tmp/cc2fKxjs.s:266    .text:0000000000000160 .L0 
+     /tmp/cc2fKxjs.s:267    .text:0000000000000160 .L0 
+GAS LISTING /tmp/cc2fKxjs.s 			page 13
 
 
-     /tmp/ccc8Z9H8.s:270    .text:0000000000000164 .L0 
-     /tmp/ccc8Z9H8.s:274    .text:0000000000000168 .L0 
-     /tmp/ccc8Z9H8.s:275    .text:0000000000000168 .L0 
-     /tmp/ccc8Z9H8.s:277    .text:000000000000016c .L0 
-     /tmp/ccc8Z9H8.s:280    .text:0000000000000170 .L0 
-     /tmp/ccc8Z9H8.s:281    .text:0000000000000170 .L0 
-     /tmp/ccc8Z9H8.s:282    .text:0000000000000170 .L0 
-     /tmp/ccc8Z9H8.s:284    .text:0000000000000174 .L0 
-     /tmp/ccc8Z9H8.s:287    .text:0000000000000178 .L0 
-     /tmp/ccc8Z9H8.s:290    .text:000000000000017c .L0 
-     /tmp/ccc8Z9H8.s:292    .text:0000000000000180 .L0 
-     /tmp/ccc8Z9H8.s:293    .text:0000000000000180 .L0 
-     /tmp/ccc8Z9H8.s:295    .text:0000000000000184 .L0 
-     /tmp/ccc8Z9H8.s:296    .text:0000000000000184 .L0 
-     /tmp/ccc8Z9H8.s:299    .text:0000000000000188 .L0 
-     /tmp/ccc8Z9H8.s:301    .text:000000000000018c .L0 
-     /tmp/ccc8Z9H8.s:303    .text:0000000000000190 .L0 
-     /tmp/ccc8Z9H8.s:306    .text:0000000000000194 .L0 
-     /tmp/ccc8Z9H8.s:310    .text:0000000000000198 .L0 
-     /tmp/ccc8Z9H8.s:312    .text:000000000000019c .L0 
-     /tmp/ccc8Z9H8.s:314    .text:00000000000001a0 .L0 
-     /tmp/ccc8Z9H8.s:316    .text:00000000000001a4 .L0 
-     /tmp/ccc8Z9H8.s:318    .text:00000000000001a8 .L0 
-     /tmp/ccc8Z9H8.s:322    .text:00000000000001ac .L0 
-     /tmp/ccc8Z9H8.s:323    .text:00000000000001b0 .L0 
-     /tmp/ccc8Z9H8.s:324    .text:00000000000001b0 .L0 
-     /tmp/ccc8Z9H8.s:325    .text:00000000000001b0 .L0 
-     /tmp/ccc8Z9H8.s:327    .text:00000000000001b4 .L0 
-     /tmp/ccc8Z9H8.s:331    .text:00000000000001b8 .L0 
-     /tmp/ccc8Z9H8.s:333    .text:00000000000001b8 .L0 
-     /tmp/ccc8Z9H8.s:334    .text:00000000000001b8 .L0 
-     /tmp/ccc8Z9H8.s:336    .text:00000000000001bc .L0 
-     /tmp/ccc8Z9H8.s:337    .text:00000000000001bc .L0 
-     /tmp/ccc8Z9H8.s:342    .text:00000000000001c4 .L0 
-     /tmp/ccc8Z9H8.s:343    .text:00000000000001c4 .L0 
-     /tmp/ccc8Z9H8.s:345    .text:00000000000001c8 .L0 
-     /tmp/ccc8Z9H8.s:348    .text:00000000000001d0 .L0 
-     /tmp/ccc8Z9H8.s:349    .text:00000000000001d0 .L0 
-     /tmp/ccc8Z9H8.s:352    .text:00000000000001d4 .L0 
-     /tmp/ccc8Z9H8.s:356    .text:00000000000001dc .L0 
-     /tmp/ccc8Z9H8.s:357    .text:00000000000001dc .L0 
-     /tmp/ccc8Z9H8.s:360    .text:00000000000001e0 .L0 
-     /tmp/ccc8Z9H8.s:363    .text:00000000000001e8 .L0 
-     /tmp/ccc8Z9H8.s:364    .text:00000000000001e8 .L0 
-     /tmp/ccc8Z9H8.s:366    .text:00000000000001ec .L0 
-     /tmp/ccc8Z9H8.s:368    .text:00000000000001f0 .L0 
-     /tmp/ccc8Z9H8.s:373    .text:00000000000001f8 .L0 
-     /tmp/ccc8Z9H8.s:379    .text:0000000000000200 .L0 
-     /tmp/ccc8Z9H8.s:381    .text:0000000000000208 .L0 
-     /tmp/ccc8Z9H8.s:386    .bss:0000000000000000 .LANCHOR0
-     /tmp/ccc8Z9H8.s:389    .bss:0000000000000000 _ZGVZN15MemoryAllocator11getInstanceEvE9allocator
-     /tmp/ccc8Z9H8.s:393    .bss:0000000000000008 _ZZN15MemoryAllocator11getInstanceEvE9allocator
-     /tmp/ccc8Z9H8.s:399    .text:0000000000000208 .L0 
-     /tmp/ccc8Z9H8.s:24     .text:000000000000000c .L0 
-     /tmp/ccc8Z9H8.s:29     .text:000000000000001c .L0 
-     /tmp/ccc8Z9H8.s:61     .text:0000000000000044 .L0 
-     /tmp/ccc8Z9H8.s:65     .text:0000000000000050 .L0 
-GAS LISTING /tmp/ccc8Z9H8.s 			page 14
+     /tmp/cc2fKxjs.s:270    .text:0000000000000164 .L0 
+     /tmp/cc2fKxjs.s:274    .text:0000000000000168 .L0 
+     /tmp/cc2fKxjs.s:275    .text:0000000000000168 .L0 
+     /tmp/cc2fKxjs.s:277    .text:000000000000016c .L0 
+     /tmp/cc2fKxjs.s:280    .text:0000000000000170 .L0 
+     /tmp/cc2fKxjs.s:281    .text:0000000000000170 .L0 
+     /tmp/cc2fKxjs.s:282    .text:0000000000000170 .L0 
+     /tmp/cc2fKxjs.s:284    .text:0000000000000174 .L0 
+     /tmp/cc2fKxjs.s:287    .text:0000000000000178 .L0 
+     /tmp/cc2fKxjs.s:290    .text:000000000000017c .L0 
+     /tmp/cc2fKxjs.s:292    .text:0000000000000180 .L0 
+     /tmp/cc2fKxjs.s:293    .text:0000000000000180 .L0 
+     /tmp/cc2fKxjs.s:295    .text:0000000000000184 .L0 
+     /tmp/cc2fKxjs.s:296    .text:0000000000000184 .L0 
+     /tmp/cc2fKxjs.s:299    .text:0000000000000188 .L0 
+     /tmp/cc2fKxjs.s:301    .text:000000000000018c .L0 
+     /tmp/cc2fKxjs.s:303    .text:0000000000000190 .L0 
+     /tmp/cc2fKxjs.s:306    .text:0000000000000194 .L0 
+     /tmp/cc2fKxjs.s:310    .text:0000000000000198 .L0 
+     /tmp/cc2fKxjs.s:312    .text:000000000000019c .L0 
+     /tmp/cc2fKxjs.s:314    .text:00000000000001a0 .L0 
+     /tmp/cc2fKxjs.s:316    .text:00000000000001a4 .L0 
+     /tmp/cc2fKxjs.s:318    .text:00000000000001a8 .L0 
+     /tmp/cc2fKxjs.s:322    .text:00000000000001ac .L0 
+     /tmp/cc2fKxjs.s:323    .text:00000000000001b0 .L0 
+     /tmp/cc2fKxjs.s:324    .text:00000000000001b0 .L0 
+     /tmp/cc2fKxjs.s:325    .text:00000000000001b0 .L0 
+     /tmp/cc2fKxjs.s:327    .text:00000000000001b4 .L0 
+     /tmp/cc2fKxjs.s:331    .text:00000000000001b8 .L0 
+     /tmp/cc2fKxjs.s:333    .text:00000000000001b8 .L0 
+     /tmp/cc2fKxjs.s:334    .text:00000000000001b8 .L0 
+     /tmp/cc2fKxjs.s:336    .text:00000000000001bc .L0 
+     /tmp/cc2fKxjs.s:337    .text:00000000000001bc .L0 
+     /tmp/cc2fKxjs.s:342    .text:00000000000001c4 .L0 
+     /tmp/cc2fKxjs.s:343    .text:00000000000001c4 .L0 
+     /tmp/cc2fKxjs.s:345    .text:00000000000001c8 .L0 
+     /tmp/cc2fKxjs.s:348    .text:00000000000001d0 .L0 
+     /tmp/cc2fKxjs.s:349    .text:00000000000001d0 .L0 
+     /tmp/cc2fKxjs.s:352    .text:00000000000001d4 .L0 
+     /tmp/cc2fKxjs.s:356    .text:00000000000001dc .L0 
+     /tmp/cc2fKxjs.s:357    .text:00000000000001dc .L0 
+     /tmp/cc2fKxjs.s:360    .text:00000000000001e0 .L0 
+     /tmp/cc2fKxjs.s:363    .text:00000000000001e8 .L0 
+     /tmp/cc2fKxjs.s:364    .text:00000000000001e8 .L0 
+     /tmp/cc2fKxjs.s:366    .text:00000000000001ec .L0 
+     /tmp/cc2fKxjs.s:368    .text:00000000000001f0 .L0 
+     /tmp/cc2fKxjs.s:373    .text:00000000000001f8 .L0 
+     /tmp/cc2fKxjs.s:379    .text:0000000000000200 .L0 
+     /tmp/cc2fKxjs.s:381    .text:0000000000000208 .L0 
+     /tmp/cc2fKxjs.s:386    .bss:0000000000000000 .LANCHOR0
+     /tmp/cc2fKxjs.s:389    .bss:0000000000000000 _ZGVZN15MemoryAllocator11getInstanceEvE9allocator
+     /tmp/cc2fKxjs.s:393    .bss:0000000000000008 _ZZN15MemoryAllocator11getInstanceEvE9allocator
+     /tmp/cc2fKxjs.s:399    .text:0000000000000208 .L0 
+     /tmp/cc2fKxjs.s:24     .text:000000000000000c .L0 
+     /tmp/cc2fKxjs.s:29     .text:000000000000001c .L0 
+     /tmp/cc2fKxjs.s:61     .text:0000000000000044 .L0 
+     /tmp/cc2fKxjs.s:65     .text:0000000000000050 .L0 
+GAS LISTING /tmp/cc2fKxjs.s 			page 14
 
 
-     /tmp/ccc8Z9H8.s:78     .text:000000000000006c .L0 
-     /tmp/ccc8Z9H8.s:82     .text:0000000000000080 .L0 
-     /tmp/ccc8Z9H8.s:85     .text:0000000000000088 .L0 
-     /tmp/ccc8Z9H8.s:67     .text:000000000000005c .L9
-     /tmp/ccc8Z9H8.s:236    .text:0000000000000144 .L19
-     /tmp/ccc8Z9H8.s:147    .text:00000000000000dc .L12
-     /tmp/ccc8Z9H8.s:129    .text:00000000000000c4 .L13
-     /tmp/ccc8Z9H8.s:195    .text:0000000000000114 .L10
-     /tmp/ccc8Z9H8.s:215    .text:0000000000000128 .L14
-     /tmp/ccc8Z9H8.s:205    .text:0000000000000120 .L21
-     /tmp/ccc8Z9H8.s:180    .text:0000000000000108 .L16
-     /tmp/ccc8Z9H8.s:227    .text:0000000000000138 .L22
-     /tmp/ccc8Z9H8.s:185    .text:000000000000010c .L17
-     /tmp/ccc8Z9H8.s:371    .text:00000000000001f8 .L30
-     /tmp/ccc8Z9H8.s:288    .text:000000000000017c .L25
-     /tmp/ccc8Z9H8.s:272    .text:0000000000000168 .L26
-     /tmp/ccc8Z9H8.s:330    .text:00000000000001b8 .L34
-     /tmp/ccc8Z9H8.s:308    .text:0000000000000198 .L29
-     /tmp/ccc8Z9H8.s:340    .text:00000000000001c4 .L35
-     /tmp/ccc8Z9H8.s:377    .text:0000000000000200 .L31
-     /tmp/ccc8Z9H8.s:354    .text:00000000000001dc .L36
-     /tmp/ccc8Z9H8.s:297    .text:0000000000000188 .L28
-     /tmp/ccc8Z9H8.s:320    .text:00000000000001ac .L24
-     /tmp/ccc8Z9H8.s:817    .debug_abbrev:0000000000000000 .Ldebug_abbrev0
-     /tmp/ccc8Z9H8.s:1743   .debug_str:000000000000014a .LASF36
-     /tmp/ccc8Z9H8.s:1759   .debug_str:000000000000028f .LASF37
-     /tmp/ccc8Z9H8.s:1765   .debug_str:00000000000002c0 .LASF38
-     /tmp/ccc8Z9H8.s:5      .text:0000000000000000 .Ltext0
-     /tmp/ccc8Z9H8.s:396    .text:0000000000000208 .Letext0
-     /tmp/ccc8Z9H8.s:1699   .debug_line:0000000000000000 .Ldebug_line0
-     /tmp/ccc8Z9H8.s:1747   .debug_str:0000000000000227 .LASF0
-     /tmp/ccc8Z9H8.s:1737   .debug_str:0000000000000112 .LASF1
-     /tmp/ccc8Z9H8.s:1729   .debug_str:00000000000000d1 .LASF2
-     /tmp/ccc8Z9H8.s:1713   .debug_str:0000000000000046 .LASF4
-     /tmp/ccc8Z9H8.s:1735   .debug_str:0000000000000100 .LASF3
-     /tmp/ccc8Z9H8.s:1705   .debug_str:0000000000000023 .LASF5
-     /tmp/ccc8Z9H8.s:1701   .debug_str:0000000000000000 .LASF6
-     /tmp/ccc8Z9H8.s:1721   .debug_str:0000000000000088 .LASF7
-     /tmp/ccc8Z9H8.s:1751   .debug_str:0000000000000258 .LASF8
-     /tmp/ccc8Z9H8.s:1711   .debug_str:0000000000000038 .LASF9
-     /tmp/ccc8Z9H8.s:1787   .debug_str:0000000000000358 .LASF10
-     /tmp/ccc8Z9H8.s:1725   .debug_str:00000000000000a1 .LASF11
-     /tmp/ccc8Z9H8.s:1775   .debug_str:0000000000000320 .LASF12
-     /tmp/ccc8Z9H8.s:1761   .debug_str:00000000000002a7 .LASF13
-     /tmp/ccc8Z9H8.s:1739   .debug_str:0000000000000125 .LASF14
-     /tmp/ccc8Z9H8.s:1719   .debug_str:0000000000000072 .LASF15
-     /tmp/ccc8Z9H8.s:1755   .debug_str:000000000000026d .LASF16
-     /tmp/ccc8Z9H8.s:1769   .debug_str:00000000000002ed .LASF39
-     /tmp/ccc8Z9H8.s:1707   .debug_str:000000000000002a .LASF17
-     /tmp/ccc8Z9H8.s:1783   .debug_str:000000000000034e .LASF18
-     /tmp/ccc8Z9H8.s:1703   .debug_str:0000000000000013 .LASF24
-     /tmp/ccc8Z9H8.s:1757   .debug_str:0000000000000283 .LASF40
-     /tmp/ccc8Z9H8.s:1749   .debug_str:0000000000000234 .LASF41
-     /tmp/ccc8Z9H8.s:1779   .debug_str:000000000000033a .LASF19
-     /tmp/ccc8Z9H8.s:1773   .debug_str:00000000000002ff .LASF21
-     /tmp/ccc8Z9H8.s:1763   .debug_str:00000000000002b7 .LASF20
-     /tmp/ccc8Z9H8.s:1727   .debug_str:00000000000000b0 .LASF22
-GAS LISTING /tmp/ccc8Z9H8.s 			page 15
+     /tmp/cc2fKxjs.s:78     .text:000000000000006c .L0 
+     /tmp/cc2fKxjs.s:82     .text:0000000000000080 .L0 
+     /tmp/cc2fKxjs.s:85     .text:0000000000000088 .L0 
+     /tmp/cc2fKxjs.s:67     .text:000000000000005c .L9
+     /tmp/cc2fKxjs.s:236    .text:0000000000000144 .L19
+     /tmp/cc2fKxjs.s:147    .text:00000000000000dc .L12
+     /tmp/cc2fKxjs.s:129    .text:00000000000000c4 .L13
+     /tmp/cc2fKxjs.s:195    .text:0000000000000114 .L10
+     /tmp/cc2fKxjs.s:215    .text:0000000000000128 .L14
+     /tmp/cc2fKxjs.s:205    .text:0000000000000120 .L21
+     /tmp/cc2fKxjs.s:180    .text:0000000000000108 .L16
+     /tmp/cc2fKxjs.s:227    .text:0000000000000138 .L22
+     /tmp/cc2fKxjs.s:185    .text:000000000000010c .L17
+     /tmp/cc2fKxjs.s:371    .text:00000000000001f8 .L30
+     /tmp/cc2fKxjs.s:288    .text:000000000000017c .L25
+     /tmp/cc2fKxjs.s:272    .text:0000000000000168 .L26
+     /tmp/cc2fKxjs.s:330    .text:00000000000001b8 .L34
+     /tmp/cc2fKxjs.s:308    .text:0000000000000198 .L29
+     /tmp/cc2fKxjs.s:340    .text:00000000000001c4 .L35
+     /tmp/cc2fKxjs.s:377    .text:0000000000000200 .L31
+     /tmp/cc2fKxjs.s:354    .text:00000000000001dc .L36
+     /tmp/cc2fKxjs.s:297    .text:0000000000000188 .L28
+     /tmp/cc2fKxjs.s:320    .text:00000000000001ac .L24
+     /tmp/cc2fKxjs.s:817    .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/cc2fKxjs.s:1743   .debug_str:000000000000014a .LASF36
+     /tmp/cc2fKxjs.s:1759   .debug_str:000000000000028f .LASF37
+     /tmp/cc2fKxjs.s:1765   .debug_str:00000000000002c0 .LASF38
+     /tmp/cc2fKxjs.s:5      .text:0000000000000000 .Ltext0
+     /tmp/cc2fKxjs.s:396    .text:0000000000000208 .Letext0
+     /tmp/cc2fKxjs.s:1699   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/cc2fKxjs.s:1747   .debug_str:0000000000000227 .LASF0
+     /tmp/cc2fKxjs.s:1737   .debug_str:0000000000000112 .LASF1
+     /tmp/cc2fKxjs.s:1729   .debug_str:00000000000000d1 .LASF2
+     /tmp/cc2fKxjs.s:1713   .debug_str:0000000000000046 .LASF4
+     /tmp/cc2fKxjs.s:1735   .debug_str:0000000000000100 .LASF3
+     /tmp/cc2fKxjs.s:1705   .debug_str:0000000000000023 .LASF5
+     /tmp/cc2fKxjs.s:1701   .debug_str:0000000000000000 .LASF6
+     /tmp/cc2fKxjs.s:1721   .debug_str:0000000000000088 .LASF7
+     /tmp/cc2fKxjs.s:1751   .debug_str:0000000000000258 .LASF8
+     /tmp/cc2fKxjs.s:1711   .debug_str:0000000000000038 .LASF9
+     /tmp/cc2fKxjs.s:1787   .debug_str:0000000000000358 .LASF10
+     /tmp/cc2fKxjs.s:1725   .debug_str:00000000000000a1 .LASF11
+     /tmp/cc2fKxjs.s:1775   .debug_str:0000000000000320 .LASF12
+     /tmp/cc2fKxjs.s:1761   .debug_str:00000000000002a7 .LASF13
+     /tmp/cc2fKxjs.s:1739   .debug_str:0000000000000125 .LASF14
+     /tmp/cc2fKxjs.s:1719   .debug_str:0000000000000072 .LASF15
+     /tmp/cc2fKxjs.s:1755   .debug_str:000000000000026d .LASF16
+     /tmp/cc2fKxjs.s:1769   .debug_str:00000000000002ed .LASF39
+     /tmp/cc2fKxjs.s:1707   .debug_str:000000000000002a .LASF17
+     /tmp/cc2fKxjs.s:1783   .debug_str:000000000000034e .LASF18
+     /tmp/cc2fKxjs.s:1703   .debug_str:0000000000000013 .LASF24
+     /tmp/cc2fKxjs.s:1757   .debug_str:0000000000000283 .LASF40
+     /tmp/cc2fKxjs.s:1749   .debug_str:0000000000000234 .LASF41
+     /tmp/cc2fKxjs.s:1779   .debug_str:000000000000033a .LASF19
+     /tmp/cc2fKxjs.s:1773   .debug_str:00000000000002ff .LASF21
+     /tmp/cc2fKxjs.s:1763   .debug_str:00000000000002b7 .LASF20
+     /tmp/cc2fKxjs.s:1727   .debug_str:00000000000000b0 .LASF22
+GAS LISTING /tmp/cc2fKxjs.s 			page 15
 
 
-     /tmp/ccc8Z9H8.s:1715   .debug_str:000000000000004d .LASF23
-     /tmp/ccc8Z9H8.s:1745   .debug_str:000000000000020e .LASF42
-     /tmp/ccc8Z9H8.s:1717   .debug_str:0000000000000056 .LASF26
-     /tmp/ccc8Z9H8.s:1777   .debug_str:0000000000000330 .LASF25
-     /tmp/ccc8Z9H8.s:1733   .debug_str:00000000000000e4 .LASF27
-     /tmp/ccc8Z9H8.s:249    .text:000000000000014c .LFB5
-     /tmp/ccc8Z9H8.s:382    .text:0000000000000208 .LFE5
-     /tmp/ccc8Z9H8.s:1731   .debug_str:00000000000000df .LASF31
-     /tmp/ccc8Z9H8.s:1392   .debug_loc:0000000000000000 .LLST7
-     /tmp/ccc8Z9H8.s:1723   .debug_str:000000000000009b .LASF28
-     /tmp/ccc8Z9H8.s:1428   .debug_loc:000000000000008b .LLST8
-     /tmp/ccc8Z9H8.s:1771   .debug_str:00000000000002f7 .LASF29
-     /tmp/ccc8Z9H8.s:1449   .debug_loc:00000000000000e9 .LLST9
-     /tmp/ccc8Z9H8.s:1785   .debug_str:0000000000000353 .LASF30
-     /tmp/ccc8Z9H8.s:1469   .debug_loc:0000000000000146 .LLST10
-     /tmp/ccc8Z9H8.s:101    .text:00000000000000a0 .LFB4
-     /tmp/ccc8Z9H8.s:243    .text:000000000000014c .LFE4
-     /tmp/ccc8Z9H8.s:1497   .debug_loc:00000000000001c9 .LLST0
-     /tmp/ccc8Z9H8.s:1530   .debug_loc:0000000000000251 .LLST1
-     /tmp/ccc8Z9H8.s:1767   .debug_str:00000000000002e3 .LASF32
-     /tmp/ccc8Z9H8.s:1548   .debug_loc:000000000000029d .LLST2
-     /tmp/ccc8Z9H8.s:1602   .debug_loc:0000000000000349 .LLST3
-     /tmp/ccc8Z9H8.s:1622   .debug_loc:00000000000003a6 .LLST4
-     /tmp/ccc8Z9H8.s:1753   .debug_str:0000000000000268 .LASF33
-     /tmp/ccc8Z9H8.s:1646   .debug_loc:0000000000000416 .LLST5
-     /tmp/ccc8Z9H8.s:1691   .debug_ranges:0000000000000000 .Ldebug_ranges0
-     /tmp/ccc8Z9H8.s:1709   .debug_str:000000000000002f .LASF34
-     /tmp/ccc8Z9H8.s:1667   .debug_loc:0000000000000474 .LLST6
-     /tmp/ccc8Z9H8.s:56     .text:0000000000000044 .LFB3
-     /tmp/ccc8Z9H8.s:95     .text:00000000000000a0 .LFE3
-     /tmp/ccc8Z9H8.s:1781   .debug_str:0000000000000344 .LASF35
-     /tmp/ccc8Z9H8.s:80     .text:000000000000007c .LVL1
-     /tmp/ccc8Z9H8.s:1741   .debug_str:0000000000000131 .LASF43
-     /tmp/ccc8Z9H8.s:10     .text:0000000000000000 .LFB1
-     /tmp/ccc8Z9H8.s:48     .text:0000000000000044 .LFE1
-     /tmp/ccc8Z9H8.s:252    .text:000000000000014c .LVL23
-     /tmp/ccc8Z9H8.s:304    .text:0000000000000194 .LVL29
-     /tmp/ccc8Z9H8.s:329    .text:00000000000001b8 .LVL32
-     /tmp/ccc8Z9H8.s:339    .text:00000000000001c4 .LVL33
-     /tmp/ccc8Z9H8.s:370    .text:00000000000001f8 .LVL36
-     /tmp/ccc8Z9H8.s:374    .text:00000000000001fc .LVL37
-     /tmp/ccc8Z9H8.s:264    .text:0000000000000160 .LVL24
-     /tmp/ccc8Z9H8.s:319    .text:00000000000001ac .LVL31
-     /tmp/ccc8Z9H8.s:358    .text:00000000000001e0 .LVL35
-     /tmp/ccc8Z9H8.s:376    .text:0000000000000200 .LVL38
-     /tmp/ccc8Z9H8.s:268    .text:0000000000000164 .LVL25
-     /tmp/ccc8Z9H8.s:279    .text:0000000000000170 .LVL27
-     /tmp/ccc8Z9H8.s:285    .text:0000000000000178 .LVL28
-     /tmp/ccc8Z9H8.s:307    .text:0000000000000198 .LVL30
-     /tmp/ccc8Z9H8.s:350    .text:00000000000001d4 .LVL34
-     /tmp/ccc8Z9H8.s:271    .text:0000000000000168 .LVL26
-     /tmp/ccc8Z9H8.s:104    .text:00000000000000a0 .LVL2
-     /tmp/ccc8Z9H8.s:125    .text:00000000000000c0 .LVL5
-     /tmp/ccc8Z9H8.s:194    .text:0000000000000114 .LVL14
-     /tmp/ccc8Z9H8.s:204    .text:0000000000000120 .LVL15
-     /tmp/ccc8Z9H8.s:235    .text:0000000000000144 .LVL21
-     /tmp/ccc8Z9H8.s:240    .text:0000000000000148 .LVL22
-GAS LISTING /tmp/ccc8Z9H8.s 			page 16
+     /tmp/cc2fKxjs.s:1715   .debug_str:000000000000004d .LASF23
+     /tmp/cc2fKxjs.s:1745   .debug_str:000000000000020e .LASF42
+     /tmp/cc2fKxjs.s:1717   .debug_str:0000000000000056 .LASF26
+     /tmp/cc2fKxjs.s:1777   .debug_str:0000000000000330 .LASF25
+     /tmp/cc2fKxjs.s:1733   .debug_str:00000000000000e4 .LASF27
+     /tmp/cc2fKxjs.s:249    .text:000000000000014c .LFB5
+     /tmp/cc2fKxjs.s:382    .text:0000000000000208 .LFE5
+     /tmp/cc2fKxjs.s:1731   .debug_str:00000000000000df .LASF31
+     /tmp/cc2fKxjs.s:1392   .debug_loc:0000000000000000 .LLST7
+     /tmp/cc2fKxjs.s:1723   .debug_str:000000000000009b .LASF28
+     /tmp/cc2fKxjs.s:1428   .debug_loc:000000000000008b .LLST8
+     /tmp/cc2fKxjs.s:1771   .debug_str:00000000000002f7 .LASF29
+     /tmp/cc2fKxjs.s:1449   .debug_loc:00000000000000e9 .LLST9
+     /tmp/cc2fKxjs.s:1785   .debug_str:0000000000000353 .LASF30
+     /tmp/cc2fKxjs.s:1469   .debug_loc:0000000000000146 .LLST10
+     /tmp/cc2fKxjs.s:101    .text:00000000000000a0 .LFB4
+     /tmp/cc2fKxjs.s:243    .text:000000000000014c .LFE4
+     /tmp/cc2fKxjs.s:1497   .debug_loc:00000000000001c9 .LLST0
+     /tmp/cc2fKxjs.s:1530   .debug_loc:0000000000000251 .LLST1
+     /tmp/cc2fKxjs.s:1767   .debug_str:00000000000002e3 .LASF32
+     /tmp/cc2fKxjs.s:1548   .debug_loc:000000000000029d .LLST2
+     /tmp/cc2fKxjs.s:1602   .debug_loc:0000000000000349 .LLST3
+     /tmp/cc2fKxjs.s:1622   .debug_loc:00000000000003a6 .LLST4
+     /tmp/cc2fKxjs.s:1753   .debug_str:0000000000000268 .LASF33
+     /tmp/cc2fKxjs.s:1646   .debug_loc:0000000000000416 .LLST5
+     /tmp/cc2fKxjs.s:1691   .debug_ranges:0000000000000000 .Ldebug_ranges0
+     /tmp/cc2fKxjs.s:1709   .debug_str:000000000000002f .LASF34
+     /tmp/cc2fKxjs.s:1667   .debug_loc:0000000000000474 .LLST6
+     /tmp/cc2fKxjs.s:56     .text:0000000000000044 .LFB3
+     /tmp/cc2fKxjs.s:95     .text:00000000000000a0 .LFE3
+     /tmp/cc2fKxjs.s:1781   .debug_str:0000000000000344 .LASF35
+     /tmp/cc2fKxjs.s:80     .text:000000000000007c .LVL1
+     /tmp/cc2fKxjs.s:1741   .debug_str:0000000000000131 .LASF43
+     /tmp/cc2fKxjs.s:10     .text:0000000000000000 .LFB1
+     /tmp/cc2fKxjs.s:48     .text:0000000000000044 .LFE1
+     /tmp/cc2fKxjs.s:252    .text:000000000000014c .LVL23
+     /tmp/cc2fKxjs.s:304    .text:0000000000000194 .LVL29
+     /tmp/cc2fKxjs.s:329    .text:00000000000001b8 .LVL32
+     /tmp/cc2fKxjs.s:339    .text:00000000000001c4 .LVL33
+     /tmp/cc2fKxjs.s:370    .text:00000000000001f8 .LVL36
+     /tmp/cc2fKxjs.s:374    .text:00000000000001fc .LVL37
+     /tmp/cc2fKxjs.s:264    .text:0000000000000160 .LVL24
+     /tmp/cc2fKxjs.s:319    .text:00000000000001ac .LVL31
+     /tmp/cc2fKxjs.s:358    .text:00000000000001e0 .LVL35
+     /tmp/cc2fKxjs.s:376    .text:0000000000000200 .LVL38
+     /tmp/cc2fKxjs.s:268    .text:0000000000000164 .LVL25
+     /tmp/cc2fKxjs.s:279    .text:0000000000000170 .LVL27
+     /tmp/cc2fKxjs.s:285    .text:0000000000000178 .LVL28
+     /tmp/cc2fKxjs.s:307    .text:0000000000000198 .LVL30
+     /tmp/cc2fKxjs.s:350    .text:00000000000001d4 .LVL34
+     /tmp/cc2fKxjs.s:271    .text:0000000000000168 .LVL26
+     /tmp/cc2fKxjs.s:104    .text:00000000000000a0 .LVL2
+     /tmp/cc2fKxjs.s:125    .text:00000000000000c0 .LVL5
+     /tmp/cc2fKxjs.s:194    .text:0000000000000114 .LVL14
+     /tmp/cc2fKxjs.s:204    .text:0000000000000120 .LVL15
+     /tmp/cc2fKxjs.s:235    .text:0000000000000144 .LVL21
+     /tmp/cc2fKxjs.s:240    .text:0000000000000148 .LVL22
+GAS LISTING /tmp/cc2fKxjs.s 			page 16
 
 
-     /tmp/ccc8Z9H8.s:117    .text:00000000000000b8 .LVL3
-     /tmp/ccc8Z9H8.s:121    .text:00000000000000bc .LVL4
-     /tmp/ccc8Z9H8.s:184    .text:000000000000010c .LVL13
-     /tmp/ccc8Z9H8.s:222    .text:0000000000000130 .LVL18
-     /tmp/ccc8Z9H8.s:226    .text:0000000000000138 .LVL19
-     /tmp/ccc8Z9H8.s:231    .text:000000000000013c .LVL20
-     /tmp/ccc8Z9H8.s:138    .text:00000000000000d0 .LVL7
-     /tmp/ccc8Z9H8.s:144    .text:00000000000000d8 .LVL8
-     /tmp/ccc8Z9H8.s:128    .text:00000000000000c4 .LVL6
-     /tmp/ccc8Z9H8.s:155    .text:00000000000000e8 .LVL9
-     /tmp/ccc8Z9H8.s:171    .text:00000000000000fc .LVL11
-     /tmp/ccc8Z9H8.s:179    .text:0000000000000108 .LVL12
-     /tmp/ccc8Z9H8.s:212    .text:0000000000000124 .LVL16
-     /tmp/ccc8Z9H8.s:214    .text:0000000000000128 .LVL17
-     /tmp/ccc8Z9H8.s:164    .text:00000000000000f4 .LVL10
-     /tmp/ccc8Z9H8.s:400    .debug_info:0000000000000000 .Ldebug_info0
-     /tmp/ccc8Z9H8.s:160    .text:00000000000000f0 .LBB4
-     /tmp/ccc8Z9H8.s:186    .text:000000000000010c .LBE4
-     /tmp/ccc8Z9H8.s:208    .text:0000000000000120 .LBB5
-     /tmp/ccc8Z9H8.s:216    .text:0000000000000128 .LBE5
+     /tmp/cc2fKxjs.s:117    .text:00000000000000b8 .LVL3
+     /tmp/cc2fKxjs.s:121    .text:00000000000000bc .LVL4
+     /tmp/cc2fKxjs.s:184    .text:000000000000010c .LVL13
+     /tmp/cc2fKxjs.s:222    .text:0000000000000130 .LVL18
+     /tmp/cc2fKxjs.s:226    .text:0000000000000138 .LVL19
+     /tmp/cc2fKxjs.s:231    .text:000000000000013c .LVL20
+     /tmp/cc2fKxjs.s:138    .text:00000000000000d0 .LVL7
+     /tmp/cc2fKxjs.s:144    .text:00000000000000d8 .LVL8
+     /tmp/cc2fKxjs.s:128    .text:00000000000000c4 .LVL6
+     /tmp/cc2fKxjs.s:155    .text:00000000000000e8 .LVL9
+     /tmp/cc2fKxjs.s:171    .text:00000000000000fc .LVL11
+     /tmp/cc2fKxjs.s:179    .text:0000000000000108 .LVL12
+     /tmp/cc2fKxjs.s:212    .text:0000000000000124 .LVL16
+     /tmp/cc2fKxjs.s:214    .text:0000000000000128 .LVL17
+     /tmp/cc2fKxjs.s:164    .text:00000000000000f4 .LVL10
+     /tmp/cc2fKxjs.s:400    .debug_info:0000000000000000 .Ldebug_info0
+     /tmp/cc2fKxjs.s:160    .text:00000000000000f0 .LBB4
+     /tmp/cc2fKxjs.s:186    .text:000000000000010c .LBE4
+     /tmp/cc2fKxjs.s:208    .text:0000000000000120 .LBB5
+     /tmp/cc2fKxjs.s:216    .text:0000000000000128 .LBE5
 
 UNDEFINED SYMBOLS
 HEAP_START_ADDR

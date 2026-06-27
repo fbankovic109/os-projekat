@@ -1,4 +1,4 @@
-GAS LISTING /tmp/ccJpICEi.s 			page 1
+GAS LISTING /tmp/ccuy8gcz.s 			page 1
 
 
    1              		.file	"syscall_cpp.cpp"
@@ -58,7 +58,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
   21:src/../h/syscall_cpp.hpp **** 
   22:src/../h/syscall_cpp.hpp **** private:
   23:src/../h/syscall_cpp.hpp ****     static void wrapper(void*);
-GAS LISTING /tmp/ccJpICEi.s 			page 2
+GAS LISTING /tmp/ccuy8gcz.s 			page 2
 
 
   24:src/../h/syscall_cpp.hpp ****     thread_t myHandle;
@@ -118,7 +118,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
    8:src/syscall_cpp.cpp **** void operator delete(void* ptr)
    9:src/syscall_cpp.cpp **** {
   10:src/syscall_cpp.cpp ****     mem_free(ptr);
-GAS LISTING /tmp/ccJpICEi.s 			page 3
+GAS LISTING /tmp/ccuy8gcz.s 			page 3
 
 
   11:src/syscall_cpp.cpp **** }
@@ -178,7 +178,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
   90              		.loc 2 40 1 is_stmt 1
   91              		.cfi_startproc
   92              	.LVL3:
-GAS LISTING /tmp/ccJpICEi.s 			page 4
+GAS LISTING /tmp/ccuy8gcz.s 			page 4
 
 
   93 0018 130101FF 		addi	sp,sp,-16
@@ -238,7 +238,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  134              	.LVL8:
  135              		.loc 2 50 1
  136 0054 6FF05FFE 		j	.L7
-GAS LISTING /tmp/ccJpICEi.s 			page 5
+GAS LISTING /tmp/ccuy8gcz.s 			page 5
 
 
  137              		.cfi_endproc
@@ -284,7 +284,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
   52:src/syscall_cpp.cpp **** int Thread::start()
   53:src/syscall_cpp.cpp **** {
   54:src/syscall_cpp.cpp ****     if (myHandle != nullptr) return -1;
-  55:src/syscall_cpp.cpp ****     return thread_create(&myHandle, Thread::wrapper, this);
+  55:src/syscall_cpp.cpp ****     return thread_create(&myHandle, wrapper, this);
   56:src/syscall_cpp.cpp **** }
   57:src/syscall_cpp.cpp **** 
   58:src/syscall_cpp.cpp **** void Thread::dispatch()
@@ -298,7 +298,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
   66:src/syscall_cpp.cpp **** }
   67:src/syscall_cpp.cpp **** 
   68:src/syscall_cpp.cpp **** Semaphore::Semaphore(unsigned init) :
-GAS LISTING /tmp/ccJpICEi.s 			page 6
+GAS LISTING /tmp/ccuy8gcz.s 			page 6
 
 
   69:src/syscall_cpp.cpp ****     myHandle(nullptr)
@@ -358,7 +358,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  219              		.cfi_endproc
  220              	.LFE24:
  221              		.globl	__gxx_personality_v0
-GAS LISTING /tmp/ccJpICEi.s 			page 7
+GAS LISTING /tmp/ccuy8gcz.s 			page 7
 
 
  222              		.section	.gcc_except_table,"a",@progbits
@@ -418,7 +418,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  274 00c4 23341100 		sd	ra,8(sp)
  275 00c8 23308100 		sd	s0,0(sp)
  276              		.cfi_offset 1, -8
-GAS LISTING /tmp/ccJpICEi.s 			page 8
+GAS LISTING /tmp/ccuy8gcz.s 			page 8
 
 
  277              		.cfi_offset 8, -16
@@ -478,7 +478,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  327              		.globl	_ZN9SemaphoreD0Ev
  329              	_ZN9SemaphoreD0Ev:
  330              	.LFB26:
-GAS LISTING /tmp/ccJpICEi.s 			page 9
+GAS LISTING /tmp/ccuy8gcz.s 			page 9
 
 
   74:src/syscall_cpp.cpp **** {
@@ -538,7 +538,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  383              	.LBB8:
  384              	.LBB9:
   40:src/../h/syscall_cpp.hpp **** 
-GAS LISTING /tmp/ccJpICEi.s 			page 10
+GAS LISTING /tmp/ccuy8gcz.s 			page 10
 
 
  385              		.loc 1 40 7 is_stmt 0
@@ -598,7 +598,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  434              	.LFE4:
  436              		.align	2
  437              		.globl	_ZN7Console4putcEc
-GAS LISTING /tmp/ccJpICEi.s 			page 11
+GAS LISTING /tmp/ccuy8gcz.s 			page 11
 
 
  439              	_ZN7Console4putcEc:
@@ -658,7 +658,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  487 01bc 2338B500 		sd	a1,16(a0)
  488 01c0 233CC500 		sd	a2,24(a0)
  489              	.LBE10:
-GAS LISTING /tmp/ccJpICEi.s 			page 12
+GAS LISTING /tmp/ccuy8gcz.s 			page 12
 
 
   27:src/syscall_cpp.cpp **** 
@@ -717,15 +717,15 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  541              		.loc 2 53 1 is_stmt 1
  542              		.cfi_startproc
  543              	.LVL32:
-  54:src/syscall_cpp.cpp ****     return thread_create(&myHandle, Thread::wrapper, this);
-GAS LISTING /tmp/ccJpICEi.s 			page 13
+  54:src/syscall_cpp.cpp ****     return thread_create(&myHandle, wrapper, this);
+GAS LISTING /tmp/ccuy8gcz.s 			page 13
 
 
  544              		.loc 2 54 5
-  54:src/syscall_cpp.cpp ****     return thread_create(&myHandle, Thread::wrapper, this);
+  54:src/syscall_cpp.cpp ****     return thread_create(&myHandle, wrapper, this);
  545              		.loc 2 54 9 is_stmt 0
  546 0200 83378500 		ld	a5,8(a0)
-  54:src/syscall_cpp.cpp ****     return thread_create(&myHandle, Thread::wrapper, this);
+  54:src/syscall_cpp.cpp ****     return thread_create(&myHandle, wrapper, this);
  547              		.loc 2 54 5
  548 0204 639E0702 		bnez	a5,.L39
   53:src/syscall_cpp.cpp ****     if (myHandle != nullptr) return -1;
@@ -762,7 +762,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  574 023c 67800000 		jr	ra
  575              	.LVL35:
  576              	.L39:
-  54:src/syscall_cpp.cpp ****     return thread_create(&myHandle, Thread::wrapper, this);
+  54:src/syscall_cpp.cpp ****     return thread_create(&myHandle, wrapper, this);
  577              		.loc 2 54 38
  578 0240 1305F0FF 		li	a0,-1
  579              	.LVL36:
@@ -778,7 +778,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
   59:src/syscall_cpp.cpp ****     thread_dispatch();
  590              		.loc 2 59 1 is_stmt 1
  591              		.cfi_startproc
-GAS LISTING /tmp/ccJpICEi.s 			page 14
+GAS LISTING /tmp/ccuy8gcz.s 			page 14
 
 
  592 0248 130101FF 		addi	sp,sp,-16
@@ -838,7 +838,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  639 028c 03340100 		ld	s0,0(sp)
  640              		.cfi_restore 8
  641              		.cfi_def_cfa 2, 16
-GAS LISTING /tmp/ccJpICEi.s 			page 15
+GAS LISTING /tmp/ccuy8gcz.s 			page 15
 
 
  642 0290 13010101 		addi	sp,sp,16
@@ -862,7 +862,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
   87:src/syscall_cpp.cpp **** }
   88:src/syscall_cpp.cpp **** 
   89:src/syscall_cpp.cpp **** PeriodicThread::PeriodicThread(time_t period) :
-  90:src/syscall_cpp.cpp ****     Thread(PeriodicThread::periodicWrapper, this),
+  90:src/syscall_cpp.cpp ****     Thread(periodicWrapper, this),
   91:src/syscall_cpp.cpp ****     period(period)
   92:src/syscall_cpp.cpp **** {
   93:src/syscall_cpp.cpp **** }
@@ -898,7 +898,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  100:src/syscall_cpp.cpp ****         thread->periodicActivation();
  676              		.loc 2 100 9 is_stmt 1
  677              		.loc 2 100 36 is_stmt 0
-GAS LISTING /tmp/ccJpICEi.s 			page 16
+GAS LISTING /tmp/ccuy8gcz.s 			page 16
 
 
  678 02b8 83B70400 		ld	a5,0(s1)
@@ -958,7 +958,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  725              		.cfi_def_cfa 8, 0
  726              	.LBB12:
   69:src/syscall_cpp.cpp **** {
-GAS LISTING /tmp/ccJpICEi.s 			page 17
+GAS LISTING /tmp/ccuy8gcz.s 			page 17
 
 
  727              		.loc 2 69 21 is_stmt 0
@@ -1018,7 +1018,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
   82:src/syscall_cpp.cpp **** 
  774              		.loc 2 82 1
  775 0348 83308100 		ld	ra,8(sp)
-GAS LISTING /tmp/ccJpICEi.s 			page 18
+GAS LISTING /tmp/ccuy8gcz.s 			page 18
 
 
  776              		.cfi_restore 1
@@ -1071,14 +1071,14 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  821              		.globl	_ZN14PeriodicThreadC2Em
  823              	_ZN14PeriodicThreadC2Em:
  824              	.LFB30:
-  89:src/syscall_cpp.cpp ****     Thread(PeriodicThread::periodicWrapper, this),
+  89:src/syscall_cpp.cpp ****     Thread(periodicWrapper, this),
  825              		.loc 2 89 1 is_stmt 1
  826              		.cfi_startproc
  827              	.LVL54:
  828 0384 130101FE 		addi	sp,sp,-32
  829              		.cfi_def_cfa_offset 32
  830 0388 233C1100 		sd	ra,24(sp)
-GAS LISTING /tmp/ccJpICEi.s 			page 19
+GAS LISTING /tmp/ccuy8gcz.s 			page 19
 
 
  831 038c 23388100 		sd	s0,16(sp)
@@ -1138,7 +1138,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  879              		.cfi_startproc
  880              	.LVL59:
  881 03e0 130101FF 		addi	sp,sp,-16
-GAS LISTING /tmp/ccJpICEi.s 			page 20
+GAS LISTING /tmp/ccuy8gcz.s 			page 20
 
 
  882              		.cfi_def_cfa_offset 16
@@ -1198,7 +1198,7 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  929      00000000 
  930 0008 00000000 		.dword	0
  930      00000000 
-GAS LISTING /tmp/ccJpICEi.s 			page 21
+GAS LISTING /tmp/ccuy8gcz.s 			page 21
 
 
  931 0010 00000000 		.dword	_ZN9SemaphoreD1Ev
@@ -1215,687 +1215,687 @@ GAS LISTING /tmp/ccJpICEi.s 			page 1
  3857      00000000 
  3858              		.ident	"GCC: (Ubuntu 9.4.0-1ubuntu1~20.04) 9.4.0"
  3859              		.section	.note.GNU-stack,"",@progbits
-GAS LISTING /tmp/ccJpICEi.s 			page 22
+GAS LISTING /tmp/ccuy8gcz.s 			page 22
 
 
 DEFINED SYMBOLS
                             *ABS*:0000000000000000 syscall_cpp.cpp
-     /tmp/ccJpICEi.s:10     .text._ZN6Thread3runEv:0000000000000000 _ZN6Thread3runEv
-     /tmp/ccJpICEi.s:14     .text._ZN6Thread3runEv:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:16     .text._ZN6Thread3runEv:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:17     .text._ZN6Thread3runEv:0000000000000004 .L0 
-     /tmp/ccJpICEi.s:19     .text._ZN6Thread3runEv:0000000000000008 .L0 
-     /tmp/ccJpICEi.s:21     .text._ZN6Thread3runEv:000000000000000c .L0 
-     /tmp/ccJpICEi.s:23     .text._ZN6Thread3runEv:000000000000000c .L0 
-     /tmp/ccJpICEi.s:24     .text._ZN6Thread3runEv:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:25     .text._ZN6Thread3runEv:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:27     .text._ZN6Thread3runEv:0000000000000014 .L0 
-     /tmp/ccJpICEi.s:29     .text._ZN6Thread3runEv:0000000000000018 .L0 
-     /tmp/ccJpICEi.s:36     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000000 _ZN14PeriodicThread18periodicActivationEv
-     /tmp/ccJpICEi.s:39     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:41     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:42     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000004 .L0 
-     /tmp/ccJpICEi.s:44     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000008 .L0 
-     /tmp/ccJpICEi.s:46     .text._ZN14PeriodicThread18periodicActivationEv:000000000000000c .L0 
-     /tmp/ccJpICEi.s:48     .text._ZN14PeriodicThread18periodicActivationEv:000000000000000c .L0 
-     /tmp/ccJpICEi.s:49     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:50     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:52     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000014 .L0 
-     /tmp/ccJpICEi.s:54     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000018 .L0 
-     /tmp/ccJpICEi.s:61     .text:0000000000000000 _ZN6ThreadD2Ev
-     /tmp/ccJpICEi.s:65     .text:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:67     .text:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:68     .text:0000000000000004 .L0 
-     /tmp/ccJpICEi.s:70     .text:0000000000000008 .L0 
-     /tmp/ccJpICEi.s:72     .text:000000000000000c .L0 
-     /tmp/ccJpICEi.s:74     .text:000000000000000c .L0 
-     /tmp/ccJpICEi.s:75     .text:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:76     .text:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:78     .text:0000000000000014 .L0 
-     /tmp/ccJpICEi.s:80     .text:0000000000000018 .L0 
-     /tmp/ccJpICEi.s:61     .text:0000000000000000 _ZN6ThreadD1Ev
-     /tmp/ccJpICEi.s:88     .text:0000000000000018 _ZN6Thread7wrapperEPv
-     /tmp/ccJpICEi.s:91     .text:0000000000000018 .L0 
-     /tmp/ccJpICEi.s:93     .text:0000000000000018 .L0 
-     /tmp/ccJpICEi.s:94     .text:000000000000001c .L0 
-     /tmp/ccJpICEi.s:97     .text:0000000000000024 .L0 
-     /tmp/ccJpICEi.s:98     .text:0000000000000024 .L0 
-     /tmp/ccJpICEi.s:100    .text:0000000000000028 .L0 
-     /tmp/ccJpICEi.s:103    .text:0000000000000028 .L0 
-     /tmp/ccJpICEi.s:104    .text:0000000000000028 .L0 
-     /tmp/ccJpICEi.s:105    .text:0000000000000028 .L0 
-     /tmp/ccJpICEi.s:107    .text:000000000000002c .L0 
-     /tmp/ccJpICEi.s:109    .text:0000000000000030 .L0 
-     /tmp/ccJpICEi.s:110    .text:0000000000000030 .L0 
-     /tmp/ccJpICEi.s:116    .text:0000000000000038 .L0 
-     /tmp/ccJpICEi.s:117    .text:000000000000003c .L0 
-     /tmp/ccJpICEi.s:118    .text:000000000000003c .L0 
-     /tmp/ccJpICEi.s:120    .text:0000000000000040 .L0 
-     /tmp/ccJpICEi.s:121    .text:0000000000000040 .L0 
-     /tmp/ccJpICEi.s:123    .text:0000000000000044 .L0 
-     /tmp/ccJpICEi.s:127    .text:0000000000000048 .L0 
-     /tmp/ccJpICEi.s:129    .text:0000000000000048 .L0 
-GAS LISTING /tmp/ccJpICEi.s 			page 23
+     /tmp/ccuy8gcz.s:10     .text._ZN6Thread3runEv:0000000000000000 _ZN6Thread3runEv
+     /tmp/ccuy8gcz.s:14     .text._ZN6Thread3runEv:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:16     .text._ZN6Thread3runEv:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:17     .text._ZN6Thread3runEv:0000000000000004 .L0 
+     /tmp/ccuy8gcz.s:19     .text._ZN6Thread3runEv:0000000000000008 .L0 
+     /tmp/ccuy8gcz.s:21     .text._ZN6Thread3runEv:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:23     .text._ZN6Thread3runEv:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:24     .text._ZN6Thread3runEv:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:25     .text._ZN6Thread3runEv:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:27     .text._ZN6Thread3runEv:0000000000000014 .L0 
+     /tmp/ccuy8gcz.s:29     .text._ZN6Thread3runEv:0000000000000018 .L0 
+     /tmp/ccuy8gcz.s:36     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000000 _ZN14PeriodicThread18periodicActivationEv
+     /tmp/ccuy8gcz.s:39     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:41     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:42     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000004 .L0 
+     /tmp/ccuy8gcz.s:44     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000008 .L0 
+     /tmp/ccuy8gcz.s:46     .text._ZN14PeriodicThread18periodicActivationEv:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:48     .text._ZN14PeriodicThread18periodicActivationEv:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:49     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:50     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:52     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000014 .L0 
+     /tmp/ccuy8gcz.s:54     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000018 .L0 
+     /tmp/ccuy8gcz.s:61     .text:0000000000000000 _ZN6ThreadD2Ev
+     /tmp/ccuy8gcz.s:65     .text:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:67     .text:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:68     .text:0000000000000004 .L0 
+     /tmp/ccuy8gcz.s:70     .text:0000000000000008 .L0 
+     /tmp/ccuy8gcz.s:72     .text:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:74     .text:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:75     .text:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:76     .text:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:78     .text:0000000000000014 .L0 
+     /tmp/ccuy8gcz.s:80     .text:0000000000000018 .L0 
+     /tmp/ccuy8gcz.s:61     .text:0000000000000000 _ZN6ThreadD1Ev
+     /tmp/ccuy8gcz.s:88     .text:0000000000000018 _ZN6Thread7wrapperEPv
+     /tmp/ccuy8gcz.s:91     .text:0000000000000018 .L0 
+     /tmp/ccuy8gcz.s:93     .text:0000000000000018 .L0 
+     /tmp/ccuy8gcz.s:94     .text:000000000000001c .L0 
+     /tmp/ccuy8gcz.s:97     .text:0000000000000024 .L0 
+     /tmp/ccuy8gcz.s:98     .text:0000000000000024 .L0 
+     /tmp/ccuy8gcz.s:100    .text:0000000000000028 .L0 
+     /tmp/ccuy8gcz.s:103    .text:0000000000000028 .L0 
+     /tmp/ccuy8gcz.s:104    .text:0000000000000028 .L0 
+     /tmp/ccuy8gcz.s:105    .text:0000000000000028 .L0 
+     /tmp/ccuy8gcz.s:107    .text:000000000000002c .L0 
+     /tmp/ccuy8gcz.s:109    .text:0000000000000030 .L0 
+     /tmp/ccuy8gcz.s:110    .text:0000000000000030 .L0 
+     /tmp/ccuy8gcz.s:116    .text:0000000000000038 .L0 
+     /tmp/ccuy8gcz.s:117    .text:000000000000003c .L0 
+     /tmp/ccuy8gcz.s:118    .text:000000000000003c .L0 
+     /tmp/ccuy8gcz.s:120    .text:0000000000000040 .L0 
+     /tmp/ccuy8gcz.s:121    .text:0000000000000040 .L0 
+     /tmp/ccuy8gcz.s:123    .text:0000000000000044 .L0 
+     /tmp/ccuy8gcz.s:127    .text:0000000000000048 .L0 
+     /tmp/ccuy8gcz.s:129    .text:0000000000000048 .L0 
+GAS LISTING /tmp/ccuy8gcz.s 			page 23
 
 
-     /tmp/ccJpICEi.s:130    .text:0000000000000048 .L0 
-     /tmp/ccJpICEi.s:133    .text:0000000000000050 .L0 
-     /tmp/ccJpICEi.s:136    .text:0000000000000054 .L0 
-     /tmp/ccJpICEi.s:137    .text:0000000000000058 .L0 
-     /tmp/ccJpICEi.s:144    .text._ZN14PeriodicThreadD2Ev:0000000000000000 _ZN14PeriodicThreadD2Ev
-     /tmp/ccJpICEi.s:147    .text._ZN14PeriodicThreadD2Ev:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:149    .text._ZN14PeriodicThreadD2Ev:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:150    .text._ZN14PeriodicThreadD2Ev:0000000000000004 .L0 
-     /tmp/ccJpICEi.s:152    .text._ZN14PeriodicThreadD2Ev:0000000000000008 .L0 
-     /tmp/ccJpICEi.s:154    .text._ZN14PeriodicThreadD2Ev:000000000000000c .L0 
-     /tmp/ccJpICEi.s:905    .data.rel.ro.local._ZTV14PeriodicThread:0000000000000000 _ZTV14PeriodicThread
-     /tmp/ccJpICEi.s:157    .text._ZN14PeriodicThreadD2Ev:000000000000000c .L0 
-     /tmp/ccJpICEi.s:161    .text._ZN14PeriodicThreadD2Ev:000000000000001c .L0 
-     /tmp/ccJpICEi.s:162    .text._ZN14PeriodicThreadD2Ev:000000000000001c .L0 
-     /tmp/ccJpICEi.s:164    .text._ZN14PeriodicThreadD2Ev:0000000000000020 .L0 
-     /tmp/ccJpICEi.s:166    .text._ZN14PeriodicThreadD2Ev:0000000000000024 .L0 
-     /tmp/ccJpICEi.s:144    .text._ZN14PeriodicThreadD2Ev:0000000000000000 _ZN14PeriodicThreadD1Ev
-     /tmp/ccJpICEi.s:175    .text:0000000000000058 _ZN9SemaphoreD2Ev
-     /tmp/ccJpICEi.s:178    .text:0000000000000058 .L0 
-     /tmp/ccJpICEi.s:3856   .data.rel.local.DW.ref.__gxx_personality_v0:0000000000000000 DW.ref.__gxx_personality_v0
-     /tmp/ccJpICEi.s:183    .text:0000000000000058 .L0 
-     /tmp/ccJpICEi.s:928    .data.rel.ro.local._ZTV9Semaphore:0000000000000000 _ZTV9Semaphore
-     /tmp/ccJpICEi.s:184    .text:0000000000000058 .L0 
-     /tmp/ccJpICEi.s:187    .text:0000000000000064 .L0 
-     /tmp/ccJpICEi.s:188    .text:0000000000000064 .L0 
-     /tmp/ccJpICEi.s:191    .text:0000000000000068 .L0 
-     /tmp/ccJpICEi.s:194    .text:000000000000006c .L0 
-     /tmp/ccJpICEi.s:195    .text:0000000000000070 .L0 
-     /tmp/ccJpICEi.s:198    .text:0000000000000078 .L0 
-     /tmp/ccJpICEi.s:199    .text:0000000000000078 .L0 
-     /tmp/ccJpICEi.s:201    .text:000000000000007c .L0 
-     /tmp/ccJpICEi.s:204    .text:000000000000007c .L0 
-     /tmp/ccJpICEi.s:205    .text:000000000000007c .L0 
-     /tmp/ccJpICEi.s:209    .text:0000000000000084 .L0 
-     /tmp/ccJpICEi.s:210    .text:0000000000000088 .L0 
-     /tmp/ccJpICEi.s:212    .text:000000000000008c .L0 
-     /tmp/ccJpICEi.s:213    .text:000000000000008c .L0 
-     /tmp/ccJpICEi.s:215    .text:0000000000000090 .L0 
-     /tmp/ccJpICEi.s:219    .text:0000000000000098 .L0 
-     /tmp/ccJpICEi.s:175    .text:0000000000000058 _ZN9SemaphoreD1Ev
-     /tmp/ccJpICEi.s:235    .text:0000000000000098 _Znwm
-     /tmp/ccJpICEi.s:238    .text:0000000000000098 .L0 
-     /tmp/ccJpICEi.s:240    .text:0000000000000098 .L0 
-     /tmp/ccJpICEi.s:241    .text:000000000000009c .L0 
-     /tmp/ccJpICEi.s:244    .text:00000000000000a4 .L0 
-     /tmp/ccJpICEi.s:245    .text:00000000000000a4 .L0 
-     /tmp/ccJpICEi.s:247    .text:00000000000000a8 .L0 
-     /tmp/ccJpICEi.s:249    .text:00000000000000a8 .L0 
-     /tmp/ccJpICEi.s:250    .text:00000000000000a8 .L0 
-     /tmp/ccJpICEi.s:253    .text:00000000000000b0 .L0 
-     /tmp/ccJpICEi.s:254    .text:00000000000000b4 .L0 
-     /tmp/ccJpICEi.s:256    .text:00000000000000b8 .L0 
-     /tmp/ccJpICEi.s:257    .text:00000000000000b8 .L0 
-     /tmp/ccJpICEi.s:259    .text:00000000000000bc .L0 
-     /tmp/ccJpICEi.s:261    .text:00000000000000c0 .L0 
-     /tmp/ccJpICEi.s:267    .text:00000000000000c0 _ZdlPv
-     /tmp/ccJpICEi.s:270    .text:00000000000000c0 .L0 
-GAS LISTING /tmp/ccJpICEi.s 			page 24
+     /tmp/ccuy8gcz.s:130    .text:0000000000000048 .L0 
+     /tmp/ccuy8gcz.s:133    .text:0000000000000050 .L0 
+     /tmp/ccuy8gcz.s:136    .text:0000000000000054 .L0 
+     /tmp/ccuy8gcz.s:137    .text:0000000000000058 .L0 
+     /tmp/ccuy8gcz.s:144    .text._ZN14PeriodicThreadD2Ev:0000000000000000 _ZN14PeriodicThreadD2Ev
+     /tmp/ccuy8gcz.s:147    .text._ZN14PeriodicThreadD2Ev:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:149    .text._ZN14PeriodicThreadD2Ev:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:150    .text._ZN14PeriodicThreadD2Ev:0000000000000004 .L0 
+     /tmp/ccuy8gcz.s:152    .text._ZN14PeriodicThreadD2Ev:0000000000000008 .L0 
+     /tmp/ccuy8gcz.s:154    .text._ZN14PeriodicThreadD2Ev:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:905    .data.rel.ro.local._ZTV14PeriodicThread:0000000000000000 _ZTV14PeriodicThread
+     /tmp/ccuy8gcz.s:157    .text._ZN14PeriodicThreadD2Ev:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:161    .text._ZN14PeriodicThreadD2Ev:000000000000001c .L0 
+     /tmp/ccuy8gcz.s:162    .text._ZN14PeriodicThreadD2Ev:000000000000001c .L0 
+     /tmp/ccuy8gcz.s:164    .text._ZN14PeriodicThreadD2Ev:0000000000000020 .L0 
+     /tmp/ccuy8gcz.s:166    .text._ZN14PeriodicThreadD2Ev:0000000000000024 .L0 
+     /tmp/ccuy8gcz.s:144    .text._ZN14PeriodicThreadD2Ev:0000000000000000 _ZN14PeriodicThreadD1Ev
+     /tmp/ccuy8gcz.s:175    .text:0000000000000058 _ZN9SemaphoreD2Ev
+     /tmp/ccuy8gcz.s:178    .text:0000000000000058 .L0 
+     /tmp/ccuy8gcz.s:3856   .data.rel.local.DW.ref.__gxx_personality_v0:0000000000000000 DW.ref.__gxx_personality_v0
+     /tmp/ccuy8gcz.s:183    .text:0000000000000058 .L0 
+     /tmp/ccuy8gcz.s:928    .data.rel.ro.local._ZTV9Semaphore:0000000000000000 _ZTV9Semaphore
+     /tmp/ccuy8gcz.s:184    .text:0000000000000058 .L0 
+     /tmp/ccuy8gcz.s:187    .text:0000000000000064 .L0 
+     /tmp/ccuy8gcz.s:188    .text:0000000000000064 .L0 
+     /tmp/ccuy8gcz.s:191    .text:0000000000000068 .L0 
+     /tmp/ccuy8gcz.s:194    .text:000000000000006c .L0 
+     /tmp/ccuy8gcz.s:195    .text:0000000000000070 .L0 
+     /tmp/ccuy8gcz.s:198    .text:0000000000000078 .L0 
+     /tmp/ccuy8gcz.s:199    .text:0000000000000078 .L0 
+     /tmp/ccuy8gcz.s:201    .text:000000000000007c .L0 
+     /tmp/ccuy8gcz.s:204    .text:000000000000007c .L0 
+     /tmp/ccuy8gcz.s:205    .text:000000000000007c .L0 
+     /tmp/ccuy8gcz.s:209    .text:0000000000000084 .L0 
+     /tmp/ccuy8gcz.s:210    .text:0000000000000088 .L0 
+     /tmp/ccuy8gcz.s:212    .text:000000000000008c .L0 
+     /tmp/ccuy8gcz.s:213    .text:000000000000008c .L0 
+     /tmp/ccuy8gcz.s:215    .text:0000000000000090 .L0 
+     /tmp/ccuy8gcz.s:219    .text:0000000000000098 .L0 
+     /tmp/ccuy8gcz.s:175    .text:0000000000000058 _ZN9SemaphoreD1Ev
+     /tmp/ccuy8gcz.s:235    .text:0000000000000098 _Znwm
+     /tmp/ccuy8gcz.s:238    .text:0000000000000098 .L0 
+     /tmp/ccuy8gcz.s:240    .text:0000000000000098 .L0 
+     /tmp/ccuy8gcz.s:241    .text:000000000000009c .L0 
+     /tmp/ccuy8gcz.s:244    .text:00000000000000a4 .L0 
+     /tmp/ccuy8gcz.s:245    .text:00000000000000a4 .L0 
+     /tmp/ccuy8gcz.s:247    .text:00000000000000a8 .L0 
+     /tmp/ccuy8gcz.s:249    .text:00000000000000a8 .L0 
+     /tmp/ccuy8gcz.s:250    .text:00000000000000a8 .L0 
+     /tmp/ccuy8gcz.s:253    .text:00000000000000b0 .L0 
+     /tmp/ccuy8gcz.s:254    .text:00000000000000b4 .L0 
+     /tmp/ccuy8gcz.s:256    .text:00000000000000b8 .L0 
+     /tmp/ccuy8gcz.s:257    .text:00000000000000b8 .L0 
+     /tmp/ccuy8gcz.s:259    .text:00000000000000bc .L0 
+     /tmp/ccuy8gcz.s:261    .text:00000000000000c0 .L0 
+     /tmp/ccuy8gcz.s:267    .text:00000000000000c0 _ZdlPv
+     /tmp/ccuy8gcz.s:270    .text:00000000000000c0 .L0 
+GAS LISTING /tmp/ccuy8gcz.s 			page 24
 
 
-     /tmp/ccJpICEi.s:272    .text:00000000000000c0 .L0 
-     /tmp/ccJpICEi.s:273    .text:00000000000000c4 .L0 
-     /tmp/ccJpICEi.s:276    .text:00000000000000cc .L0 
-     /tmp/ccJpICEi.s:277    .text:00000000000000cc .L0 
-     /tmp/ccJpICEi.s:279    .text:00000000000000d0 .L0 
-     /tmp/ccJpICEi.s:281    .text:00000000000000d0 .L0 
-     /tmp/ccJpICEi.s:282    .text:00000000000000d0 .L0 
-     /tmp/ccJpICEi.s:285    .text:00000000000000d8 .L0 
-     /tmp/ccJpICEi.s:286    .text:00000000000000dc .L0 
-     /tmp/ccJpICEi.s:288    .text:00000000000000e0 .L0 
-     /tmp/ccJpICEi.s:289    .text:00000000000000e0 .L0 
-     /tmp/ccJpICEi.s:291    .text:00000000000000e4 .L0 
-     /tmp/ccJpICEi.s:293    .text:00000000000000e8 .L0 
-     /tmp/ccJpICEi.s:299    .text:00000000000000e8 _ZN6ThreadD0Ev
-     /tmp/ccJpICEi.s:302    .text:00000000000000e8 .L0 
-     /tmp/ccJpICEi.s:304    .text:00000000000000e8 .L0 
-     /tmp/ccJpICEi.s:305    .text:00000000000000ec .L0 
-     /tmp/ccJpICEi.s:308    .text:00000000000000f4 .L0 
-     /tmp/ccJpICEi.s:309    .text:00000000000000f4 .L0 
-     /tmp/ccJpICEi.s:311    .text:00000000000000f8 .L0 
-     /tmp/ccJpICEi.s:313    .text:00000000000000f8 .L0 
-     /tmp/ccJpICEi.s:316    .text:0000000000000104 .L0 
-     /tmp/ccJpICEi.s:318    .text:0000000000000108 .L0 
-     /tmp/ccJpICEi.s:319    .text:0000000000000108 .L0 
-     /tmp/ccJpICEi.s:321    .text:000000000000010c .L0 
-     /tmp/ccJpICEi.s:323    .text:0000000000000110 .L0 
-     /tmp/ccJpICEi.s:329    .text:0000000000000110 _ZN9SemaphoreD0Ev
-     /tmp/ccJpICEi.s:332    .text:0000000000000110 .L0 
-     /tmp/ccJpICEi.s:334    .text:0000000000000110 .L0 
-     /tmp/ccJpICEi.s:335    .text:0000000000000114 .L0 
-     /tmp/ccJpICEi.s:339    .text:0000000000000120 .L0 
-     /tmp/ccJpICEi.s:340    .text:0000000000000120 .L0 
-     /tmp/ccJpICEi.s:341    .text:0000000000000120 .L0 
-     /tmp/ccJpICEi.s:343    .text:0000000000000124 .L0 
-     /tmp/ccJpICEi.s:346    .text:0000000000000128 .L0 
-     /tmp/ccJpICEi.s:352    .text:0000000000000140 .L0 
-     /tmp/ccJpICEi.s:354    .text:0000000000000144 .L0 
-     /tmp/ccJpICEi.s:355    .text:0000000000000144 .L0 
-     /tmp/ccJpICEi.s:357    .text:0000000000000148 .L0 
-     /tmp/ccJpICEi.s:360    .text:000000000000014c .L0 
-     /tmp/ccJpICEi.s:362    .text:0000000000000150 .L0 
-     /tmp/ccJpICEi.s:369    .text._ZN14PeriodicThreadD0Ev:0000000000000000 _ZN14PeriodicThreadD0Ev
-     /tmp/ccJpICEi.s:372    .text._ZN14PeriodicThreadD0Ev:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:374    .text._ZN14PeriodicThreadD0Ev:0000000000000000 .L0 
-     /tmp/ccJpICEi.s:375    .text._ZN14PeriodicThreadD0Ev:0000000000000004 .L0 
-     /tmp/ccJpICEi.s:378    .text._ZN14PeriodicThreadD0Ev:000000000000000c .L0 
-     /tmp/ccJpICEi.s:379    .text._ZN14PeriodicThreadD0Ev:000000000000000c .L0 
-     /tmp/ccJpICEi.s:381    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:386    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:394    .text._ZN14PeriodicThreadD0Ev:0000000000000028 .L0 
-     /tmp/ccJpICEi.s:396    .text._ZN14PeriodicThreadD0Ev:000000000000002c .L0 
-     /tmp/ccJpICEi.s:397    .text._ZN14PeriodicThreadD0Ev:000000000000002c .L0 
-     /tmp/ccJpICEi.s:399    .text._ZN14PeriodicThreadD0Ev:0000000000000030 .L0 
-     /tmp/ccJpICEi.s:401    .text._ZN14PeriodicThreadD0Ev:0000000000000034 .L0 
-     /tmp/ccJpICEi.s:408    .text:0000000000000150 _ZN7Console4getcEv
-     /tmp/ccJpICEi.s:411    .text:0000000000000150 .L0 
-     /tmp/ccJpICEi.s:412    .text:0000000000000150 .L0 
-GAS LISTING /tmp/ccJpICEi.s 			page 25
+     /tmp/ccuy8gcz.s:272    .text:00000000000000c0 .L0 
+     /tmp/ccuy8gcz.s:273    .text:00000000000000c4 .L0 
+     /tmp/ccuy8gcz.s:276    .text:00000000000000cc .L0 
+     /tmp/ccuy8gcz.s:277    .text:00000000000000cc .L0 
+     /tmp/ccuy8gcz.s:279    .text:00000000000000d0 .L0 
+     /tmp/ccuy8gcz.s:281    .text:00000000000000d0 .L0 
+     /tmp/ccuy8gcz.s:282    .text:00000000000000d0 .L0 
+     /tmp/ccuy8gcz.s:285    .text:00000000000000d8 .L0 
+     /tmp/ccuy8gcz.s:286    .text:00000000000000dc .L0 
+     /tmp/ccuy8gcz.s:288    .text:00000000000000e0 .L0 
+     /tmp/ccuy8gcz.s:289    .text:00000000000000e0 .L0 
+     /tmp/ccuy8gcz.s:291    .text:00000000000000e4 .L0 
+     /tmp/ccuy8gcz.s:293    .text:00000000000000e8 .L0 
+     /tmp/ccuy8gcz.s:299    .text:00000000000000e8 _ZN6ThreadD0Ev
+     /tmp/ccuy8gcz.s:302    .text:00000000000000e8 .L0 
+     /tmp/ccuy8gcz.s:304    .text:00000000000000e8 .L0 
+     /tmp/ccuy8gcz.s:305    .text:00000000000000ec .L0 
+     /tmp/ccuy8gcz.s:308    .text:00000000000000f4 .L0 
+     /tmp/ccuy8gcz.s:309    .text:00000000000000f4 .L0 
+     /tmp/ccuy8gcz.s:311    .text:00000000000000f8 .L0 
+     /tmp/ccuy8gcz.s:313    .text:00000000000000f8 .L0 
+     /tmp/ccuy8gcz.s:316    .text:0000000000000104 .L0 
+     /tmp/ccuy8gcz.s:318    .text:0000000000000108 .L0 
+     /tmp/ccuy8gcz.s:319    .text:0000000000000108 .L0 
+     /tmp/ccuy8gcz.s:321    .text:000000000000010c .L0 
+     /tmp/ccuy8gcz.s:323    .text:0000000000000110 .L0 
+     /tmp/ccuy8gcz.s:329    .text:0000000000000110 _ZN9SemaphoreD0Ev
+     /tmp/ccuy8gcz.s:332    .text:0000000000000110 .L0 
+     /tmp/ccuy8gcz.s:334    .text:0000000000000110 .L0 
+     /tmp/ccuy8gcz.s:335    .text:0000000000000114 .L0 
+     /tmp/ccuy8gcz.s:339    .text:0000000000000120 .L0 
+     /tmp/ccuy8gcz.s:340    .text:0000000000000120 .L0 
+     /tmp/ccuy8gcz.s:341    .text:0000000000000120 .L0 
+     /tmp/ccuy8gcz.s:343    .text:0000000000000124 .L0 
+     /tmp/ccuy8gcz.s:346    .text:0000000000000128 .L0 
+     /tmp/ccuy8gcz.s:352    .text:0000000000000140 .L0 
+     /tmp/ccuy8gcz.s:354    .text:0000000000000144 .L0 
+     /tmp/ccuy8gcz.s:355    .text:0000000000000144 .L0 
+     /tmp/ccuy8gcz.s:357    .text:0000000000000148 .L0 
+     /tmp/ccuy8gcz.s:360    .text:000000000000014c .L0 
+     /tmp/ccuy8gcz.s:362    .text:0000000000000150 .L0 
+     /tmp/ccuy8gcz.s:369    .text._ZN14PeriodicThreadD0Ev:0000000000000000 _ZN14PeriodicThreadD0Ev
+     /tmp/ccuy8gcz.s:372    .text._ZN14PeriodicThreadD0Ev:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:374    .text._ZN14PeriodicThreadD0Ev:0000000000000000 .L0 
+     /tmp/ccuy8gcz.s:375    .text._ZN14PeriodicThreadD0Ev:0000000000000004 .L0 
+     /tmp/ccuy8gcz.s:378    .text._ZN14PeriodicThreadD0Ev:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:379    .text._ZN14PeriodicThreadD0Ev:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:381    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:386    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:394    .text._ZN14PeriodicThreadD0Ev:0000000000000028 .L0 
+     /tmp/ccuy8gcz.s:396    .text._ZN14PeriodicThreadD0Ev:000000000000002c .L0 
+     /tmp/ccuy8gcz.s:397    .text._ZN14PeriodicThreadD0Ev:000000000000002c .L0 
+     /tmp/ccuy8gcz.s:399    .text._ZN14PeriodicThreadD0Ev:0000000000000030 .L0 
+     /tmp/ccuy8gcz.s:401    .text._ZN14PeriodicThreadD0Ev:0000000000000034 .L0 
+     /tmp/ccuy8gcz.s:408    .text:0000000000000150 _ZN7Console4getcEv
+     /tmp/ccuy8gcz.s:411    .text:0000000000000150 .L0 
+     /tmp/ccuy8gcz.s:412    .text:0000000000000150 .L0 
+GAS LISTING /tmp/ccuy8gcz.s 			page 25
 
 
-     /tmp/ccJpICEi.s:413    .text:0000000000000154 .L0 
-     /tmp/ccJpICEi.s:416    .text:000000000000015c .L0 
-     /tmp/ccJpICEi.s:417    .text:000000000000015c .L0 
-     /tmp/ccJpICEi.s:419    .text:0000000000000160 .L0 
-     /tmp/ccJpICEi.s:421    .text:0000000000000160 .L0 
-     /tmp/ccJpICEi.s:422    .text:0000000000000160 .L0 
-     /tmp/ccJpICEi.s:425    .text:0000000000000168 .L0 
-     /tmp/ccJpICEi.s:426    .text:000000000000016c .L0 
-     /tmp/ccJpICEi.s:428    .text:0000000000000170 .L0 
-     /tmp/ccJpICEi.s:429    .text:0000000000000170 .L0 
-     /tmp/ccJpICEi.s:431    .text:0000000000000174 .L0 
-     /tmp/ccJpICEi.s:433    .text:0000000000000178 .L0 
-     /tmp/ccJpICEi.s:439    .text:0000000000000178 _ZN7Console4putcEc
-     /tmp/ccJpICEi.s:442    .text:0000000000000178 .L0 
-     /tmp/ccJpICEi.s:444    .text:0000000000000178 .L0 
-     /tmp/ccJpICEi.s:445    .text:000000000000017c .L0 
-     /tmp/ccJpICEi.s:448    .text:0000000000000184 .L0 
-     /tmp/ccJpICEi.s:449    .text:0000000000000184 .L0 
-     /tmp/ccJpICEi.s:451    .text:0000000000000188 .L0 
-     /tmp/ccJpICEi.s:453    .text:0000000000000188 .L0 
-     /tmp/ccJpICEi.s:454    .text:0000000000000188 .L0 
-     /tmp/ccJpICEi.s:457    .text:0000000000000190 .L0 
-     /tmp/ccJpICEi.s:458    .text:0000000000000194 .L0 
-     /tmp/ccJpICEi.s:460    .text:0000000000000198 .L0 
-     /tmp/ccJpICEi.s:461    .text:0000000000000198 .L0 
-     /tmp/ccJpICEi.s:463    .text:000000000000019c .L0 
-     /tmp/ccJpICEi.s:465    .text:00000000000001a0 .L0 
-     /tmp/ccJpICEi.s:471    .text:00000000000001a0 _ZN6ThreadC2EPFvPvES0_
-     /tmp/ccJpICEi.s:474    .text:00000000000001a0 .L0 
-     /tmp/ccJpICEi.s:476    .text:00000000000001a0 .L0 
-     /tmp/ccJpICEi.s:477    .text:00000000000001a4 .L0 
-     /tmp/ccJpICEi.s:479    .text:00000000000001a8 .L0 
-     /tmp/ccJpICEi.s:481    .text:00000000000001ac .L0 
-     /tmp/ccJpICEi.s:917    .data.rel.ro.local._ZTV6Thread:0000000000000000 _ZTV6Thread
-     /tmp/ccJpICEi.s:484    .text:00000000000001ac .L0 
-     /tmp/ccJpICEi.s:491    .text:00000000000001c4 .L0 
-     /tmp/ccJpICEi.s:492    .text:00000000000001c8 .L0 
-     /tmp/ccJpICEi.s:493    .text:00000000000001c8 .L0 
-     /tmp/ccJpICEi.s:495    .text:00000000000001cc .L0 
-     /tmp/ccJpICEi.s:497    .text:00000000000001d0 .L0 
-     /tmp/ccJpICEi.s:471    .text:00000000000001a0 _ZN6ThreadC1EPFvPvES0_
-     /tmp/ccJpICEi.s:505    .text:00000000000001d0 _ZN6ThreadC2Ev
-     /tmp/ccJpICEi.s:508    .text:00000000000001d0 .L0 
-     /tmp/ccJpICEi.s:510    .text:00000000000001d0 .L0 
-     /tmp/ccJpICEi.s:511    .text:00000000000001d4 .L0 
-     /tmp/ccJpICEi.s:513    .text:00000000000001d8 .L0 
-     /tmp/ccJpICEi.s:515    .text:00000000000001dc .L0 
-     /tmp/ccJpICEi.s:518    .text:00000000000001dc .L0 
-     /tmp/ccJpICEi.s:525    .text:00000000000001f4 .L0 
-     /tmp/ccJpICEi.s:526    .text:00000000000001f8 .L0 
-     /tmp/ccJpICEi.s:527    .text:00000000000001f8 .L0 
-     /tmp/ccJpICEi.s:529    .text:00000000000001fc .L0 
-     /tmp/ccJpICEi.s:531    .text:0000000000000200 .L0 
-     /tmp/ccJpICEi.s:505    .text:00000000000001d0 _ZN6ThreadC1Ev
-     /tmp/ccJpICEi.s:539    .text:0000000000000200 _ZN6Thread5startEv
-     /tmp/ccJpICEi.s:542    .text:0000000000000200 .L0 
-     /tmp/ccJpICEi.s:544    .text:0000000000000200 .L0 
-GAS LISTING /tmp/ccJpICEi.s 			page 26
+     /tmp/ccuy8gcz.s:413    .text:0000000000000154 .L0 
+     /tmp/ccuy8gcz.s:416    .text:000000000000015c .L0 
+     /tmp/ccuy8gcz.s:417    .text:000000000000015c .L0 
+     /tmp/ccuy8gcz.s:419    .text:0000000000000160 .L0 
+     /tmp/ccuy8gcz.s:421    .text:0000000000000160 .L0 
+     /tmp/ccuy8gcz.s:422    .text:0000000000000160 .L0 
+     /tmp/ccuy8gcz.s:425    .text:0000000000000168 .L0 
+     /tmp/ccuy8gcz.s:426    .text:000000000000016c .L0 
+     /tmp/ccuy8gcz.s:428    .text:0000000000000170 .L0 
+     /tmp/ccuy8gcz.s:429    .text:0000000000000170 .L0 
+     /tmp/ccuy8gcz.s:431    .text:0000000000000174 .L0 
+     /tmp/ccuy8gcz.s:433    .text:0000000000000178 .L0 
+     /tmp/ccuy8gcz.s:439    .text:0000000000000178 _ZN7Console4putcEc
+     /tmp/ccuy8gcz.s:442    .text:0000000000000178 .L0 
+     /tmp/ccuy8gcz.s:444    .text:0000000000000178 .L0 
+     /tmp/ccuy8gcz.s:445    .text:000000000000017c .L0 
+     /tmp/ccuy8gcz.s:448    .text:0000000000000184 .L0 
+     /tmp/ccuy8gcz.s:449    .text:0000000000000184 .L0 
+     /tmp/ccuy8gcz.s:451    .text:0000000000000188 .L0 
+     /tmp/ccuy8gcz.s:453    .text:0000000000000188 .L0 
+     /tmp/ccuy8gcz.s:454    .text:0000000000000188 .L0 
+     /tmp/ccuy8gcz.s:457    .text:0000000000000190 .L0 
+     /tmp/ccuy8gcz.s:458    .text:0000000000000194 .L0 
+     /tmp/ccuy8gcz.s:460    .text:0000000000000198 .L0 
+     /tmp/ccuy8gcz.s:461    .text:0000000000000198 .L0 
+     /tmp/ccuy8gcz.s:463    .text:000000000000019c .L0 
+     /tmp/ccuy8gcz.s:465    .text:00000000000001a0 .L0 
+     /tmp/ccuy8gcz.s:471    .text:00000000000001a0 _ZN6ThreadC2EPFvPvES0_
+     /tmp/ccuy8gcz.s:474    .text:00000000000001a0 .L0 
+     /tmp/ccuy8gcz.s:476    .text:00000000000001a0 .L0 
+     /tmp/ccuy8gcz.s:477    .text:00000000000001a4 .L0 
+     /tmp/ccuy8gcz.s:479    .text:00000000000001a8 .L0 
+     /tmp/ccuy8gcz.s:481    .text:00000000000001ac .L0 
+     /tmp/ccuy8gcz.s:917    .data.rel.ro.local._ZTV6Thread:0000000000000000 _ZTV6Thread
+     /tmp/ccuy8gcz.s:484    .text:00000000000001ac .L0 
+     /tmp/ccuy8gcz.s:491    .text:00000000000001c4 .L0 
+     /tmp/ccuy8gcz.s:492    .text:00000000000001c8 .L0 
+     /tmp/ccuy8gcz.s:493    .text:00000000000001c8 .L0 
+     /tmp/ccuy8gcz.s:495    .text:00000000000001cc .L0 
+     /tmp/ccuy8gcz.s:497    .text:00000000000001d0 .L0 
+     /tmp/ccuy8gcz.s:471    .text:00000000000001a0 _ZN6ThreadC1EPFvPvES0_
+     /tmp/ccuy8gcz.s:505    .text:00000000000001d0 _ZN6ThreadC2Ev
+     /tmp/ccuy8gcz.s:508    .text:00000000000001d0 .L0 
+     /tmp/ccuy8gcz.s:510    .text:00000000000001d0 .L0 
+     /tmp/ccuy8gcz.s:511    .text:00000000000001d4 .L0 
+     /tmp/ccuy8gcz.s:513    .text:00000000000001d8 .L0 
+     /tmp/ccuy8gcz.s:515    .text:00000000000001dc .L0 
+     /tmp/ccuy8gcz.s:518    .text:00000000000001dc .L0 
+     /tmp/ccuy8gcz.s:525    .text:00000000000001f4 .L0 
+     /tmp/ccuy8gcz.s:526    .text:00000000000001f8 .L0 
+     /tmp/ccuy8gcz.s:527    .text:00000000000001f8 .L0 
+     /tmp/ccuy8gcz.s:529    .text:00000000000001fc .L0 
+     /tmp/ccuy8gcz.s:531    .text:0000000000000200 .L0 
+     /tmp/ccuy8gcz.s:505    .text:00000000000001d0 _ZN6ThreadC1Ev
+     /tmp/ccuy8gcz.s:539    .text:0000000000000200 _ZN6Thread5startEv
+     /tmp/ccuy8gcz.s:542    .text:0000000000000200 .L0 
+     /tmp/ccuy8gcz.s:544    .text:0000000000000200 .L0 
+GAS LISTING /tmp/ccuy8gcz.s 			page 26
 
 
-     /tmp/ccJpICEi.s:545    .text:0000000000000200 .L0 
-     /tmp/ccJpICEi.s:546    .text:0000000000000200 .L0 
-     /tmp/ccJpICEi.s:548    .text:0000000000000204 .L0 
-     /tmp/ccJpICEi.s:550    .text:0000000000000208 .L0 
-     /tmp/ccJpICEi.s:551    .text:000000000000020c .L0 
-     /tmp/ccJpICEi.s:554    .text:0000000000000214 .L0 
-     /tmp/ccJpICEi.s:555    .text:0000000000000214 .L0 
-     /tmp/ccJpICEi.s:557    .text:0000000000000218 .L0 
-     /tmp/ccJpICEi.s:559    .text:0000000000000218 .L0 
-     /tmp/ccJpICEi.s:560    .text:0000000000000218 .L0 
-     /tmp/ccJpICEi.s:567    .text:0000000000000230 .L0 
-     /tmp/ccJpICEi.s:568    .text:0000000000000234 .L0 
-     /tmp/ccJpICEi.s:570    .text:0000000000000238 .L0 
-     /tmp/ccJpICEi.s:571    .text:0000000000000238 .L0 
-     /tmp/ccJpICEi.s:573    .text:000000000000023c .L0 
-     /tmp/ccJpICEi.s:578    .text:0000000000000240 .L0 
-     /tmp/ccJpICEi.s:581    .text:0000000000000244 .L0 
-     /tmp/ccJpICEi.s:582    .text:0000000000000248 .L0 
-     /tmp/ccJpICEi.s:588    .text:0000000000000248 _ZN6Thread8dispatchEv
-     /tmp/ccJpICEi.s:591    .text:0000000000000248 .L0 
-     /tmp/ccJpICEi.s:592    .text:0000000000000248 .L0 
-     /tmp/ccJpICEi.s:593    .text:000000000000024c .L0 
-     /tmp/ccJpICEi.s:596    .text:0000000000000254 .L0 
-     /tmp/ccJpICEi.s:597    .text:0000000000000254 .L0 
-     /tmp/ccJpICEi.s:599    .text:0000000000000258 .L0 
-     /tmp/ccJpICEi.s:601    .text:0000000000000258 .L0 
-     /tmp/ccJpICEi.s:602    .text:0000000000000258 .L0 
-     /tmp/ccJpICEi.s:605    .text:0000000000000260 .L0 
-     /tmp/ccJpICEi.s:606    .text:0000000000000264 .L0 
-     /tmp/ccJpICEi.s:608    .text:0000000000000268 .L0 
-     /tmp/ccJpICEi.s:609    .text:0000000000000268 .L0 
-     /tmp/ccJpICEi.s:611    .text:000000000000026c .L0 
-     /tmp/ccJpICEi.s:613    .text:0000000000000270 .L0 
-     /tmp/ccJpICEi.s:619    .text:0000000000000270 _ZN6Thread5sleepEm
-     /tmp/ccJpICEi.s:622    .text:0000000000000270 .L0 
-     /tmp/ccJpICEi.s:624    .text:0000000000000270 .L0 
-     /tmp/ccJpICEi.s:625    .text:0000000000000274 .L0 
-     /tmp/ccJpICEi.s:628    .text:000000000000027c .L0 
-     /tmp/ccJpICEi.s:629    .text:000000000000027c .L0 
-     /tmp/ccJpICEi.s:631    .text:0000000000000280 .L0 
-     /tmp/ccJpICEi.s:633    .text:0000000000000280 .L0 
-     /tmp/ccJpICEi.s:634    .text:0000000000000280 .L0 
-     /tmp/ccJpICEi.s:637    .text:0000000000000288 .L0 
-     /tmp/ccJpICEi.s:638    .text:000000000000028c .L0 
-     /tmp/ccJpICEi.s:640    .text:0000000000000290 .L0 
-     /tmp/ccJpICEi.s:641    .text:0000000000000290 .L0 
-     /tmp/ccJpICEi.s:643    .text:0000000000000294 .L0 
-     /tmp/ccJpICEi.s:645    .text:0000000000000298 .L0 
-     /tmp/ccJpICEi.s:651    .text:0000000000000298 _ZN14PeriodicThread15periodicWrapperEPv
-     /tmp/ccJpICEi.s:654    .text:0000000000000298 .L0 
-     /tmp/ccJpICEi.s:656    .text:0000000000000298 .L0 
-     /tmp/ccJpICEi.s:657    .text:000000000000029c .L0 
-     /tmp/ccJpICEi.s:661    .text:00000000000002a8 .L0 
-     /tmp/ccJpICEi.s:662    .text:00000000000002a8 .L0 
-     /tmp/ccJpICEi.s:663    .text:00000000000002a8 .L0 
-     /tmp/ccJpICEi.s:665    .text:00000000000002ac .L0 
-     /tmp/ccJpICEi.s:670    .text:00000000000002b0 .L0 
-GAS LISTING /tmp/ccJpICEi.s 			page 27
+     /tmp/ccuy8gcz.s:545    .text:0000000000000200 .L0 
+     /tmp/ccuy8gcz.s:546    .text:0000000000000200 .L0 
+     /tmp/ccuy8gcz.s:548    .text:0000000000000204 .L0 
+     /tmp/ccuy8gcz.s:550    .text:0000000000000208 .L0 
+     /tmp/ccuy8gcz.s:551    .text:000000000000020c .L0 
+     /tmp/ccuy8gcz.s:554    .text:0000000000000214 .L0 
+     /tmp/ccuy8gcz.s:555    .text:0000000000000214 .L0 
+     /tmp/ccuy8gcz.s:557    .text:0000000000000218 .L0 
+     /tmp/ccuy8gcz.s:559    .text:0000000000000218 .L0 
+     /tmp/ccuy8gcz.s:560    .text:0000000000000218 .L0 
+     /tmp/ccuy8gcz.s:567    .text:0000000000000230 .L0 
+     /tmp/ccuy8gcz.s:568    .text:0000000000000234 .L0 
+     /tmp/ccuy8gcz.s:570    .text:0000000000000238 .L0 
+     /tmp/ccuy8gcz.s:571    .text:0000000000000238 .L0 
+     /tmp/ccuy8gcz.s:573    .text:000000000000023c .L0 
+     /tmp/ccuy8gcz.s:578    .text:0000000000000240 .L0 
+     /tmp/ccuy8gcz.s:581    .text:0000000000000244 .L0 
+     /tmp/ccuy8gcz.s:582    .text:0000000000000248 .L0 
+     /tmp/ccuy8gcz.s:588    .text:0000000000000248 _ZN6Thread8dispatchEv
+     /tmp/ccuy8gcz.s:591    .text:0000000000000248 .L0 
+     /tmp/ccuy8gcz.s:592    .text:0000000000000248 .L0 
+     /tmp/ccuy8gcz.s:593    .text:000000000000024c .L0 
+     /tmp/ccuy8gcz.s:596    .text:0000000000000254 .L0 
+     /tmp/ccuy8gcz.s:597    .text:0000000000000254 .L0 
+     /tmp/ccuy8gcz.s:599    .text:0000000000000258 .L0 
+     /tmp/ccuy8gcz.s:601    .text:0000000000000258 .L0 
+     /tmp/ccuy8gcz.s:602    .text:0000000000000258 .L0 
+     /tmp/ccuy8gcz.s:605    .text:0000000000000260 .L0 
+     /tmp/ccuy8gcz.s:606    .text:0000000000000264 .L0 
+     /tmp/ccuy8gcz.s:608    .text:0000000000000268 .L0 
+     /tmp/ccuy8gcz.s:609    .text:0000000000000268 .L0 
+     /tmp/ccuy8gcz.s:611    .text:000000000000026c .L0 
+     /tmp/ccuy8gcz.s:613    .text:0000000000000270 .L0 
+     /tmp/ccuy8gcz.s:619    .text:0000000000000270 _ZN6Thread5sleepEm
+     /tmp/ccuy8gcz.s:622    .text:0000000000000270 .L0 
+     /tmp/ccuy8gcz.s:624    .text:0000000000000270 .L0 
+     /tmp/ccuy8gcz.s:625    .text:0000000000000274 .L0 
+     /tmp/ccuy8gcz.s:628    .text:000000000000027c .L0 
+     /tmp/ccuy8gcz.s:629    .text:000000000000027c .L0 
+     /tmp/ccuy8gcz.s:631    .text:0000000000000280 .L0 
+     /tmp/ccuy8gcz.s:633    .text:0000000000000280 .L0 
+     /tmp/ccuy8gcz.s:634    .text:0000000000000280 .L0 
+     /tmp/ccuy8gcz.s:637    .text:0000000000000288 .L0 
+     /tmp/ccuy8gcz.s:638    .text:000000000000028c .L0 
+     /tmp/ccuy8gcz.s:640    .text:0000000000000290 .L0 
+     /tmp/ccuy8gcz.s:641    .text:0000000000000290 .L0 
+     /tmp/ccuy8gcz.s:643    .text:0000000000000294 .L0 
+     /tmp/ccuy8gcz.s:645    .text:0000000000000298 .L0 
+     /tmp/ccuy8gcz.s:651    .text:0000000000000298 _ZN14PeriodicThread15periodicWrapperEPv
+     /tmp/ccuy8gcz.s:654    .text:0000000000000298 .L0 
+     /tmp/ccuy8gcz.s:656    .text:0000000000000298 .L0 
+     /tmp/ccuy8gcz.s:657    .text:000000000000029c .L0 
+     /tmp/ccuy8gcz.s:661    .text:00000000000002a8 .L0 
+     /tmp/ccuy8gcz.s:662    .text:00000000000002a8 .L0 
+     /tmp/ccuy8gcz.s:663    .text:00000000000002a8 .L0 
+     /tmp/ccuy8gcz.s:665    .text:00000000000002ac .L0 
+     /tmp/ccuy8gcz.s:670    .text:00000000000002b0 .L0 
+GAS LISTING /tmp/ccuy8gcz.s 			page 27
 
 
-     /tmp/ccJpICEi.s:671    .text:00000000000002b0 .L0 
-     /tmp/ccJpICEi.s:672    .text:00000000000002b0 .L0 
-     /tmp/ccJpICEi.s:673    .text:00000000000002b0 .L0 
-     /tmp/ccJpICEi.s:675    .text:00000000000002b4 .L0 
-     /tmp/ccJpICEi.s:677    .text:00000000000002b8 .L0 
-     /tmp/ccJpICEi.s:678    .text:00000000000002b8 .L0 
-     /tmp/ccJpICEi.s:681    .text:00000000000002c0 .L0 
-     /tmp/ccJpICEi.s:685    .text:00000000000002c8 .L0 
-     /tmp/ccJpICEi.s:686    .text:00000000000002c8 .L0 
-     /tmp/ccJpICEi.s:688    .text:00000000000002cc .L0 
-     /tmp/ccJpICEi.s:690    .text:00000000000002d0 .L0 
-     /tmp/ccJpICEi.s:691    .text:00000000000002d0 .L0 
-     /tmp/ccJpICEi.s:696    .text:00000000000002dc .L0 
-     /tmp/ccJpICEi.s:697    .text:00000000000002e0 .L0 
-     /tmp/ccJpICEi.s:699    .text:00000000000002e4 .L0 
-     /tmp/ccJpICEi.s:700    .text:00000000000002e4 .L0 
-     /tmp/ccJpICEi.s:702    .text:00000000000002e8 .L0 
-     /tmp/ccJpICEi.s:705    .text:00000000000002ec .L0 
-     /tmp/ccJpICEi.s:707    .text:00000000000002f0 .L0 
-     /tmp/ccJpICEi.s:713    .text:00000000000002f0 _ZN9SemaphoreC2Ej
-     /tmp/ccJpICEi.s:716    .text:00000000000002f0 .L0 
-     /tmp/ccJpICEi.s:718    .text:00000000000002f0 .L0 
-     /tmp/ccJpICEi.s:719    .text:00000000000002f4 .L0 
-     /tmp/ccJpICEi.s:722    .text:00000000000002fc .L0 
-     /tmp/ccJpICEi.s:723    .text:00000000000002fc .L0 
-     /tmp/ccJpICEi.s:725    .text:0000000000000300 .L0 
-     /tmp/ccJpICEi.s:728    .text:0000000000000300 .L0 
-     /tmp/ccJpICEi.s:732    .text:0000000000000310 .L0 
-     /tmp/ccJpICEi.s:733    .text:0000000000000310 .L0 
-     /tmp/ccJpICEi.s:739    .text:000000000000031c .L0 
-     /tmp/ccJpICEi.s:740    .text:0000000000000320 .L0 
-     /tmp/ccJpICEi.s:742    .text:0000000000000324 .L0 
-     /tmp/ccJpICEi.s:743    .text:0000000000000324 .L0 
-     /tmp/ccJpICEi.s:745    .text:0000000000000328 .L0 
-     /tmp/ccJpICEi.s:747    .text:000000000000032c .L0 
-     /tmp/ccJpICEi.s:713    .text:00000000000002f0 _ZN9SemaphoreC1Ej
-     /tmp/ccJpICEi.s:755    .text:000000000000032c _ZN9Semaphore4waitEv
-     /tmp/ccJpICEi.s:758    .text:000000000000032c .L0 
-     /tmp/ccJpICEi.s:760    .text:000000000000032c .L0 
-     /tmp/ccJpICEi.s:761    .text:0000000000000330 .L0 
-     /tmp/ccJpICEi.s:764    .text:0000000000000338 .L0 
-     /tmp/ccJpICEi.s:765    .text:0000000000000338 .L0 
-     /tmp/ccJpICEi.s:767    .text:000000000000033c .L0 
-     /tmp/ccJpICEi.s:769    .text:000000000000033c .L0 
-     /tmp/ccJpICEi.s:770    .text:000000000000033c .L0 
-     /tmp/ccJpICEi.s:775    .text:0000000000000348 .L0 
-     /tmp/ccJpICEi.s:776    .text:000000000000034c .L0 
-     /tmp/ccJpICEi.s:778    .text:0000000000000350 .L0 
-     /tmp/ccJpICEi.s:779    .text:0000000000000350 .L0 
-     /tmp/ccJpICEi.s:781    .text:0000000000000354 .L0 
-     /tmp/ccJpICEi.s:783    .text:0000000000000358 .L0 
-     /tmp/ccJpICEi.s:789    .text:0000000000000358 _ZN9Semaphore6signalEv
-     /tmp/ccJpICEi.s:792    .text:0000000000000358 .L0 
-     /tmp/ccJpICEi.s:794    .text:0000000000000358 .L0 
-     /tmp/ccJpICEi.s:795    .text:000000000000035c .L0 
-     /tmp/ccJpICEi.s:798    .text:0000000000000364 .L0 
-     /tmp/ccJpICEi.s:799    .text:0000000000000364 .L0 
-GAS LISTING /tmp/ccJpICEi.s 			page 28
+     /tmp/ccuy8gcz.s:671    .text:00000000000002b0 .L0 
+     /tmp/ccuy8gcz.s:672    .text:00000000000002b0 .L0 
+     /tmp/ccuy8gcz.s:673    .text:00000000000002b0 .L0 
+     /tmp/ccuy8gcz.s:675    .text:00000000000002b4 .L0 
+     /tmp/ccuy8gcz.s:677    .text:00000000000002b8 .L0 
+     /tmp/ccuy8gcz.s:678    .text:00000000000002b8 .L0 
+     /tmp/ccuy8gcz.s:681    .text:00000000000002c0 .L0 
+     /tmp/ccuy8gcz.s:685    .text:00000000000002c8 .L0 
+     /tmp/ccuy8gcz.s:686    .text:00000000000002c8 .L0 
+     /tmp/ccuy8gcz.s:688    .text:00000000000002cc .L0 
+     /tmp/ccuy8gcz.s:690    .text:00000000000002d0 .L0 
+     /tmp/ccuy8gcz.s:691    .text:00000000000002d0 .L0 
+     /tmp/ccuy8gcz.s:696    .text:00000000000002dc .L0 
+     /tmp/ccuy8gcz.s:697    .text:00000000000002e0 .L0 
+     /tmp/ccuy8gcz.s:699    .text:00000000000002e4 .L0 
+     /tmp/ccuy8gcz.s:700    .text:00000000000002e4 .L0 
+     /tmp/ccuy8gcz.s:702    .text:00000000000002e8 .L0 
+     /tmp/ccuy8gcz.s:705    .text:00000000000002ec .L0 
+     /tmp/ccuy8gcz.s:707    .text:00000000000002f0 .L0 
+     /tmp/ccuy8gcz.s:713    .text:00000000000002f0 _ZN9SemaphoreC2Ej
+     /tmp/ccuy8gcz.s:716    .text:00000000000002f0 .L0 
+     /tmp/ccuy8gcz.s:718    .text:00000000000002f0 .L0 
+     /tmp/ccuy8gcz.s:719    .text:00000000000002f4 .L0 
+     /tmp/ccuy8gcz.s:722    .text:00000000000002fc .L0 
+     /tmp/ccuy8gcz.s:723    .text:00000000000002fc .L0 
+     /tmp/ccuy8gcz.s:725    .text:0000000000000300 .L0 
+     /tmp/ccuy8gcz.s:728    .text:0000000000000300 .L0 
+     /tmp/ccuy8gcz.s:732    .text:0000000000000310 .L0 
+     /tmp/ccuy8gcz.s:733    .text:0000000000000310 .L0 
+     /tmp/ccuy8gcz.s:739    .text:000000000000031c .L0 
+     /tmp/ccuy8gcz.s:740    .text:0000000000000320 .L0 
+     /tmp/ccuy8gcz.s:742    .text:0000000000000324 .L0 
+     /tmp/ccuy8gcz.s:743    .text:0000000000000324 .L0 
+     /tmp/ccuy8gcz.s:745    .text:0000000000000328 .L0 
+     /tmp/ccuy8gcz.s:747    .text:000000000000032c .L0 
+     /tmp/ccuy8gcz.s:713    .text:00000000000002f0 _ZN9SemaphoreC1Ej
+     /tmp/ccuy8gcz.s:755    .text:000000000000032c _ZN9Semaphore4waitEv
+     /tmp/ccuy8gcz.s:758    .text:000000000000032c .L0 
+     /tmp/ccuy8gcz.s:760    .text:000000000000032c .L0 
+     /tmp/ccuy8gcz.s:761    .text:0000000000000330 .L0 
+     /tmp/ccuy8gcz.s:764    .text:0000000000000338 .L0 
+     /tmp/ccuy8gcz.s:765    .text:0000000000000338 .L0 
+     /tmp/ccuy8gcz.s:767    .text:000000000000033c .L0 
+     /tmp/ccuy8gcz.s:769    .text:000000000000033c .L0 
+     /tmp/ccuy8gcz.s:770    .text:000000000000033c .L0 
+     /tmp/ccuy8gcz.s:775    .text:0000000000000348 .L0 
+     /tmp/ccuy8gcz.s:776    .text:000000000000034c .L0 
+     /tmp/ccuy8gcz.s:778    .text:0000000000000350 .L0 
+     /tmp/ccuy8gcz.s:779    .text:0000000000000350 .L0 
+     /tmp/ccuy8gcz.s:781    .text:0000000000000354 .L0 
+     /tmp/ccuy8gcz.s:783    .text:0000000000000358 .L0 
+     /tmp/ccuy8gcz.s:789    .text:0000000000000358 _ZN9Semaphore6signalEv
+     /tmp/ccuy8gcz.s:792    .text:0000000000000358 .L0 
+     /tmp/ccuy8gcz.s:794    .text:0000000000000358 .L0 
+     /tmp/ccuy8gcz.s:795    .text:000000000000035c .L0 
+     /tmp/ccuy8gcz.s:798    .text:0000000000000364 .L0 
+     /tmp/ccuy8gcz.s:799    .text:0000000000000364 .L0 
+GAS LISTING /tmp/ccuy8gcz.s 			page 28
 
 
-     /tmp/ccJpICEi.s:801    .text:0000000000000368 .L0 
-     /tmp/ccJpICEi.s:803    .text:0000000000000368 .L0 
-     /tmp/ccJpICEi.s:804    .text:0000000000000368 .L0 
-     /tmp/ccJpICEi.s:809    .text:0000000000000374 .L0 
-     /tmp/ccJpICEi.s:810    .text:0000000000000378 .L0 
-     /tmp/ccJpICEi.s:812    .text:000000000000037c .L0 
-     /tmp/ccJpICEi.s:813    .text:000000000000037c .L0 
-     /tmp/ccJpICEi.s:815    .text:0000000000000380 .L0 
-     /tmp/ccJpICEi.s:817    .text:0000000000000384 .L0 
-     /tmp/ccJpICEi.s:823    .text:0000000000000384 _ZN14PeriodicThreadC2Em
-     /tmp/ccJpICEi.s:826    .text:0000000000000384 .L0 
-     /tmp/ccJpICEi.s:828    .text:0000000000000384 .L0 
-     /tmp/ccJpICEi.s:829    .text:0000000000000388 .L0 
-     /tmp/ccJpICEi.s:834    .text:0000000000000398 .L0 
-     /tmp/ccJpICEi.s:835    .text:0000000000000398 .L0 
-     /tmp/ccJpICEi.s:836    .text:0000000000000398 .L0 
-     /tmp/ccJpICEi.s:837    .text:0000000000000398 .L0 
-     /tmp/ccJpICEi.s:839    .text:000000000000039c .L0 
-     /tmp/ccJpICEi.s:844    .text:00000000000003a4 .L0 
-     /tmp/ccJpICEi.s:854    .text:00000000000003c8 .L0 
-     /tmp/ccJpICEi.s:855    .text:00000000000003cc .L0 
-     /tmp/ccJpICEi.s:857    .text:00000000000003d0 .L0 
-     /tmp/ccJpICEi.s:858    .text:00000000000003d0 .L0 
-     /tmp/ccJpICEi.s:860    .text:00000000000003d4 .L0 
-     /tmp/ccJpICEi.s:863    .text:00000000000003d8 .L0 
-     /tmp/ccJpICEi.s:866    .text:00000000000003dc .L0 
-     /tmp/ccJpICEi.s:868    .text:00000000000003e0 .L0 
-     /tmp/ccJpICEi.s:823    .text:0000000000000384 _ZN14PeriodicThreadC1Em
-     /tmp/ccJpICEi.s:876    .text:00000000000003e0 _ZN14PeriodicThread9terminateEv
-     /tmp/ccJpICEi.s:879    .text:00000000000003e0 .L0 
-     /tmp/ccJpICEi.s:881    .text:00000000000003e0 .L0 
-     /tmp/ccJpICEi.s:882    .text:00000000000003e4 .L0 
-     /tmp/ccJpICEi.s:884    .text:00000000000003e8 .L0 
-     /tmp/ccJpICEi.s:886    .text:00000000000003ec .L0 
-     /tmp/ccJpICEi.s:888    .text:00000000000003ec .L0 
-     /tmp/ccJpICEi.s:889    .text:00000000000003ec .L0 
-     /tmp/ccJpICEi.s:891    .text:00000000000003f0 .L0 
-     /tmp/ccJpICEi.s:892    .text:00000000000003f4 .L0 
-     /tmp/ccJpICEi.s:893    .text:00000000000003f4 .L0 
-     /tmp/ccJpICEi.s:895    .text:00000000000003f8 .L0 
-     /tmp/ccJpICEi.s:897    .text:00000000000003fc .L0 
-     /tmp/ccJpICEi.s:32     .text._ZN6Thread3runEv:0000000000000018 .L0 
-     /tmp/ccJpICEi.s:57     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000018 .L0 
-     /tmp/ccJpICEi.s:937    .text:00000000000003fc .L0 
-     /tmp/ccJpICEi.s:171    .text._ZN14PeriodicThreadD2Ev:0000000000000024 .L0 
-     /tmp/ccJpICEi.s:404    .text._ZN14PeriodicThreadD0Ev:0000000000000034 .L0 
-     /tmp/ccJpICEi.s:184    .text:0000000000000058 .L0 
-     /tmp/ccJpICEi.s:484    .text:00000000000001ac .L0 
-     /tmp/ccJpICEi.s:518    .text:00000000000001dc .L0 
-     /tmp/ccJpICEi.s:561    .text:000000000000021c .L0 
-     /tmp/ccJpICEi.s:728    .text:0000000000000300 .L0 
-     /tmp/ccJpICEi.s:845    .text:00000000000003a8 .L0 
-     /tmp/ccJpICEi.s:849    .text:00000000000003b8 .L0 
-     /tmp/ccJpICEi.s:126    .text:0000000000000048 .L8
-     /tmp/ccJpICEi.s:114    .text:0000000000000038 .L7
-     /tmp/ccJpICEi.s:217    .text:0000000000000094 .L16
-     /tmp/ccJpICEi.s:576    .text:0000000000000240 .L39
-GAS LISTING /tmp/ccJpICEi.s 			page 29
+     /tmp/ccuy8gcz.s:801    .text:0000000000000368 .L0 
+     /tmp/ccuy8gcz.s:803    .text:0000000000000368 .L0 
+     /tmp/ccuy8gcz.s:804    .text:0000000000000368 .L0 
+     /tmp/ccuy8gcz.s:809    .text:0000000000000374 .L0 
+     /tmp/ccuy8gcz.s:810    .text:0000000000000378 .L0 
+     /tmp/ccuy8gcz.s:812    .text:000000000000037c .L0 
+     /tmp/ccuy8gcz.s:813    .text:000000000000037c .L0 
+     /tmp/ccuy8gcz.s:815    .text:0000000000000380 .L0 
+     /tmp/ccuy8gcz.s:817    .text:0000000000000384 .L0 
+     /tmp/ccuy8gcz.s:823    .text:0000000000000384 _ZN14PeriodicThreadC2Em
+     /tmp/ccuy8gcz.s:826    .text:0000000000000384 .L0 
+     /tmp/ccuy8gcz.s:828    .text:0000000000000384 .L0 
+     /tmp/ccuy8gcz.s:829    .text:0000000000000388 .L0 
+     /tmp/ccuy8gcz.s:834    .text:0000000000000398 .L0 
+     /tmp/ccuy8gcz.s:835    .text:0000000000000398 .L0 
+     /tmp/ccuy8gcz.s:836    .text:0000000000000398 .L0 
+     /tmp/ccuy8gcz.s:837    .text:0000000000000398 .L0 
+     /tmp/ccuy8gcz.s:839    .text:000000000000039c .L0 
+     /tmp/ccuy8gcz.s:844    .text:00000000000003a4 .L0 
+     /tmp/ccuy8gcz.s:854    .text:00000000000003c8 .L0 
+     /tmp/ccuy8gcz.s:855    .text:00000000000003cc .L0 
+     /tmp/ccuy8gcz.s:857    .text:00000000000003d0 .L0 
+     /tmp/ccuy8gcz.s:858    .text:00000000000003d0 .L0 
+     /tmp/ccuy8gcz.s:860    .text:00000000000003d4 .L0 
+     /tmp/ccuy8gcz.s:863    .text:00000000000003d8 .L0 
+     /tmp/ccuy8gcz.s:866    .text:00000000000003dc .L0 
+     /tmp/ccuy8gcz.s:868    .text:00000000000003e0 .L0 
+     /tmp/ccuy8gcz.s:823    .text:0000000000000384 _ZN14PeriodicThreadC1Em
+     /tmp/ccuy8gcz.s:876    .text:00000000000003e0 _ZN14PeriodicThread9terminateEv
+     /tmp/ccuy8gcz.s:879    .text:00000000000003e0 .L0 
+     /tmp/ccuy8gcz.s:881    .text:00000000000003e0 .L0 
+     /tmp/ccuy8gcz.s:882    .text:00000000000003e4 .L0 
+     /tmp/ccuy8gcz.s:884    .text:00000000000003e8 .L0 
+     /tmp/ccuy8gcz.s:886    .text:00000000000003ec .L0 
+     /tmp/ccuy8gcz.s:888    .text:00000000000003ec .L0 
+     /tmp/ccuy8gcz.s:889    .text:00000000000003ec .L0 
+     /tmp/ccuy8gcz.s:891    .text:00000000000003f0 .L0 
+     /tmp/ccuy8gcz.s:892    .text:00000000000003f4 .L0 
+     /tmp/ccuy8gcz.s:893    .text:00000000000003f4 .L0 
+     /tmp/ccuy8gcz.s:895    .text:00000000000003f8 .L0 
+     /tmp/ccuy8gcz.s:897    .text:00000000000003fc .L0 
+     /tmp/ccuy8gcz.s:32     .text._ZN6Thread3runEv:0000000000000018 .L0 
+     /tmp/ccuy8gcz.s:57     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000018 .L0 
+     /tmp/ccuy8gcz.s:937    .text:00000000000003fc .L0 
+     /tmp/ccuy8gcz.s:171    .text._ZN14PeriodicThreadD2Ev:0000000000000024 .L0 
+     /tmp/ccuy8gcz.s:404    .text._ZN14PeriodicThreadD0Ev:0000000000000034 .L0 
+     /tmp/ccuy8gcz.s:184    .text:0000000000000058 .L0 
+     /tmp/ccuy8gcz.s:484    .text:00000000000001ac .L0 
+     /tmp/ccuy8gcz.s:518    .text:00000000000001dc .L0 
+     /tmp/ccuy8gcz.s:561    .text:000000000000021c .L0 
+     /tmp/ccuy8gcz.s:728    .text:0000000000000300 .L0 
+     /tmp/ccuy8gcz.s:845    .text:00000000000003a8 .L0 
+     /tmp/ccuy8gcz.s:849    .text:00000000000003b8 .L0 
+     /tmp/ccuy8gcz.s:126    .text:0000000000000048 .L8
+     /tmp/ccuy8gcz.s:114    .text:0000000000000038 .L7
+     /tmp/ccuy8gcz.s:217    .text:0000000000000094 .L16
+     /tmp/ccuy8gcz.s:576    .text:0000000000000240 .L39
+GAS LISTING /tmp/ccuy8gcz.s 			page 29
 
 
-     /tmp/ccJpICEi.s:694    .text:00000000000002dc .L48
-     /tmp/ccJpICEi.s:669    .text:00000000000002b0 .L50
-     /tmp/ccJpICEi.s:157    .text._ZN14PeriodicThreadD2Ev:000000000000000c .L0 
-     /tmp/ccJpICEi.s:386    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .L0 
-     /tmp/ccJpICEi.s:2242   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
-     /tmp/ccJpICEi.s:3814   .debug_str:0000000000000599 .LASF101
-     /tmp/ccJpICEi.s:3788   .debug_str:00000000000004c1 .LASF102
-     /tmp/ccJpICEi.s:3668   .debug_str:0000000000000169 .LASF103
-     /tmp/ccJpICEi.s:3608   .debug_ranges:0000000000000000 .Ldebug_ranges0
-     /tmp/ccJpICEi.s:3622   .debug_line:0000000000000000 .Ldebug_line0
-     /tmp/ccJpICEi.s:3746   .debug_str:000000000000038f .LASF0
-     /tmp/ccJpICEi.s:3758   .debug_str:00000000000003d9 .LASF1
-     /tmp/ccJpICEi.s:3736   .debug_str:0000000000000342 .LASF2
-     /tmp/ccJpICEi.s:3716   .debug_str:00000000000002cd .LASF4
-     /tmp/ccJpICEi.s:3796   .debug_str:00000000000004ff .LASF3
-     /tmp/ccJpICEi.s:3646   .debug_str:00000000000000a8 .LASF5
-     /tmp/ccJpICEi.s:3676   .debug_str:00000000000001bf .LASF6
-     /tmp/ccJpICEi.s:3762   .debug_str:00000000000003ff .LASF7
-     /tmp/ccJpICEi.s:3744   .debug_str:000000000000037c .LASF8
-     /tmp/ccJpICEi.s:3826   .debug_str:00000000000006a8 .LASF9
-     /tmp/ccJpICEi.s:3702   .debug_str:000000000000027b .LASF10
-     /tmp/ccJpICEi.s:3772   .debug_str:0000000000000440 .LASF11
-     /tmp/ccJpICEi.s:3816   .debug_str:000000000000065d .LASF12
-     /tmp/ccJpICEi.s:3648   .debug_str:00000000000000af .LASF13
-     /tmp/ccJpICEi.s:3628   .debug_str:0000000000000013 .LASF14
-     /tmp/ccJpICEi.s:3658   .debug_str:0000000000000108 .LASF15
-     /tmp/ccJpICEi.s:3792   .debug_str:00000000000004e0 .LASF16
-     /tmp/ccJpICEi.s:3670   .debug_str:000000000000018c .LASF17
-     /tmp/ccJpICEi.s:3624   .debug_str:0000000000000000 .LASF18
-     /tmp/ccJpICEi.s:3712   .debug_str:00000000000002c0 .LASF20
-     /tmp/ccJpICEi.s:3678   .debug_str:00000000000001c6 .LASF19
-     /tmp/ccJpICEi.s:3714   .debug_str:00000000000002c8 .LASF21
-     /tmp/ccJpICEi.s:3710   .debug_str:00000000000002b8 .LASF104
-     /tmp/ccJpICEi.s:3630   .debug_str:0000000000000023 .LASF96
-     /tmp/ccJpICEi.s:3654   .debug_str:00000000000000e3 .LASF105
-     /tmp/ccJpICEi.s:3738   .debug_str:0000000000000350 .LASF23
-     /tmp/ccJpICEi.s:3760   .debug_str:00000000000003ec .LASF46
-     /tmp/ccJpICEi.s:3764   .debug_str:0000000000000412 .LASF22
-     /tmp/ccJpICEi.s:3626   .debug_str:0000000000000009 .LASF24
-     /tmp/ccJpICEi.s:3728   .debug_str:000000000000030a .LASF30
-     /tmp/ccJpICEi.s:3644   .debug_str:0000000000000098 .LASF32
-     /tmp/ccJpICEi.s:3820   .debug_str:0000000000000684 .LASF34
-     /tmp/ccJpICEi.s:3786   .debug_str:00000000000004b6 .LASF36
-     /tmp/ccJpICEi.s:3656   .debug_str:00000000000000f6 .LASF38
-     /tmp/ccJpICEi.s:3682   .debug_str:00000000000001d5 .LASF25
-     /tmp/ccJpICEi.s:3782   .debug_str:000000000000048a .LASF27
-     /tmp/ccJpICEi.s:3766   .debug_str:0000000000000417 .LASF26
-     /tmp/ccJpICEi.s:3784   .debug_str:000000000000049f .LASF28
-     /tmp/ccJpICEi.s:3842   .debug_str:0000000000000723 .LASF48
-     /tmp/ccJpICEi.s:3828   .debug_str:00000000000006b8 .LASF106
-     /tmp/ccJpICEi.s:3822   .debug_str:0000000000000696 .LASF29
-     /tmp/ccJpICEi.s:3740   .debug_str:0000000000000355 .LASF31
-     /tmp/ccJpICEi.s:3734   .debug_str:0000000000000335 .LASF33
-     /tmp/ccJpICEi.s:3776   .debug_str:0000000000000465 .LASF35
-     /tmp/ccJpICEi.s:3726   .debug_str:0000000000000302 .LASF37
-     /tmp/ccJpICEi.s:3754   .debug_str:00000000000003c4 .LASF39
-     /tmp/ccJpICEi.s:3756   .debug_str:00000000000003d3 .LASF40
-GAS LISTING /tmp/ccJpICEi.s 			page 30
+     /tmp/ccuy8gcz.s:694    .text:00000000000002dc .L48
+     /tmp/ccuy8gcz.s:669    .text:00000000000002b0 .L50
+     /tmp/ccuy8gcz.s:157    .text._ZN14PeriodicThreadD2Ev:000000000000000c .L0 
+     /tmp/ccuy8gcz.s:386    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .L0 
+     /tmp/ccuy8gcz.s:2242   .debug_abbrev:0000000000000000 .Ldebug_abbrev0
+     /tmp/ccuy8gcz.s:3814   .debug_str:0000000000000599 .LASF101
+     /tmp/ccuy8gcz.s:3788   .debug_str:00000000000004c1 .LASF102
+     /tmp/ccuy8gcz.s:3668   .debug_str:0000000000000169 .LASF103
+     /tmp/ccuy8gcz.s:3608   .debug_ranges:0000000000000000 .Ldebug_ranges0
+     /tmp/ccuy8gcz.s:3622   .debug_line:0000000000000000 .Ldebug_line0
+     /tmp/ccuy8gcz.s:3746   .debug_str:000000000000038f .LASF0
+     /tmp/ccuy8gcz.s:3758   .debug_str:00000000000003d9 .LASF1
+     /tmp/ccuy8gcz.s:3736   .debug_str:0000000000000342 .LASF2
+     /tmp/ccuy8gcz.s:3716   .debug_str:00000000000002cd .LASF4
+     /tmp/ccuy8gcz.s:3796   .debug_str:00000000000004ff .LASF3
+     /tmp/ccuy8gcz.s:3646   .debug_str:00000000000000a8 .LASF5
+     /tmp/ccuy8gcz.s:3676   .debug_str:00000000000001bf .LASF6
+     /tmp/ccuy8gcz.s:3762   .debug_str:00000000000003ff .LASF7
+     /tmp/ccuy8gcz.s:3744   .debug_str:000000000000037c .LASF8
+     /tmp/ccuy8gcz.s:3826   .debug_str:00000000000006a8 .LASF9
+     /tmp/ccuy8gcz.s:3702   .debug_str:000000000000027b .LASF10
+     /tmp/ccuy8gcz.s:3772   .debug_str:0000000000000440 .LASF11
+     /tmp/ccuy8gcz.s:3816   .debug_str:000000000000065d .LASF12
+     /tmp/ccuy8gcz.s:3648   .debug_str:00000000000000af .LASF13
+     /tmp/ccuy8gcz.s:3628   .debug_str:0000000000000013 .LASF14
+     /tmp/ccuy8gcz.s:3658   .debug_str:0000000000000108 .LASF15
+     /tmp/ccuy8gcz.s:3792   .debug_str:00000000000004e0 .LASF16
+     /tmp/ccuy8gcz.s:3670   .debug_str:000000000000018c .LASF17
+     /tmp/ccuy8gcz.s:3624   .debug_str:0000000000000000 .LASF18
+     /tmp/ccuy8gcz.s:3712   .debug_str:00000000000002c0 .LASF20
+     /tmp/ccuy8gcz.s:3678   .debug_str:00000000000001c6 .LASF19
+     /tmp/ccuy8gcz.s:3714   .debug_str:00000000000002c8 .LASF21
+     /tmp/ccuy8gcz.s:3710   .debug_str:00000000000002b8 .LASF104
+     /tmp/ccuy8gcz.s:3630   .debug_str:0000000000000023 .LASF96
+     /tmp/ccuy8gcz.s:3654   .debug_str:00000000000000e3 .LASF105
+     /tmp/ccuy8gcz.s:3738   .debug_str:0000000000000350 .LASF23
+     /tmp/ccuy8gcz.s:3760   .debug_str:00000000000003ec .LASF46
+     /tmp/ccuy8gcz.s:3764   .debug_str:0000000000000412 .LASF22
+     /tmp/ccuy8gcz.s:3626   .debug_str:0000000000000009 .LASF24
+     /tmp/ccuy8gcz.s:3728   .debug_str:000000000000030a .LASF30
+     /tmp/ccuy8gcz.s:3644   .debug_str:0000000000000098 .LASF32
+     /tmp/ccuy8gcz.s:3820   .debug_str:0000000000000684 .LASF34
+     /tmp/ccuy8gcz.s:3786   .debug_str:00000000000004b6 .LASF36
+     /tmp/ccuy8gcz.s:3656   .debug_str:00000000000000f6 .LASF38
+     /tmp/ccuy8gcz.s:3682   .debug_str:00000000000001d5 .LASF25
+     /tmp/ccuy8gcz.s:3782   .debug_str:000000000000048a .LASF27
+     /tmp/ccuy8gcz.s:3766   .debug_str:0000000000000417 .LASF26
+     /tmp/ccuy8gcz.s:3784   .debug_str:000000000000049f .LASF28
+     /tmp/ccuy8gcz.s:3842   .debug_str:0000000000000723 .LASF48
+     /tmp/ccuy8gcz.s:3828   .debug_str:00000000000006b8 .LASF106
+     /tmp/ccuy8gcz.s:3822   .debug_str:0000000000000696 .LASF29
+     /tmp/ccuy8gcz.s:3740   .debug_str:0000000000000355 .LASF31
+     /tmp/ccuy8gcz.s:3734   .debug_str:0000000000000335 .LASF33
+     /tmp/ccuy8gcz.s:3776   .debug_str:0000000000000465 .LASF35
+     /tmp/ccuy8gcz.s:3726   .debug_str:0000000000000302 .LASF37
+     /tmp/ccuy8gcz.s:3754   .debug_str:00000000000003c4 .LASF39
+     /tmp/ccuy8gcz.s:3756   .debug_str:00000000000003d3 .LASF40
+GAS LISTING /tmp/ccuy8gcz.s 			page 30
 
 
-     /tmp/ccJpICEi.s:3698   .debug_str:0000000000000259 .LASF41
-     /tmp/ccJpICEi.s:3748   .debug_str:000000000000039c .LASF107
-     /tmp/ccJpICEi.s:3692   .debug_str:0000000000000222 .LASF108
-     /tmp/ccJpICEi.s:3846   .debug_str:0000000000000751 .LASF42
-     /tmp/ccJpICEi.s:3704   .debug_str:0000000000000289 .LASF43
-     /tmp/ccJpICEi.s:3700   .debug_str:000000000000026c .LASF44
-     /tmp/ccJpICEi.s:3684   .debug_str:00000000000001da .LASF109
-     /tmp/ccJpICEi.s:3804   .debug_str:0000000000000535 .LASF45
-     /tmp/ccJpICEi.s:3774   .debug_str:000000000000044f .LASF47
-     /tmp/ccJpICEi.s:3722   .debug_str:00000000000002f3 .LASF49
-     /tmp/ccJpICEi.s:3768   .debug_str:000000000000041e .LASF50
-     /tmp/ccJpICEi.s:3636   .debug_str:000000000000004a .LASF51
-     /tmp/ccJpICEi.s:3836   .debug_str:00000000000006e8 .LASF52
-     /tmp/ccJpICEi.s:3638   .debug_str:0000000000000064 .LASF53
-     /tmp/ccJpICEi.s:3810   .debug_str:000000000000056a .LASF54
-     /tmp/ccJpICEi.s:3642   .debug_str:0000000000000080 .LASF55
-     /tmp/ccJpICEi.s:3632   .debug_str:0000000000000028 .LASF56
-     /tmp/ccJpICEi.s:3662   .debug_str:000000000000011d .LASF110
-     /tmp/ccJpICEi.s:3718   .debug_str:00000000000002d4 .LASF57
-     /tmp/ccJpICEi.s:3686   .debug_str:00000000000001eb .LASF58
-     /tmp/ccJpICEi.s:3806   .debug_str:000000000000053d .LASF59
-     /tmp/ccJpICEi.s:3840   .debug_str:0000000000000713 .LASF111
-     /tmp/ccJpICEi.s:3720   .debug_str:00000000000002db .LASF112
-     /tmp/ccJpICEi.s:3780   .debug_str:0000000000000485 .LASF60
-     /tmp/ccJpICEi.s:3800   .debug_str:000000000000051b .LASF61
-     /tmp/ccJpICEi.s:3818   .debug_str:000000000000066c .LASF62
-     /tmp/ccJpICEi.s:370    .text._ZN14PeriodicThreadD0Ev:0000000000000000 .LFB37
-     /tmp/ccJpICEi.s:402    .text._ZN14PeriodicThreadD0Ev:0000000000000034 .LFE37
-     /tmp/ccJpICEi.s:3254   .debug_loc:0000000000000000 .LLST7
-     /tmp/ccJpICEi.s:383    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .LBB8
-     /tmp/ccJpICEi.s:390    .text._ZN14PeriodicThreadD0Ev:000000000000001c .LBE8
-     /tmp/ccJpICEi.s:3268   .debug_loc:0000000000000039 .LLST8
-     /tmp/ccJpICEi.s:392    .text._ZN14PeriodicThreadD0Ev:0000000000000024 .LVL26
-     /tmp/ccJpICEi.s:3750   .debug_str:00000000000003a5 .LASF63
-     /tmp/ccJpICEi.s:145    .text._ZN14PeriodicThreadD2Ev:0000000000000000 .LFB35
-     /tmp/ccJpICEi.s:167    .text._ZN14PeriodicThreadD2Ev:0000000000000024 .LFE35
-     /tmp/ccJpICEi.s:877    .text:00000000000003e0 .LFB33
-     /tmp/ccJpICEi.s:898    .text:00000000000003fc .LFE33
-     /tmp/ccJpICEi.s:652    .text:0000000000000298 .LFB32
-     /tmp/ccJpICEi.s:708    .text:00000000000002f0 .LFE32
-     /tmp/ccJpICEi.s:3275   .debug_loc:000000000000005c .LLST12
-     /tmp/ccJpICEi.s:3752   .debug_str:00000000000003bd .LASF64
-     /tmp/ccJpICEi.s:3293   .debug_loc:00000000000000a8 .LLST13
-     /tmp/ccJpICEi.s:683    .text:00000000000002c8 .LVL42
-     /tmp/ccJpICEi.s:692    .text:00000000000002d8 .LVL43
-     /tmp/ccJpICEi.s:3694   .debug_str:0000000000000238 .LASF65
-     /tmp/ccJpICEi.s:824    .text:0000000000000384 .LFB30
-     /tmp/ccJpICEi.s:869    .text:00000000000003e0 .LFE30
-     /tmp/ccJpICEi.s:3307   .debug_loc:00000000000000e1 .LLST18
-     /tmp/ccJpICEi.s:3325   .debug_loc:000000000000012d .LLST19
-     /tmp/ccJpICEi.s:848    .text:00000000000003b8 .LVL56
-     /tmp/ccJpICEi.s:790    .text:0000000000000358 .LFB28
-     /tmp/ccJpICEi.s:818    .text:0000000000000384 .LFE28
-     /tmp/ccJpICEi.s:3344   .debug_loc:000000000000017a .LLST17
-     /tmp/ccJpICEi.s:807    .text:0000000000000374 .LVL53
-     /tmp/ccJpICEi.s:756    .text:000000000000032c .LFB27
-     /tmp/ccJpICEi.s:784    .text:0000000000000358 .LFE27
-GAS LISTING /tmp/ccJpICEi.s 			page 31
+     /tmp/ccuy8gcz.s:3698   .debug_str:0000000000000259 .LASF41
+     /tmp/ccuy8gcz.s:3748   .debug_str:000000000000039c .LASF107
+     /tmp/ccuy8gcz.s:3692   .debug_str:0000000000000222 .LASF108
+     /tmp/ccuy8gcz.s:3846   .debug_str:0000000000000751 .LASF42
+     /tmp/ccuy8gcz.s:3704   .debug_str:0000000000000289 .LASF43
+     /tmp/ccuy8gcz.s:3700   .debug_str:000000000000026c .LASF44
+     /tmp/ccuy8gcz.s:3684   .debug_str:00000000000001da .LASF109
+     /tmp/ccuy8gcz.s:3804   .debug_str:0000000000000535 .LASF45
+     /tmp/ccuy8gcz.s:3774   .debug_str:000000000000044f .LASF47
+     /tmp/ccuy8gcz.s:3722   .debug_str:00000000000002f3 .LASF49
+     /tmp/ccuy8gcz.s:3768   .debug_str:000000000000041e .LASF50
+     /tmp/ccuy8gcz.s:3636   .debug_str:000000000000004a .LASF51
+     /tmp/ccuy8gcz.s:3836   .debug_str:00000000000006e8 .LASF52
+     /tmp/ccuy8gcz.s:3638   .debug_str:0000000000000064 .LASF53
+     /tmp/ccuy8gcz.s:3810   .debug_str:000000000000056a .LASF54
+     /tmp/ccuy8gcz.s:3642   .debug_str:0000000000000080 .LASF55
+     /tmp/ccuy8gcz.s:3632   .debug_str:0000000000000028 .LASF56
+     /tmp/ccuy8gcz.s:3662   .debug_str:000000000000011d .LASF110
+     /tmp/ccuy8gcz.s:3718   .debug_str:00000000000002d4 .LASF57
+     /tmp/ccuy8gcz.s:3686   .debug_str:00000000000001eb .LASF58
+     /tmp/ccuy8gcz.s:3806   .debug_str:000000000000053d .LASF59
+     /tmp/ccuy8gcz.s:3840   .debug_str:0000000000000713 .LASF111
+     /tmp/ccuy8gcz.s:3720   .debug_str:00000000000002db .LASF112
+     /tmp/ccuy8gcz.s:3780   .debug_str:0000000000000485 .LASF60
+     /tmp/ccuy8gcz.s:3800   .debug_str:000000000000051b .LASF61
+     /tmp/ccuy8gcz.s:3818   .debug_str:000000000000066c .LASF62
+     /tmp/ccuy8gcz.s:370    .text._ZN14PeriodicThreadD0Ev:0000000000000000 .LFB37
+     /tmp/ccuy8gcz.s:402    .text._ZN14PeriodicThreadD0Ev:0000000000000034 .LFE37
+     /tmp/ccuy8gcz.s:3254   .debug_loc:0000000000000000 .LLST7
+     /tmp/ccuy8gcz.s:383    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .LBB8
+     /tmp/ccuy8gcz.s:390    .text._ZN14PeriodicThreadD0Ev:000000000000001c .LBE8
+     /tmp/ccuy8gcz.s:3268   .debug_loc:0000000000000039 .LLST8
+     /tmp/ccuy8gcz.s:392    .text._ZN14PeriodicThreadD0Ev:0000000000000024 .LVL26
+     /tmp/ccuy8gcz.s:3750   .debug_str:00000000000003a5 .LASF63
+     /tmp/ccuy8gcz.s:145    .text._ZN14PeriodicThreadD2Ev:0000000000000000 .LFB35
+     /tmp/ccuy8gcz.s:167    .text._ZN14PeriodicThreadD2Ev:0000000000000024 .LFE35
+     /tmp/ccuy8gcz.s:877    .text:00000000000003e0 .LFB33
+     /tmp/ccuy8gcz.s:898    .text:00000000000003fc .LFE33
+     /tmp/ccuy8gcz.s:652    .text:0000000000000298 .LFB32
+     /tmp/ccuy8gcz.s:708    .text:00000000000002f0 .LFE32
+     /tmp/ccuy8gcz.s:3275   .debug_loc:000000000000005c .LLST12
+     /tmp/ccuy8gcz.s:3752   .debug_str:00000000000003bd .LASF64
+     /tmp/ccuy8gcz.s:3293   .debug_loc:00000000000000a8 .LLST13
+     /tmp/ccuy8gcz.s:683    .text:00000000000002c8 .LVL42
+     /tmp/ccuy8gcz.s:692    .text:00000000000002d8 .LVL43
+     /tmp/ccuy8gcz.s:3694   .debug_str:0000000000000238 .LASF65
+     /tmp/ccuy8gcz.s:824    .text:0000000000000384 .LFB30
+     /tmp/ccuy8gcz.s:869    .text:00000000000003e0 .LFE30
+     /tmp/ccuy8gcz.s:3307   .debug_loc:00000000000000e1 .LLST18
+     /tmp/ccuy8gcz.s:3325   .debug_loc:000000000000012d .LLST19
+     /tmp/ccuy8gcz.s:848    .text:00000000000003b8 .LVL56
+     /tmp/ccuy8gcz.s:790    .text:0000000000000358 .LFB28
+     /tmp/ccuy8gcz.s:818    .text:0000000000000384 .LFE28
+     /tmp/ccuy8gcz.s:3344   .debug_loc:000000000000017a .LLST17
+     /tmp/ccuy8gcz.s:807    .text:0000000000000374 .LVL53
+     /tmp/ccuy8gcz.s:756    .text:000000000000032c .LFB27
+     /tmp/ccuy8gcz.s:784    .text:0000000000000358 .LFE27
+GAS LISTING /tmp/ccuy8gcz.s 			page 31
 
 
-     /tmp/ccJpICEi.s:3358   .debug_loc:00000000000001b3 .LLST16
-     /tmp/ccJpICEi.s:773    .text:0000000000000348 .LVL50
-     /tmp/ccJpICEi.s:3690   .debug_str:0000000000000210 .LASF66
-     /tmp/ccJpICEi.s:330    .text:0000000000000110 .LFB26
-     /tmp/ccJpICEi.s:363    .text:0000000000000150 .LFE26
-     /tmp/ccJpICEi.s:3372   .debug_loc:00000000000001ec .LLST6
-     /tmp/ccJpICEi.s:347    .text:0000000000000130 .LVL20
-     /tmp/ccJpICEi.s:350    .text:000000000000013c .LVL21
-     /tmp/ccJpICEi.s:3650   .debug_str:00000000000000bf .LASF67
-     /tmp/ccJpICEi.s:176    .text:0000000000000058 .LFB24
-     /tmp/ccJpICEi.s:220    .text:0000000000000098 .LFE24
-     /tmp/ccJpICEi.s:3390   .debug_loc:0000000000000238 .LLST2
-     /tmp/ccJpICEi.s:206    .text:0000000000000084 .LVL12
-     /tmp/ccJpICEi.s:3706   .debug_str:000000000000029c .LASF68
-     /tmp/ccJpICEi.s:3640   .debug_str:000000000000006e .LASF69
-     /tmp/ccJpICEi.s:714    .text:00000000000002f0 .LFB21
-     /tmp/ccJpICEi.s:748    .text:000000000000032c .LFE21
-     /tmp/ccJpICEi.s:3404   .debug_loc:0000000000000271 .LLST14
-     /tmp/ccJpICEi.s:3424   .debug_loc:00000000000002bf .LLST15
-     /tmp/ccJpICEi.s:736    .text:000000000000031c .LVL47
-     /tmp/ccJpICEi.s:620    .text:0000000000000270 .LFB19
-     /tmp/ccJpICEi.s:646    .text:0000000000000298 .LFE19
-     /tmp/ccJpICEi.s:3830   .debug_str:00000000000006c8 .LASF70
-     /tmp/ccJpICEi.s:3438   .debug_loc:00000000000002f8 .LLST11
-     /tmp/ccJpICEi.s:635    .text:0000000000000288 .LVL39
-     /tmp/ccJpICEi.s:589    .text:0000000000000248 .LFB18
-     /tmp/ccJpICEi.s:614    .text:0000000000000270 .LFE18
-     /tmp/ccJpICEi.s:603    .text:0000000000000260 .LVL37
-     /tmp/ccJpICEi.s:540    .text:0000000000000200 .LFB17
-     /tmp/ccJpICEi.s:583    .text:0000000000000248 .LFE17
-     /tmp/ccJpICEi.s:3452   .debug_loc:0000000000000331 .LLST10
-     /tmp/ccJpICEi.s:565    .text:0000000000000230 .LVL34
-     /tmp/ccJpICEi.s:89     .text:0000000000000018 .LFB16
-     /tmp/ccJpICEi.s:138    .text:0000000000000058 .LFE16
-     /tmp/ccJpICEi.s:3481   .debug_loc:00000000000003a6 .LLST0
-     /tmp/ccJpICEi.s:3506   .debug_loc:0000000000000408 .LLST1
-     /tmp/ccJpICEi.s:134    .text:0000000000000054 .LVL8
-     /tmp/ccJpICEi.s:3634   .debug_str:000000000000003b .LASF71
-     /tmp/ccJpICEi.s:300    .text:00000000000000e8 .LFB15
-     /tmp/ccJpICEi.s:324    .text:0000000000000110 .LFE15
-     /tmp/ccJpICEi.s:3531   .debug_loc:000000000000046a .LLST5
-     /tmp/ccJpICEi.s:314    .text:0000000000000100 .LVL18
-     /tmp/ccJpICEi.s:3812   .debug_str:000000000000058a .LASF72
-     /tmp/ccJpICEi.s:62     .text:0000000000000000 .LFB13
-     /tmp/ccJpICEi.s:81     .text:0000000000000018 .LFE13
-     /tmp/ccJpICEi.s:3674   .debug_str:00000000000001b0 .LASF73
-     /tmp/ccJpICEi.s:506    .text:00000000000001d0 .LFB10
-     /tmp/ccJpICEi.s:532    .text:0000000000000200 .LFE10
-     /tmp/ccJpICEi.s:3708   .debug_str:00000000000002a1 .LASF74
-     /tmp/ccJpICEi.s:472    .text:00000000000001a0 .LFB7
-     /tmp/ccJpICEi.s:498    .text:00000000000001d0 .LFE7
-     /tmp/ccJpICEi.s:440    .text:0000000000000178 .LFB5
-     /tmp/ccJpICEi.s:466    .text:00000000000001a0 .LFE5
-     /tmp/ccJpICEi.s:3545   .debug_loc:00000000000004a3 .LLST9
-     /tmp/ccJpICEi.s:455    .text:0000000000000190 .LVL29
-     /tmp/ccJpICEi.s:409    .text:0000000000000150 .LFB4
-     /tmp/ccJpICEi.s:434    .text:0000000000000178 .LFE4
-GAS LISTING /tmp/ccJpICEi.s 			page 32
+     /tmp/ccuy8gcz.s:3358   .debug_loc:00000000000001b3 .LLST16
+     /tmp/ccuy8gcz.s:773    .text:0000000000000348 .LVL50
+     /tmp/ccuy8gcz.s:3690   .debug_str:0000000000000210 .LASF66
+     /tmp/ccuy8gcz.s:330    .text:0000000000000110 .LFB26
+     /tmp/ccuy8gcz.s:363    .text:0000000000000150 .LFE26
+     /tmp/ccuy8gcz.s:3372   .debug_loc:00000000000001ec .LLST6
+     /tmp/ccuy8gcz.s:347    .text:0000000000000130 .LVL20
+     /tmp/ccuy8gcz.s:350    .text:000000000000013c .LVL21
+     /tmp/ccuy8gcz.s:3650   .debug_str:00000000000000bf .LASF67
+     /tmp/ccuy8gcz.s:176    .text:0000000000000058 .LFB24
+     /tmp/ccuy8gcz.s:220    .text:0000000000000098 .LFE24
+     /tmp/ccuy8gcz.s:3390   .debug_loc:0000000000000238 .LLST2
+     /tmp/ccuy8gcz.s:206    .text:0000000000000084 .LVL12
+     /tmp/ccuy8gcz.s:3706   .debug_str:000000000000029c .LASF68
+     /tmp/ccuy8gcz.s:3640   .debug_str:000000000000006e .LASF69
+     /tmp/ccuy8gcz.s:714    .text:00000000000002f0 .LFB21
+     /tmp/ccuy8gcz.s:748    .text:000000000000032c .LFE21
+     /tmp/ccuy8gcz.s:3404   .debug_loc:0000000000000271 .LLST14
+     /tmp/ccuy8gcz.s:3424   .debug_loc:00000000000002bf .LLST15
+     /tmp/ccuy8gcz.s:736    .text:000000000000031c .LVL47
+     /tmp/ccuy8gcz.s:620    .text:0000000000000270 .LFB19
+     /tmp/ccuy8gcz.s:646    .text:0000000000000298 .LFE19
+     /tmp/ccuy8gcz.s:3830   .debug_str:00000000000006c8 .LASF70
+     /tmp/ccuy8gcz.s:3438   .debug_loc:00000000000002f8 .LLST11
+     /tmp/ccuy8gcz.s:635    .text:0000000000000288 .LVL39
+     /tmp/ccuy8gcz.s:589    .text:0000000000000248 .LFB18
+     /tmp/ccuy8gcz.s:614    .text:0000000000000270 .LFE18
+     /tmp/ccuy8gcz.s:603    .text:0000000000000260 .LVL37
+     /tmp/ccuy8gcz.s:540    .text:0000000000000200 .LFB17
+     /tmp/ccuy8gcz.s:583    .text:0000000000000248 .LFE17
+     /tmp/ccuy8gcz.s:3452   .debug_loc:0000000000000331 .LLST10
+     /tmp/ccuy8gcz.s:565    .text:0000000000000230 .LVL34
+     /tmp/ccuy8gcz.s:89     .text:0000000000000018 .LFB16
+     /tmp/ccuy8gcz.s:138    .text:0000000000000058 .LFE16
+     /tmp/ccuy8gcz.s:3481   .debug_loc:00000000000003a6 .LLST0
+     /tmp/ccuy8gcz.s:3506   .debug_loc:0000000000000408 .LLST1
+     /tmp/ccuy8gcz.s:134    .text:0000000000000054 .LVL8
+     /tmp/ccuy8gcz.s:3634   .debug_str:000000000000003b .LASF71
+     /tmp/ccuy8gcz.s:300    .text:00000000000000e8 .LFB15
+     /tmp/ccuy8gcz.s:324    .text:0000000000000110 .LFE15
+     /tmp/ccuy8gcz.s:3531   .debug_loc:000000000000046a .LLST5
+     /tmp/ccuy8gcz.s:314    .text:0000000000000100 .LVL18
+     /tmp/ccuy8gcz.s:3812   .debug_str:000000000000058a .LASF72
+     /tmp/ccuy8gcz.s:62     .text:0000000000000000 .LFB13
+     /tmp/ccuy8gcz.s:81     .text:0000000000000018 .LFE13
+     /tmp/ccuy8gcz.s:3674   .debug_str:00000000000001b0 .LASF73
+     /tmp/ccuy8gcz.s:506    .text:00000000000001d0 .LFB10
+     /tmp/ccuy8gcz.s:532    .text:0000000000000200 .LFE10
+     /tmp/ccuy8gcz.s:3708   .debug_str:00000000000002a1 .LASF74
+     /tmp/ccuy8gcz.s:472    .text:00000000000001a0 .LFB7
+     /tmp/ccuy8gcz.s:498    .text:00000000000001d0 .LFE7
+     /tmp/ccuy8gcz.s:440    .text:0000000000000178 .LFB5
+     /tmp/ccuy8gcz.s:466    .text:00000000000001a0 .LFE5
+     /tmp/ccuy8gcz.s:3545   .debug_loc:00000000000004a3 .LLST9
+     /tmp/ccuy8gcz.s:455    .text:0000000000000190 .LVL29
+     /tmp/ccuy8gcz.s:409    .text:0000000000000150 .LFB4
+     /tmp/ccuy8gcz.s:434    .text:0000000000000178 .LFE4
+GAS LISTING /tmp/ccuy8gcz.s 			page 32
 
 
-     /tmp/ccJpICEi.s:423    .text:0000000000000168 .LVL27
-     /tmp/ccJpICEi.s:3802   .debug_str:0000000000000525 .LASF75
-     /tmp/ccJpICEi.s:3848   .debug_str:0000000000000757 .LASF76
-     /tmp/ccJpICEi.s:268    .text:00000000000000c0 .LFB3
-     /tmp/ccJpICEi.s:294    .text:00000000000000e8 .LFE3
-     /tmp/ccJpICEi.s:3559   .debug_loc:00000000000004dc .LLST4
-     /tmp/ccJpICEi.s:283    .text:00000000000000d8 .LVL16
-     /tmp/ccJpICEi.s:3832   .debug_str:00000000000006cd .LASF77
-     /tmp/ccJpICEi.s:3732   .debug_str:000000000000032f .LASF78
-     /tmp/ccJpICEi.s:236    .text:0000000000000098 .LFB2
-     /tmp/ccJpICEi.s:262    .text:00000000000000c0 .LFE2
-     /tmp/ccJpICEi.s:3808   .debug_str:0000000000000565 .LASF79
-     /tmp/ccJpICEi.s:3573   .debug_loc:0000000000000515 .LLST3
-     /tmp/ccJpICEi.s:251    .text:00000000000000b0 .LVL14
-     /tmp/ccJpICEi.s:37     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000000 .LFB1
-     /tmp/ccJpICEi.s:55     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000018 .LFE1
-     /tmp/ccJpICEi.s:11     .text._ZN6Thread3runEv:0000000000000000 .LFB0
-     /tmp/ccJpICEi.s:30     .text._ZN6Thread3runEv:0000000000000018 .LFE0
-     /tmp/ccJpICEi.s:3742   .debug_str:0000000000000367 .LASF80
-     /tmp/ccJpICEi.s:3824   .debug_str:000000000000069d .LASF82
-     /tmp/ccJpICEi.s:3652   .debug_str:00000000000000d1 .LASF81
-     /tmp/ccJpICEi.s:3660   .debug_str:0000000000000114 .LASF83
-     /tmp/ccJpICEi.s:3770   .debug_str:000000000000042d .LASF84
-     /tmp/ccJpICEi.s:3724   .debug_str:00000000000002f8 .LASF85
-     /tmp/ccJpICEi.s:3666   .debug_str:0000000000000155 .LASF86
-     /tmp/ccJpICEi.s:3680   .debug_str:00000000000001cc .LASF87
-     /tmp/ccJpICEi.s:3838   .debug_str:0000000000000703 .LASF88
-     /tmp/ccJpICEi.s:3790   .debug_str:00000000000004d5 .LASF89
-     /tmp/ccJpICEi.s:3688   .debug_str:00000000000001fb .LASF90
-     /tmp/ccJpICEi.s:3730   .debug_str:000000000000031f .LASF91
-     /tmp/ccJpICEi.s:3844   .debug_str:000000000000072c .LASF92
-     /tmp/ccJpICEi.s:3672   .debug_str:00000000000001a2 .LASF93
-     /tmp/ccJpICEi.s:3696   .debug_str:0000000000000250 .LASF94
-     /tmp/ccJpICEi.s:3794   .debug_str:00000000000004f6 .LASF95
-     /tmp/ccJpICEi.s:3834   .debug_str:00000000000006da .LASF97
-     /tmp/ccJpICEi.s:3778   .debug_str:000000000000047c .LASF98
-     /tmp/ccJpICEi.s:3664   .debug_str:0000000000000147 .LASF99
-     /tmp/ccJpICEi.s:3798   .debug_str:0000000000000511 .LASF100
-     /tmp/ccJpICEi.s:373    .text._ZN14PeriodicThreadD0Ev:0000000000000000 .LVL23
-     /tmp/ccJpICEi.s:382    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .LVL24
-     /tmp/ccJpICEi.s:388    .text._ZN14PeriodicThreadD0Ev:000000000000001c .LVL25
-     /tmp/ccJpICEi.s:655    .text:0000000000000298 .LVL40
-     /tmp/ccJpICEi.s:668    .text:00000000000002b0 .LVL41
-     /tmp/ccJpICEi.s:703    .text:00000000000002e8 .LVL44
-     /tmp/ccJpICEi.s:827    .text:0000000000000384 .LVL54
-     /tmp/ccJpICEi.s:861    .text:00000000000003d4 .LVL57
-     /tmp/ccJpICEi.s:846    .text:00000000000003b0 .LVL55
-     /tmp/ccJpICEi.s:864    .text:00000000000003d8 .LVL58
-     /tmp/ccJpICEi.s:793    .text:0000000000000358 .LVL51
-     /tmp/ccJpICEi.s:805    .text:000000000000036c .LVL52
-     /tmp/ccJpICEi.s:759    .text:000000000000032c .LVL48
-     /tmp/ccJpICEi.s:771    .text:0000000000000340 .LVL49
-     /tmp/ccJpICEi.s:333    .text:0000000000000110 .LVL19
-     /tmp/ccJpICEi.s:358    .text:0000000000000148 .LVL22
-     /tmp/ccJpICEi.s:181    .text:0000000000000058 .LVL10
-     /tmp/ccJpICEi.s:189    .text:0000000000000068 .LVL11
-     /tmp/ccJpICEi.s:717    .text:00000000000002f0 .LVL45
-GAS LISTING /tmp/ccJpICEi.s 			page 33
+     /tmp/ccuy8gcz.s:423    .text:0000000000000168 .LVL27
+     /tmp/ccuy8gcz.s:3802   .debug_str:0000000000000525 .LASF75
+     /tmp/ccuy8gcz.s:3848   .debug_str:0000000000000757 .LASF76
+     /tmp/ccuy8gcz.s:268    .text:00000000000000c0 .LFB3
+     /tmp/ccuy8gcz.s:294    .text:00000000000000e8 .LFE3
+     /tmp/ccuy8gcz.s:3559   .debug_loc:00000000000004dc .LLST4
+     /tmp/ccuy8gcz.s:283    .text:00000000000000d8 .LVL16
+     /tmp/ccuy8gcz.s:3832   .debug_str:00000000000006cd .LASF77
+     /tmp/ccuy8gcz.s:3732   .debug_str:000000000000032f .LASF78
+     /tmp/ccuy8gcz.s:236    .text:0000000000000098 .LFB2
+     /tmp/ccuy8gcz.s:262    .text:00000000000000c0 .LFE2
+     /tmp/ccuy8gcz.s:3808   .debug_str:0000000000000565 .LASF79
+     /tmp/ccuy8gcz.s:3573   .debug_loc:0000000000000515 .LLST3
+     /tmp/ccuy8gcz.s:251    .text:00000000000000b0 .LVL14
+     /tmp/ccuy8gcz.s:37     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000000 .LFB1
+     /tmp/ccuy8gcz.s:55     .text._ZN14PeriodicThread18periodicActivationEv:0000000000000018 .LFE1
+     /tmp/ccuy8gcz.s:11     .text._ZN6Thread3runEv:0000000000000000 .LFB0
+     /tmp/ccuy8gcz.s:30     .text._ZN6Thread3runEv:0000000000000018 .LFE0
+     /tmp/ccuy8gcz.s:3742   .debug_str:0000000000000367 .LASF80
+     /tmp/ccuy8gcz.s:3824   .debug_str:000000000000069d .LASF82
+     /tmp/ccuy8gcz.s:3652   .debug_str:00000000000000d1 .LASF81
+     /tmp/ccuy8gcz.s:3660   .debug_str:0000000000000114 .LASF83
+     /tmp/ccuy8gcz.s:3770   .debug_str:000000000000042d .LASF84
+     /tmp/ccuy8gcz.s:3724   .debug_str:00000000000002f8 .LASF85
+     /tmp/ccuy8gcz.s:3666   .debug_str:0000000000000155 .LASF86
+     /tmp/ccuy8gcz.s:3680   .debug_str:00000000000001cc .LASF87
+     /tmp/ccuy8gcz.s:3838   .debug_str:0000000000000703 .LASF88
+     /tmp/ccuy8gcz.s:3790   .debug_str:00000000000004d5 .LASF89
+     /tmp/ccuy8gcz.s:3688   .debug_str:00000000000001fb .LASF90
+     /tmp/ccuy8gcz.s:3730   .debug_str:000000000000031f .LASF91
+     /tmp/ccuy8gcz.s:3844   .debug_str:000000000000072c .LASF92
+     /tmp/ccuy8gcz.s:3672   .debug_str:00000000000001a2 .LASF93
+     /tmp/ccuy8gcz.s:3696   .debug_str:0000000000000250 .LASF94
+     /tmp/ccuy8gcz.s:3794   .debug_str:00000000000004f6 .LASF95
+     /tmp/ccuy8gcz.s:3834   .debug_str:00000000000006da .LASF97
+     /tmp/ccuy8gcz.s:3778   .debug_str:000000000000047c .LASF98
+     /tmp/ccuy8gcz.s:3664   .debug_str:0000000000000147 .LASF99
+     /tmp/ccuy8gcz.s:3798   .debug_str:0000000000000511 .LASF100
+     /tmp/ccuy8gcz.s:373    .text._ZN14PeriodicThreadD0Ev:0000000000000000 .LVL23
+     /tmp/ccuy8gcz.s:382    .text._ZN14PeriodicThreadD0Ev:0000000000000010 .LVL24
+     /tmp/ccuy8gcz.s:388    .text._ZN14PeriodicThreadD0Ev:000000000000001c .LVL25
+     /tmp/ccuy8gcz.s:655    .text:0000000000000298 .LVL40
+     /tmp/ccuy8gcz.s:668    .text:00000000000002b0 .LVL41
+     /tmp/ccuy8gcz.s:703    .text:00000000000002e8 .LVL44
+     /tmp/ccuy8gcz.s:827    .text:0000000000000384 .LVL54
+     /tmp/ccuy8gcz.s:861    .text:00000000000003d4 .LVL57
+     /tmp/ccuy8gcz.s:846    .text:00000000000003b0 .LVL55
+     /tmp/ccuy8gcz.s:864    .text:00000000000003d8 .LVL58
+     /tmp/ccuy8gcz.s:793    .text:0000000000000358 .LVL51
+     /tmp/ccuy8gcz.s:805    .text:000000000000036c .LVL52
+     /tmp/ccuy8gcz.s:759    .text:000000000000032c .LVL48
+     /tmp/ccuy8gcz.s:771    .text:0000000000000340 .LVL49
+     /tmp/ccuy8gcz.s:333    .text:0000000000000110 .LVL19
+     /tmp/ccuy8gcz.s:358    .text:0000000000000148 .LVL22
+     /tmp/ccuy8gcz.s:181    .text:0000000000000058 .LVL10
+     /tmp/ccuy8gcz.s:189    .text:0000000000000068 .LVL11
+     /tmp/ccuy8gcz.s:717    .text:00000000000002f0 .LVL45
+GAS LISTING /tmp/ccuy8gcz.s 			page 33
 
 
-     /tmp/ccJpICEi.s:734    .text:0000000000000314 .LVL46
-     /tmp/ccJpICEi.s:623    .text:0000000000000270 .LVL38
-     /tmp/ccJpICEi.s:543    .text:0000000000000200 .LVL32
-     /tmp/ccJpICEi.s:563    .text:0000000000000228 .LVL33
-     /tmp/ccJpICEi.s:575    .text:0000000000000240 .LVL35
-     /tmp/ccJpICEi.s:579    .text:0000000000000244 .LVL36
-     /tmp/ccJpICEi.s:92     .text:0000000000000018 .LVL3
-     /tmp/ccJpICEi.s:111    .text:0000000000000034 .LVL5
-     /tmp/ccJpICEi.s:125    .text:0000000000000048 .LVL7
-     /tmp/ccJpICEi.s:102    .text:0000000000000028 .LVL4
-     /tmp/ccJpICEi.s:303    .text:00000000000000e8 .LVL17
-     /tmp/ccJpICEi.s:443    .text:0000000000000178 .LVL28
-     /tmp/ccJpICEi.s:271    .text:00000000000000c0 .LVL15
-     /tmp/ccJpICEi.s:239    .text:0000000000000098 .LVL13
-     /tmp/ccJpICEi.s:938    .debug_info:0000000000000000 .Ldebug_info0
-     /tmp/ccJpICEi.s:5      .text:0000000000000000 .Ltext0
-     /tmp/ccJpICEi.s:934    .text:00000000000003fc .Letext0
-     /tmp/ccJpICEi.s:223    .gcc_except_table:0000000000000000 .LLSDA24
+     /tmp/ccuy8gcz.s:734    .text:0000000000000314 .LVL46
+     /tmp/ccuy8gcz.s:623    .text:0000000000000270 .LVL38
+     /tmp/ccuy8gcz.s:543    .text:0000000000000200 .LVL32
+     /tmp/ccuy8gcz.s:563    .text:0000000000000228 .LVL33
+     /tmp/ccuy8gcz.s:575    .text:0000000000000240 .LVL35
+     /tmp/ccuy8gcz.s:579    .text:0000000000000244 .LVL36
+     /tmp/ccuy8gcz.s:92     .text:0000000000000018 .LVL3
+     /tmp/ccuy8gcz.s:111    .text:0000000000000034 .LVL5
+     /tmp/ccuy8gcz.s:125    .text:0000000000000048 .LVL7
+     /tmp/ccuy8gcz.s:102    .text:0000000000000028 .LVL4
+     /tmp/ccuy8gcz.s:303    .text:00000000000000e8 .LVL17
+     /tmp/ccuy8gcz.s:443    .text:0000000000000178 .LVL28
+     /tmp/ccuy8gcz.s:271    .text:00000000000000c0 .LVL15
+     /tmp/ccuy8gcz.s:239    .text:0000000000000098 .LVL13
+     /tmp/ccuy8gcz.s:938    .debug_info:0000000000000000 .Ldebug_info0
+     /tmp/ccuy8gcz.s:5      .text:0000000000000000 .Ltext0
+     /tmp/ccuy8gcz.s:934    .text:00000000000003fc .Letext0
+     /tmp/ccuy8gcz.s:223    .gcc_except_table:0000000000000000 .LLSDA24
                            .group:0000000000000000 _ZN14PeriodicThreadD5Ev
 
 UNDEFINED SYMBOLS

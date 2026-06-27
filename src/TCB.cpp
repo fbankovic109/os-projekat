@@ -66,7 +66,7 @@ int TCB::initializeIdle()
 
     unsigned long* stackTop = (unsigned long*)((char*)stackBase + DEFAULT_STACK_SIZE);
 
-    idleThread = new TCB(TCB::idleBody, nullptr, stackTop,true);
+    idleThread = new TCB(idleBody, nullptr, stackTop,true);
 
     if (idleThread == nullptr)
     {
@@ -125,8 +125,7 @@ void TCB::dispatch()
 
 void* TCB::operator new(size_t size)
 {
-    size_t blocks =
-        (size + MEM_BLOCK_SIZE - 1) / MEM_BLOCK_SIZE;
+    size_t blocks = (size + MEM_BLOCK_SIZE - 1) / MEM_BLOCK_SIZE;
 
     return MemoryAllocator::getInstance().mem_alloc(blocks);
 }

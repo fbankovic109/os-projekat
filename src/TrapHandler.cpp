@@ -11,8 +11,6 @@
 #include "../lib/hw.h"
 
 
-extern void printStr(const char* s);
-
 extern "C" void handleTrap(TrapFrame* frame)
 {
     unsigned long scauseValue;
@@ -32,8 +30,7 @@ extern "C" void handleTrap(TrapFrame* frame)
         {
         case 0x01:
             {
-                void* result =
-                    MemoryAllocator::getInstance().mem_alloc(frame->a1);
+                void* result = MemoryAllocator::getInstance().mem_alloc(frame->a1);
 
                 frame->a0 = (unsigned long)result;
                 break;
@@ -42,9 +39,7 @@ extern "C" void handleTrap(TrapFrame* frame)
         case 0x02:
             {
                 int result =
-                    MemoryAllocator::getInstance().mem_free(
-                        (void*)frame->a1
-                    );
+                    MemoryAllocator::getInstance().mem_free((void*)frame->a1);
 
                 frame->a0 = (unsigned long)result;
                 break;
@@ -55,12 +50,9 @@ extern "C" void handleTrap(TrapFrame* frame)
                 thread_t* handle = (thread_t*)frame->a1;
                 TCB::Body body = (TCB::Body)frame->a2;
                 void* arg = (void*)frame->a3;
-                unsigned long* stack =
-                    (unsigned long*)frame->a4;
+                unsigned long* stack = (unsigned long*)frame->a4;
 
-                if (handle == nullptr ||
-                    body == nullptr ||
-                    stack == nullptr)
+                if (handle == nullptr || body == nullptr || stack == nullptr)
                 {
                     frame->a0 = (unsigned long)-1;
                 }
@@ -137,7 +129,8 @@ extern "C" void handleTrap(TrapFrame* frame)
                 if (handle == nullptr)
                 {
                     frame->a0 = (unsigned long)-1;
-                }else
+                }
+                else
                 {
                     KSemaphore* semaphore = (KSemaphore*)handle;
                     int result = semaphore->close();
@@ -151,7 +144,8 @@ extern "C" void handleTrap(TrapFrame* frame)
                 if (handle == nullptr)
                 {
                     frame->a0 = (unsigned long)-1;
-                }else
+                }
+                else
                 {
                     KSemaphore* semaphore = (KSemaphore*)handle;
                     int result = semaphore->wait();
@@ -165,7 +159,8 @@ extern "C" void handleTrap(TrapFrame* frame)
                 if (handle == nullptr)
                 {
                     frame->a0 = (unsigned long)-1;
-                }else
+                }
+                else
                 {
                     KSemaphore* semaphore = (KSemaphore*)handle;
                     int result = semaphore->signal();
@@ -259,9 +254,6 @@ extern "C" void handleTrap(TrapFrame* frame)
             asm volatile("csrw sepc, %0" : :"r"(sepc));
         }
 
-        // constexpr unsigned long SIP_SSIP = 1UL << 1;
-        //
-        // asm volatile("csrc sip, %0" : : "r"(SIP_SSIP));
     }
     else if (scauseValue == 0x8000000000000009UL)
     {

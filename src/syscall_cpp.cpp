@@ -52,7 +52,7 @@ void Thread::wrapper(void* arg)
 int Thread::start()
 {
     if (myHandle != nullptr) return -1;
-    return thread_create(&myHandle, Thread::wrapper, this);
+    return thread_create(&myHandle, wrapper, this);
 }
 
 void Thread::dispatch()
@@ -87,7 +87,7 @@ int Semaphore::signal()
 }
 
 PeriodicThread::PeriodicThread(time_t period) :
-    Thread(PeriodicThread::periodicWrapper, this),
+    Thread(periodicWrapper, this),
     period(period)
 {
 }
